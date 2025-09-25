@@ -1,5 +1,15 @@
-example) 
-# Date: 20XX-XX-XX (XX:XX - XX:XX)
+# Date: 2025-09-25
+## Chanwoo Kim
+## Donghoon Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: Start drawing system architecture
+- 🔧 Today: Start drawing wireframe via figma
+- ⚠️ Blockers: None
+
+# example ::: Date: 20XX-XX-XX (XX:XX - XX:XX)
 ## 👤 Alice
 - ✅ Yesterday: Fixed bug in login API
 - 🔧 Today: Implement password reset feature
