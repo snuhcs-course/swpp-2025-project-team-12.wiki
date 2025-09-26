@@ -1,3 +1,14 @@
+# Date: 2025-09-26
+## Chanwoo Kim
+## Donghoon Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: Start drawing wireframe via figma
+- 🔧 Today: work on drawing architecture and wireframe 
+- ⚠️ Blockers: None
+
 # Date: 2025-09-25
 ## Chanwoo Kim
 ## Donghoon Lee
@@ -8,6 +19,15 @@
 - ✅ Yesterday: Start drawing system architecture
 - 🔧 Today: Start drawing wireframe via figma
 - ⚠️ Blockers: None
+
+# template
+# Date: 2025-XX-XX
+## Chanwoo Kim
+## Donghoon Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
 
 # example ::: Date: 20XX-XX-XX (XX:XX - XX:XX)
 ## 👤 Alice
