@@ -3,6 +3,9 @@
 ## Donghoon Lee
 ## Hyeongseo Youn
 ## Jaemin Shim
+- ✅ Yesterday: Project setting
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday: Start drawing wireframe via figma (1h)
