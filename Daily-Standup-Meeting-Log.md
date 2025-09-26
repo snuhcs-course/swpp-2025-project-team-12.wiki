@@ -14,6 +14,9 @@
 ## Donghoon Lee
 ## Hyeongseo Youn
 ## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Project setting
+- ⚠️ Blockers: None
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday: Start drawing system architecture
