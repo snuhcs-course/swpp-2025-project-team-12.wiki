@@ -5,9 +5,9 @@
 ## Jaemin Shim
 ## Minkyun Seo
 ## Seunghyun Lee
-- ✅ Yesterday: Start drawing wireframe via figma
+- ✅ Yesterday: Start drawing wireframe via figma (1h)
 - 🔧 Today: work on drawing architecture and wireframe 
-- ⚠️ Blockers: None
+- ⚠️ Blockers: Learning curve for using figma
 
 # Date: 2025-09-25
 ## Chanwoo Kim
