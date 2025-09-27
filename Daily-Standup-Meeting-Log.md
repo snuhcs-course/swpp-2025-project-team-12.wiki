@@ -6,6 +6,9 @@
 - ⚠️ Blockers: MySQL provides 256 bytes string only. now set LONG_TEXT = 255;
 ## Hyeongseo Youn
 ## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Implement codes which crawls business articles
+- ⚠️ Blockers: Filtering business articles accurately
 ## Minkyun Seo
 - ✅ Yesterday: Check task, Build S3 bucket and Lambda
 - 🔧 Today: Implement code for ticker, company name, market type, industry tag, company profile crawler
