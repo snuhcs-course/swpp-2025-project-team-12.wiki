@@ -7,6 +7,9 @@
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
+✅ Yesterday: Check task, Build S3 bucket and Lambda
+🔧 Today: Implement code for ticker, company name, market type, industry tag, company profile crawler
+⚠️ Blockers: None
 ## Seunghyun Lee
 
 # Date: 2025-09-26
@@ -24,6 +27,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Minkyun Seo
+✅ Yesterday: task distribution, team meeting
+🔧 Today: Check task, Build S3 bucket and Lambda
+⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: Start drawing wireframe via figma (1h)
 - 🔧 Today: work on drawing architecture and wireframe 
