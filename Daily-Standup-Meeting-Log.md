@@ -1,6 +1,9 @@
 # Date: 2025-09-27
 ## Chanwoo Kim
-## Donghoon Lee
+## Donghun Lee
+- ✅ Yesterday: check task
+- 🔧 Today: construct Backend envionment, make MySQL Database and tables.
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
@@ -8,7 +11,10 @@
 
 # Date: 2025-09-26
 ## Chanwoo Kim
-## Donghoon Lee
+## Donghun Lee
+- ✅ Yesterday: tea meeting
+- 🔧 Today: check tast (search DB)
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: task distribution, team meeting 
 - 🔧 Today: None
@@ -25,7 +31,7 @@
 
 # Date: 2025-09-25
 ## Chanwoo Kim
-## Donghoon Lee
+## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: task distribution, team meeting 
@@ -43,7 +49,7 @@
 # template
 # Date: 2025-XX-XX
 ## Chanwoo Kim
-## Donghoon Lee
+## Donghun Lee
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
