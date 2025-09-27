@@ -7,9 +7,9 @@
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
-✅ Yesterday: Check task, Build S3 bucket and Lambda
-🔧 Today: Implement code for ticker, company name, market type, industry tag, company profile crawler
-⚠️ Blockers: None
+- ✅ Yesterday: Check task, Build S3 bucket and Lambda
+- 🔧 Today: Implement code for ticker, company name, market type, industry tag, company profile crawler
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 
 # Date: 2025-09-26
