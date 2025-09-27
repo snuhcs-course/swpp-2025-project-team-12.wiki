@@ -2,7 +2,7 @@
 ## Chanwoo Kim
 ## Donghun Lee
 - ✅ Yesterday: check task
-- 🔧 Today: construct Backend envionment, make MySQL Database and tables.
+- 🔧 Today: Construct Backend envionment, make MySQL Database and tables. Checked Connection with MySQL.
 - ⚠️ Blockers: MySQL provides 256 bytes string only. now set LONG_TEXT = 255;
 ## Hyeongseo Youn
 ## Jaemin Shim
