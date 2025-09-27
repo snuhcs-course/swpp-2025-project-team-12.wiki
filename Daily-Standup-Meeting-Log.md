@@ -14,11 +14,14 @@
 - 🔧 Today: Implement code for ticker, company name, market type, industry tag, company profile crawler
 - ⚠️ Blockers: None
 ## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: work on drawing architecture and wireframe
+- ⚠️ Blockers: None
 
 # Date: 2025-09-26
 ## Chanwoo Kim
 ## Donghun Lee
-- ✅ Yesterday: tea meeting
+- ✅ Yesterday: team meeting
 - 🔧 Today: check tast (search DB)
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
@@ -34,7 +37,7 @@
 - 🔧 Today: Check task, Build S3 bucket and Lambda
 - ⚠️ Blockers: None
 ## Seunghyun Lee
-- ✅ Yesterday: Start drawing wireframe via figma (1h)
+- ✅ Yesterday: Start drawing wireframe via figma (1h), team meeting
 - 🔧 Today: work on drawing architecture and wireframe 
 - ⚠️ Blockers: Learning curve for using figma
 
