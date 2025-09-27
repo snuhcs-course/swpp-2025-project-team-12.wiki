@@ -1,7 +1,18 @@
+# Date: 2025-09-27
+## Chanwoo Kim
+## Donghoon Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+
 # Date: 2025-09-26
 ## Chanwoo Kim
 ## Donghoon Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: task distribution, team meeting 
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Project setting
 - 🔧 Today: None
@@ -16,6 +27,9 @@
 ## Chanwoo Kim
 ## Donghoon Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: task distribution, team meeting 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Project setting
