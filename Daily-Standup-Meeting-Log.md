@@ -20,6 +20,9 @@
 
 # Date: 2025-09-26
 ## Chanwoo Kim
+- ✅ Yesterday: Project setting
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: team meeting
 - 🔧 Today: check tast (search DB)
@@ -43,6 +46,9 @@
 
 # Date: 2025-09-25
 ## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Project setting
+- ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: None
