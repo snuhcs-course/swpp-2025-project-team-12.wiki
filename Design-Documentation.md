@@ -1,3 +1,11 @@
 # Wireframe
 wireframe from Figma <br>
 https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
+
+# Color
+concept: ocean blue
+- primary color: \#50CAFF
+- secondary color: \#5DE7FF
+- tertiary: \#93FFFF
+- background color: \#EEF2F3
+- text color: black \#000000, red \#F40000, blue \#0019F4
