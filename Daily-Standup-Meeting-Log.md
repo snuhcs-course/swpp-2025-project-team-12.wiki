@@ -14,6 +14,9 @@
 
 # Date: 2025-09-28
 ## Chanwoo Kim
+- ✅ Yesterday: Implement stock index crawler
+- 🔧 Today: Add Historical Data Fetching for stock index
+- ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: Wireframe check
