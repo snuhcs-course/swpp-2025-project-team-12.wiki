@@ -20,6 +20,9 @@
 - 🔧 Today: Wireframe check 
 - ⚠️ Blockers: None
 ## Jaemin Shim
+- ✅ Yesterday: Implement codes which crawls business articles
+- 🔧 Today: Edit logic of selecting top50 articles based on google news
+- ⚠️ Blockers: Problem of redirecting from google news to articles
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday: work on drawing wireframe (4 out of 12)
