@@ -2,6 +2,9 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: Wireframe check
+- 🔧 Today: Wireframe check 
+- ⚠️ Blockers: Wireframe check 
 ## Jaemin Shim
 ## Minkyun Seo
 ## Seunghyun Lee
@@ -13,6 +16,9 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: Wireframe check
+- 🔧 Today: Wireframe check 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 ## Minkyun Seo
 ## Seunghyun Lee
@@ -30,6 +36,9 @@
 - 🔧 Today: Construct Backend envionment, make MySQL Database and tables. Checked Connection with MySQL. (8 hours)
 - ⚠️ Blockers: MySQL provides 256 bytes string only. now set LONG_TEXT = 255; (Resolved with TextField, JSONField)
 ## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: Wireframe check 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Implement codes which crawls business articles
