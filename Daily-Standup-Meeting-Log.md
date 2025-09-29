@@ -1,3 +1,25 @@
+# Date: 2025-09-29
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: work on drawing wireframe (8 out of 12)
+- 🔧 Today: work on drawing wireframe and architecture
+- ⚠️ Blockers: None
+
+# Date: 2025-09-28
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: work on drawing wireframe (4 out of 12)
+- 🔧 Today: work on drawing wireframe and architecture
+- ⚠️ Blockers: None
+
 # Date: 2025-09-27
 ## Chanwoo Kim
 - ✅ Yesterday: None
