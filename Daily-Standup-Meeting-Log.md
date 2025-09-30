@@ -1,3 +1,11 @@
+# Date: 2025-09-30
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+
 # Date: 2025-09-29
 ## Chanwoo Kim
 - ✅ Yesterday: Add Historical Data Fetching for stock index
