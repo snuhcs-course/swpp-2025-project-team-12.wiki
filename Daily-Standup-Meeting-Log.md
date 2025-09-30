@@ -1,6 +1,9 @@
 # Date: 2025-09-30
 ## Chanwoo Kim
 ## Donghun Lee
+- ✅ Yesterday: Fix Data type (apply TextField(), JSONField())
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
@@ -12,6 +15,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Fix Data type (apply TextField(), JSONField())
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: Wireframe check
 - 🔧 Today: Wireframe check 
@@ -51,7 +57,7 @@
 ## Donghun Lee
 - ✅ Yesterday: check task
 - 🔧 Today: Construct Backend envionment, make MySQL Database and tables. Checked Connection with MySQL. (8 hours)
-- ⚠️ Blockers: MySQL provides 256 bytes string only. now set LONG_TEXT = 255; (Resolved with TextField, JSONField)
+- ⚠️ Blockers: MySQL provides 256 bytes string only. now set LONG_TEXT = 255;
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: Wireframe check 
