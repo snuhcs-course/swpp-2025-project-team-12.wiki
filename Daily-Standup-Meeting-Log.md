@@ -10,6 +10,9 @@
 ## Hyeongseo Youn
 ## Jaemin Shim
 ## Minkyun Seo
+- ✅ Yesterday: make ec2 instance, crontab setting, fetch historical data
+- 🔧 Today: git setting, write read me, send access code
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 
 # Date: 2025-09-29
@@ -27,6 +30,9 @@
 - ⚠️ Blockers: Wireframe check 
 ## Jaemin Shim
 ## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: make ec2 instance, crontab setting, fetch historical data
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: work on drawing wireframe (8 out of 12)
 - 🔧 Today: work on drawing wireframe and architecture
