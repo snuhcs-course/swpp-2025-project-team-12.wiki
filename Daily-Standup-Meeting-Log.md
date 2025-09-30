@@ -1,5 +1,8 @@
 # Date: 2025-09-29
 ## Chanwoo Kim
+- ✅ Yesterday: Add Historical Data Fetching for stock index
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: Wireframe check
