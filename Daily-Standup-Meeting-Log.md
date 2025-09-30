@@ -1,5 +1,8 @@
 # Date: 2025-09-30
 ## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Change Stock index: save data locally, not on a RDS
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Fix Data type (apply TextField(), JSONField())
 - 🔧 Today: None
