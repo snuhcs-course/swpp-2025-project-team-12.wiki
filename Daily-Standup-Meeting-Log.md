@@ -9,6 +9,9 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 ## Jaemin Shim
+- ✅ Yesterday: Work on the git repository
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: make ec2 instance, crontab setting, fetch historical data
 - 🔧 Today: git setting, write read me, send access code
@@ -29,6 +32,9 @@
 - 🔧 Today: Wireframe check 
 - ⚠️ Blockers: Wireframe check 
 ## Jaemin Shim
+- ✅ Yesterday: Edit logic of selecting top50 articles based on google news
+- 🔧 Today: Work on the git repository
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: make ec2 instance, crontab setting, fetch historical data
