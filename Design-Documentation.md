@@ -14,3 +14,4 @@ concept: ocean blue
 
 # service architecture
 ## 2025-09-30 (ver1)
+![SWPP team12 service architecture](https://github.com/user-attachments/assets/51c36eac-412e-43db-8a7d-2a5d9e7ae14c)
