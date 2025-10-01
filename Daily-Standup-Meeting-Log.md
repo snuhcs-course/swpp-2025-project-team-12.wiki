@@ -12,6 +12,9 @@
 
 # Date: 2025-10-01
 ## Chanwoo Kim
+- ✅ Yesterday: Change Stock index: save data locally, not on a RDS
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
 ## Jaemin Shim
