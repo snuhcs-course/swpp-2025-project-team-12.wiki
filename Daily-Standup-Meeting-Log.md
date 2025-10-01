@@ -1,3 +1,26 @@
+# template
+# Date: 2025-XX-XX
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-01
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: finished drawing wireframe
+- 🔧 Today: work on drawing service architecture
+- ⚠️ Blockers: None
+
 # Date: 2025-09-30
 ## Chanwoo Kim
 - ✅ Yesterday: None
@@ -17,6 +40,9 @@
 - 🔧 Today: git setting, write read me, send access code
 - ⚠️ Blockers: None
 ## Seunghyun Lee
+- ✅ Yesterday: work on drawing wireframe (9 out of 12)
+- 🔧 Today: work on drawing wireframe and architecture
+- ⚠️ Blockers: None
 
 # Date: 2025-09-29
 ## Chanwoo Kim
@@ -136,14 +162,6 @@
 - 🔧 Today: Start drawing wireframe via figma
 - ⚠️ Blockers: None
 
-# template
-# Date: 2025-XX-XX
-## Chanwoo Kim
-## Donghun Lee
-## Hyeongseo Youn
-## Jaemin Shim
-## Minkyun Seo
-## Seunghyun Lee
 
 # example ::: Date: 20XX-XX-XX (XX:XX - XX:XX)
 ## 👤 Alice
