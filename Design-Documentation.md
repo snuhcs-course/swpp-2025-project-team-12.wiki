@@ -1,3 +1,6 @@
+1.Document Revision History
+2.System Design
+
 # Wireframe
 wireframe from Figma <br>
 finished on 09/30 (ver1) <br>
