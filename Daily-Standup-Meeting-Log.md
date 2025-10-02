@@ -16,6 +16,9 @@
 # Date: 2025-10-02
 ## Chanwoo Kim
 ## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: refactor S3 with client class, made interface for providing get, put
+- ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki 
 - 🔧 Today: work on git wiki & team task schedule
