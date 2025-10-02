@@ -1,5 +1,5 @@
-# 1.Document Revision History
-# 2.System Design
+# 1. Document Revision History
+# 2. System Design
 
 # Wireframe
 wireframe from Figma <br>
