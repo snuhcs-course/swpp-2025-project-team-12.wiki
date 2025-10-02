@@ -3,7 +3,7 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
-- ✅ Yesterday: work on git wiki 
+- ✅ Yesterday: 
 - 🔧 Today: 
 - ⚠️ Blockers: None
 ## Jaemin Shim
@@ -17,7 +17,7 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
-- ✅ Yesterday:
+- ✅ Yesterday: work on git wiki 
 - 🔧 Today: 
 - ⚠️ Blockers:
 ## Jaemin Shim
