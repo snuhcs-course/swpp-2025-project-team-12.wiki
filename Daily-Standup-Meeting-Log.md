@@ -3,6 +3,9 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: work on git wiki 
+- 🔧 Today: 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 ## Minkyun Seo
 ## Seunghyun Lee
@@ -17,6 +20,9 @@
 - ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
+- ✅ Yesterday: check team tasks
+- 🔧 Today: work on git wiki 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 ## Minkyun Seo
 ## Seunghyun Lee
@@ -34,6 +40,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
+- ✅ Yesterday: Wireframe check
+- 🔧 Today: check team tasks
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Work on the git repository
 - 🔧 Today: None
@@ -59,7 +68,7 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: Wireframe check
 - 🔧 Today: Wireframe check 
-- ⚠️ Blockers: Wireframe check 
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Edit logic of selecting top50 articles based on google news
 - 🔧 Today: Work on the git repository
