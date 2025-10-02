@@ -13,6 +13,20 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 
+# Date: 2025-10-02
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+- ✅ Yesterday:
+- 🔧 Today: 
+- ⚠️ Blockers:
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: finished drawing service architecture, git flow
+- 🔧 Today: Weekly team meeting, check gemini api prompting(try gemini for stock recommendation without any resources)
+- ⚠️ Blockers: None
+
 # Date: 2025-10-01
 ## Chanwoo Kim
 - ✅ Yesterday: Change Stock index: save data locally, not on a RDS
