@@ -18,7 +18,7 @@
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki 
-- 🔧 Today: 
+- 🔧 Today: work on git wiki & team task schedule
 - ⚠️ Blockers:
 ## Jaemin Shim
 ## Minkyun Seo
