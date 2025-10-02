@@ -21,7 +21,7 @@
 - ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki 
-- 🔧 Today: work on git wiki & team task schedule
+- 🔧 Today: work on git wiki & team task schedule, weekly team meeting 
 - ⚠️ Blockers:
 ## Jaemin Shim
 ## Minkyun Seo
