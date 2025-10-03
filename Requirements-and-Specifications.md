@@ -7,6 +7,34 @@ This project aims to solve this problem of information asymmetry and the difficu
 # 3. Customer
 Any individual investors who are interested in stock trading or find it difficult to analyze daily market information.
 # 4. Competitive Landscape
-# 5. Functional Requirements:
+# 5. Functional Requirements
+## 5.1 User Stories
+### 5.1.1 Beginner Guidance
+User Story
+As a beginner investor, I want to receive light recommendations for entry-level stocks, so that I can lower the barrier to start investing.
+Acceptance Criteria
+**Given** that the user is new and has not set preferences, **when** the user opens the app in the morning, **then** the system should display a small set of basic recommendations with short guidance messages.
+### 5.1.2 Market Research Assistance
+User Story
+As a market researcher, I want to receive stock recommendations based on summarized daily issues, so that I can save significant time compared to reading countless articles myself.
+Acceptance Criteria
+**Given** that the system has collected daily market news and financial data, **when** the user opens the app in the morning, **then** the app should display recommendations that reflect the analyzed issues.
+### 5.1.3 Recommendation History
+User Story
+As a user, I want to review past stock recommendations in an organized list, so that I can track the flow and performance of previous suggestions.
+Acceptance Criteria
+**Given** that the user is logged in, **when** the user opens the history tab, **then** the system should show past recommendations with dates.
+**Given** that the user has no past records, **when** the user opens the history tab, **then** the app should display a message “No recommendation history available.”
+### 5.1.4 Market Condition Alerts
+User Story
+As a cautious investor, I want to receive a clear recommendation to hold off when the market is unfavorable, so that I can avoid unnecessary risks.
+Acceptance Criteria
+**Given** that overall market conditions are negative, **when** the user opens the app in the morning, **then** the system should show a message such as “Today, we recommend holding off from new investments due to unfavorable market conditions” and display no stock recommendations.
+### 5.1.5 Detailed Explanations
+User Story
+As a proactive investor, I want to understand the detailed reasoning behind each recommendation, so that I can trust the AI’s decision and evaluate it myself.
+Acceptance Criteria
+**Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
+**Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
 # 6. Non-functional Requirements:
 # 7. User Interface Requirements
