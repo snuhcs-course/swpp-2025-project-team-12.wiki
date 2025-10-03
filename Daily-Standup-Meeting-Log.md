@@ -16,6 +16,23 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 
+# Date: 2025-10-03
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Make user stories
+- ⚠️ Blockers: None
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: check gemini api call and try sample stock recommendation (without resources from features)
+- 🔧 Today: rearrange git branches, check features, and create demo for iteration1
+- ⚠️ Blockers: None
+
 # Date: 2025-10-02
 ## Chanwoo Kim
 ## Donghun Lee
