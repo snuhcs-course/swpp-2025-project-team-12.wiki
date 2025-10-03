@@ -7,6 +7,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: None
 ## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Make user stories
+- ⚠️ Blockers: None
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday:
@@ -24,6 +27,9 @@
 - 🔧 Today: work on git wiki & team task schedule, weekly team meeting 
 - ⚠️ Blockers:
 ## Jaemin Shim
+- ✅ Yesterday: Solve the problem of redirecting to article URL
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday: finished drawing service architecture, git flow
@@ -41,6 +47,9 @@
 - 🔧 Today: work on git wiki 
 - ⚠️ Blockers: None
 ## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Solve the problem of redirecting to article URL
+- ⚠️ Blockers: None
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday: finished drawing wireframe
