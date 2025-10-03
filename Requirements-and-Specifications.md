@@ -12,7 +12,7 @@ Any individual investors who are interested in stock trading or find it difficul
 ### 5.1.1 Beginner Guidance
 * User Story
 As a beginner investor, I want to receive light recommendations for entry-level stocks, so that I can lower the barrier to start investing.
-* Acceptance Criteria. 
+* Acceptance Criteria  
 **Given** that the user is new and has not set preferences, **when** the user opens the app in the morning, **then** the system should display a small set of basic recommendations with short guidance messages.
 ### 5.1.2 Market Research Assistance
 * User Story. 
