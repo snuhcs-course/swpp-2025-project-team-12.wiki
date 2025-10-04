@@ -31,7 +31,7 @@
 ## Seunghyun Lee
 - ✅ Yesterday: rearranged branches (merge)
 - 🔧 Today: create demo for iter1
-- ⚠️ Blockers:
+- ⚠️ Blockers: None
 
 # Date: 2025-10-04
 ## Chanwoo Kim
