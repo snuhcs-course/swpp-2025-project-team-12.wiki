@@ -5,16 +5,47 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: 
 - 🔧 Today: 
-- ⚠️ Blockers: None
+- ⚠️ Blockers: 
 ## Jaemin Shim
-- ✅ Yesterday: None
-- 🔧 Today: Make user stories
-- ⚠️ Blockers: None
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 ## Minkyun Seo
 ## Seunghyun Lee
 - ✅ Yesterday:
 - 🔧 Today:
 - ⚠️ Blockers:
+
+# Date: 2025-10-05
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: rearranged branches (merge)
+- 🔧 Today: create demo for iter1
+- ⚠️ Blockers:
+
+# Date: 2025-10-04
+## Chanwoo Kim
+## Donghun Lee
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: None
+## Jaemin Shim
+## Minkyun Seo
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: rearrange git branches, check features, and create demo for iteration1
+- ⚠️ Blockers: None
 
 # Date: 2025-10-03
 ## Chanwoo Kim
