@@ -37,4 +37,6 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 **Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
 **Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
 # 6. Non-functional Requirements:
+| Requirement | Domain | Description |
+| ------------|--------|-------------|
 # 7. User Interface Requirements
