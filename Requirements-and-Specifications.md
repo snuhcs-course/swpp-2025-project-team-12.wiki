@@ -57,7 +57,7 @@ As a casual user who does not want to create an account, I want to access genera
 |2| Safety | The application uses JWT tokens stored in secure, HTTP-only cookies. To prevent replay attacks, a refresh token mechanism is implemented, and all communications are enforced over HTTPS. Additionally, third-party authentication (Kakao, Naver, etc.) is supported to enhance user trust and convenience. | 
 |3| Privacy | We collect only minimal user information, including basic profiles, areas of interest, and browsing patterns. User data is isolated, ensuring that no account can access or view another user's activity or preferences.| 
 |4| Deployment | The application is deployed manually on AWS EC2 instances. Deployment versions are managed directly by the development team without CI/CD automation to ensure controlled and stable releases. | 
-|5| Data Caching | To display pandas DataFrames and provide explanations quickly whil managing memory, selected stock information is cached based on user access patterns using an LRU (Least Recently Used)–style caching algorithm implemented in FrontEnd level |
+|5| Data Caching | To display pandas DataFrames and provide explanations quickly while managing memory, selected stock information is cached based on user access patterns using an LRU (Least Recently Used)–style caching algorithm implemented in FrontEnd level |
 
 
 # 7. User Interface Requirements
