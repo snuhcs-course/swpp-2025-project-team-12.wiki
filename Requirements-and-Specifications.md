@@ -36,6 +36,11 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 * Acceptance Criteria  
 **Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
 **Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
+### 5.1.6 Interest Update
+* User Story
+As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized recommendations that match my current focus.
+* Acceptance Criteria
+**Given** that the user is logged in and has already set initial interests, **when* the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
