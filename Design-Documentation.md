@@ -118,7 +118,7 @@ concept: ocean blue
 ```
 
 #### Article Crawler
-* Endpoint: /articles/top50/
+* Endpoint: /articles/{YYYYMMDD}/
 * Request (GET)
 * Response
 ```
