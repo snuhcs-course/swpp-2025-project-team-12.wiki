@@ -18,4 +18,104 @@ concept: ocean blue
 ### 2025-09-30 (ver1)
 ![SWPP team12 service architecture](https://github.com/user-attachments/assets/51c36eac-412e-43db-8a7d-2a5d9e7ae14c)
 
+## Implementation Details
+
+### Backend
+
+#### Market Index
+* Endpoint: `/marketindex/stockindex/latest`
+* Request(GET)
+* Response
+    * Status: Success
+```
+{
+  "status": "success",
+  "data": {
+    "KOSPI": {
+      "change_amount": 93.38,
+      "change_percent": 2.7,
+      "close": 3549.21,
+      "date": "2025-10-02",
+      "high": 3565.96,
+      "low": 3512.16,
+      "open": 3525.48,
+      "volume": 402100
+    },
+    "KOSDAQ": {
+      "change_amount": 8.91,
+      "change_percent": 1.05,
+      "close": 854.25,
+      "date": "2025-10-02",
+      "high": 854.87,
+      "low": 848.75,
+      "open": 853.4,
+      "volume": 800
+    }
+  }
+}
+```
+
+* Endpoint: `stockindex/history/{index_type}/?days={days}`
+* Request(GET)
+* Response
+```
+{
+  "status": "success",
+  "index": "KOSPI",
+  "days": 2,
+  "count": 2,
+  "data": [
+    {
+      "date": "2025-10-01",
+      "price": 3455.83,
+      "change": 31.23,
+      "change_percent": 0.91
+    },
+    {
+      "date": "2025-10-02",
+      "price": 3549.21,
+      "change": 93.38,
+      "change_percent": 2.7
+    }
+  ]
+}
+```
+
+* Endpoint: `stockindex/summary/`
+* Request(GET)
+* Response
+```
+{
+  "status": "success",
+  "data": {
+    "KOSPI": {
+      "latest_price": 3549.21,
+      "latest_change": 2.7,
+      "latest_date": "2025-10-02",
+      "latest_volume": 402100,
+      "30d_high": 3549.21,
+      "30d_low": 3142.93,
+      "30d_avg": 3329.63,
+      "52w_high": 3549.21,
+      "52w_low": 2293.7,
+      "data_points": 245
+    },
+    "KOSDAQ": {
+      "latest_price": 854.25,
+      "latest_change": 1.05,
+      "latest_date": "2025-10-02",
+      "latest_volume": 800,
+      "30d_high": 874.36,
+      "30d_low": 782.51,
+      "30d_avg": 829.46,
+      "52w_high": 874.36,
+      "52w_low": 627.01,
+      "data_points": 245
+    }
+  }
+}
+```
+
+
+
 # 3. testing plan (starting from iteration 3)
