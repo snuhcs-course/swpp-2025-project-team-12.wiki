@@ -26,7 +26,6 @@ concept: ocean blue
 * Endpoint: `/marketindex/stockindex/latest`
 * Request(GET)
 * Response
-    * Status: Success
 ```
 {
   "status": "success",
