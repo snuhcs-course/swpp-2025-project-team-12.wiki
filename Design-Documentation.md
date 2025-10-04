@@ -139,6 +139,8 @@ concept: ocean blue
 
 * DataBase Path: f"s3://{bucket}/price-financial-info/year={year}/month={month}/market={market}/{date}.parquet"
 * Storage format: Pandas DataFrame
+* Fetch routine schedule: On trading days at 19:00 KST (UTC+9)
+* JSON conversion example
 ```
 [
     {
@@ -165,6 +167,8 @@ concept: ocean blue
 
 * DataBase Path: f"s3://{bucket}/company-profile/year={year}/month={month}/market={market}/{date}.parquet"
 * Storage format: Pandas DataFrame
+* Fetch routine schedule: On the first trading day of each month at 19:00 KST (UTC+9)
+* JSON conversion example
 ```
 [
     {
