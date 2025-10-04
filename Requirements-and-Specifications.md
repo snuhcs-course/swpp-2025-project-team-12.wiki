@@ -49,10 +49,10 @@ As a casual user who does not want to create an account, I want to access genera
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
-|1| Recommendation Generation Latency |                   |
+|1| Recommendation Generation Latency | Since stock recommendation data is pre-collected every morning through scheduled web crawling, real-time recommendation generation does not require significant computation time. The system can respond within seconds for most user requests. |
 |2| Safety | Our application uses JWT tokens stored in cookies. To prevent replay attacks, we implemented a refresh token service and enforce short-lived access tokens with secure, HTTP-only cookies. Also, we provide credible third-party login (Kakao, Naver, ...)| 
 |3| Privacy | We only collect minimal informations from users, including simple profile, domains of interest, and browsing patterns. And one cannot see other accounts' interest, patterns, and so on. | 
-|4| Deployment | | 
+|4| Deployment | The application is deployed manually on AWS EC2 instances. Deployment versions are managed directly by the development team without CI/CD automation to ensure controlled and stable releases. | 
 |5| Data Caching | To display pandas DataFrames and provide explanations quickly, selected stock information is cached based on user access patterns using algorithm (LRU like something) |
 
 
