@@ -19,7 +19,7 @@
 # Date: 2025-10-03
 ## Chanwoo Kim
 - ✅ Yesterday: Work on Figma
-- 🔧 Today: Make user stories
+- 🔧 Today: Make user stories, Work on Figma, Update Class Diagram, Update Design Documentation, Make minor fixes to MnABE's MarketIndex App
 - ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
