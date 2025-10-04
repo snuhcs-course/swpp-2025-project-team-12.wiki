@@ -116,6 +116,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 <img width="412" height="917" alt="change info" src="https://github.com/user-attachments/assets/d3d8bb98-b13c-4f27-aecf-de4c2bf83c1e" />
 <img width="412" height="917" alt="Change PW" src="https://github.com/user-attachments/assets/0dabc106-2411-4c5d-b141-d92c4f577716" />
 <br>
+
 ###7.2.8 my profile
  - user can check profile
  - user can edit my profile (-> change pw)
@@ -128,6 +129,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 <img width="412" height="917" alt="Settings" src="https://github.com/user-attachments/assets/46404bc8-58db-440a-b9c9-344511cda3f2" />
 <img width="412" height="917" alt="Alarm settings" src="https://github.com/user-attachments/assets/991d0125-c165-4eb0-8b1f-85ced7882dd0" />
 <br>
+
 ### 7.2.9 settings
  - user can set notifications for daily recommendation
  - user can log out
