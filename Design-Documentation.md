@@ -66,14 +66,14 @@ concept: ocean blue
   "data": [
     {
       "date": "2025-10-01",
-      "price": 3455.83,
-      "change": 31.23,
+      "close": 3455.83,
+      "change_amount": 31.23,
       "change_percent": 0.91
     },
     {
       "date": "2025-10-02",
-      "price": 3549.21,
-      "change": 93.38,
+      "close": 3549.21,
+      "change_amount": 93.38,
       "change_percent": 2.7
     }
   ]
@@ -88,8 +88,9 @@ concept: ocean blue
   "status": "success",
   "data": {
     "KOSPI": {
-      "latest_price": 3549.21,
-      "latest_change": 2.7,
+      "latest_close": 3549.21,
+      "latest_change_amount": 93.38,
+      "latest_change_percent": 2.7,
       "latest_date": "2025-10-02",
       "latest_volume": 402100,
       "30d_high": 3549.21,
@@ -100,8 +101,9 @@ concept: ocean blue
       "data_points": 245
     },
     "KOSDAQ": {
-      "latest_price": 854.25,
-      "latest_change": 1.05,
+      "latest_close": 854.25,
+      "latest_change_amount": 8.91,
+      "latest_change_percent": 1.05,
       "latest_date": "2025-10-02",
       "latest_volume": 800,
       "30d_high": 874.36,
