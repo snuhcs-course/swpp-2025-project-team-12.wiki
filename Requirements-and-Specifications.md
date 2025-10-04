@@ -43,7 +43,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 |2| Safety | | 
 |3| Privacy | | 
 |4| Deployment | | 
-|5| | |
+|5| Data Caching | |
 
 
 # 7. User Interface Requirements
