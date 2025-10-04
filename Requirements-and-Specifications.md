@@ -40,9 +40,9 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 | | Requirement    | Description |
 |-| ---------------|-------------|
 |1| Recommendation Generation Latency |                   |
-|2| Security | | 
+|2| Safety | | 
 |3| Privacy | | 
-|4| Distribution | | 
+|4| Deployment | | 
 |5| | |
 
 
