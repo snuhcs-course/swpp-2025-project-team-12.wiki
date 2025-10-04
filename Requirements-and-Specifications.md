@@ -59,6 +59,10 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 ### 7.2.2. starting page (Sign in/up menu)
  - user can select whether they would sign in or sign up
 ### 7.2.3
+<img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/7b74f163-5487-4df7-87ce-1895e36a6f94" />
+<img width="412" height="917" alt="Create profile" src="https://github.com/user-attachments/assets/07097683-65da-4550-91ee-2071e7fb5594" />
+<img width="412" height="917" alt="Create profile_2" src="https://github.com/user-attachments/assets/7f2effab-0d44-413c-996a-442859c6a4a4" />
+<img width="412" height="917" alt="Sign in" src="https://github.com/user-attachments/assets/08ff7885-0086-4ad7-80fe-0e983c6e3de4" />
 
 #### 7.2.3.a sign up
 ##### 7.2.3.a.1 sign up
