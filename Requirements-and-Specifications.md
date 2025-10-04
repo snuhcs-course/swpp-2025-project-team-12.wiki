@@ -117,7 +117,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 <img width="412" height="917" alt="Change PW" src="https://github.com/user-attachments/assets/0dabc106-2411-4c5d-b141-d92c4f577716" />
 <br>
 
-###7.2.8 my profile
+### 7.2.8 my profile
  - user can check profile
  - user can edit my profile (-> change pw)
  - user can log out
