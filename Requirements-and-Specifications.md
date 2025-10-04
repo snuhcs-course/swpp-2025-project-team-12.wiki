@@ -40,7 +40,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 | | Requirement    | Description |
 |-| ---------------|-------------|
 |1| Recommendation Generation Latency |                   |
-|2| Safety | Our application using jwt token in cookies. To prevent replay attack, we implemented refresh token service.  | 
+|2| Safety | Our application using jwt token in cookies. To prevent replay attack, we implemented refresh token service. SQL databases and S3 storage are protected by Amazon AWS service | 
 |3| Privacy | | 
 |4| Deployment | | 
 |5| Data Caching | To show pandas's dataframe and provide explanation fastly, save selected stocks informations based on user's access patterns. |
