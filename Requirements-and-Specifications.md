@@ -50,7 +50,7 @@ As a casual user who does not want to create an account, I want to access genera
 | | Requirement    | Description |
 |-| ---------------|-------------|
 |1| Recommendation Generation Latency |                   |
-|2| Safety | Our application using jwt token in cookies. To prevent replay attack, we implemented refresh token service.  | 
+|2| Safety | Our application uses JWT tokens stored in cookies. To prevent replay attacks, we implemented a refresh token service and enforce short-lived access tokens with secure, HTTP-only cookies. | 
 |3| Privacy | | 
 |4| Deployment | | 
 |5| Data Caching | To show pandas's dataframe and provide explanation fastly, save selected stocks informations based on user's access patterns. |
