@@ -19,6 +19,7 @@ Our primary customers are individual investors who are interested in stock tradi
 
 # 4. Competitive Landscape
 <img alt="Image" src="https://github.com/user-attachments/assets/fb09524e-86b0-4030-b286-5d7cd0f9bbfe" />
+
 Compared to other financial advisory and market analysis services, Daily Insight is a unique platform where users can access personalized stock and market recommendations through an easy-to-use interface.
 
 In the competitive landscape, Daily Insight distinguishes itself both technically and service-wise. While existing services like Toss Securities and Seeking Alpha provide personalization and recommendations, they either require more effort from users (difficulty: Hard for Seeking Alpha) or lack ease of accessibility (Toss Securities is basic and easy but limited). Similarly, Moneytoring offers useful analysis, but the experience is more complex (Medium difficulty) and less intuitive for casual investors.
