@@ -18,6 +18,8 @@ Our primary customers are individual investors who are interested in stock tradi
 - Investors who value having objective, structured analysis delivered before the market opens to guide their daily decision-making
 
 # 4. Competitive Landscape
+<img width="3872" height="1210" alt="Image" src="https://github.com/user-attachments/assets/fb09524e-86b0-4030-b286-5d7cd0f9bbfe" />
+
 # 5. Functional Requirements
 ## 5.1 User Stories
 ### 5.1.1 Beginner Guidance
