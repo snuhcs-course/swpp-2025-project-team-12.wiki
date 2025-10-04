@@ -2,7 +2,7 @@
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | 2025.10.04 | First Version |
+| 1.0 | 2025.10.05 | First Version (End of Iteration 1) |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily invest. However, it is extremely difficult for individual investors to sift through vast amounts of information such as countless news articles, complex financial statements, and volatile stock price data to make informed investment decisions. 
