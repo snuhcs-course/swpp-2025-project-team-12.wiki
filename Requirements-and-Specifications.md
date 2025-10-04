@@ -47,3 +47,58 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 
 
 # 7. User Interface Requirements
+## 7.1 workflow
+
+## 7.2 views
+img 1 2
+### 7.2.1. splash screen
+### 7.2.2. starting page (Sign in/up menu)
+ - user can select whether they would sign in or sign up
+### 7.2.3
+img 1 2 3 4
+#### 7.2.3.a sign up
+##### 7.2.3.a.1 sign up
+ - user can create account with new id and pw
+##### 7.2.3.a.2 set interests
+ - show keywords related to stocks
+ - user can choose multiple interest among given keywords
+##### 7.2.3.a.3 set invest style
+ - user can choose only one invest style
+#### 7.2.3.b sign in
+ - user can log in with id and pw
+img 1 2 3
+### 7.2.4 home (list of recommendations)
+ - provide vertical list of recommendations for today
+ - each item includes brief information of stock and reason for recommendation
+ - user can scroll to bottom
+ - user can pull down to refresh
+ - user can select item to see details
+#### 7.2.4.1 no recommendations
+ - display that there is no recommendation today
+### 7.2.5 recommendation history
+ - provide vertical list of past recommendations
+ - each item includes brief information of stock and reason for recommendation
+ - user can scroll to bottom
+ - user can pull down to refresh
+ - user can select item to see details
+img 1 2
+### 7.2.6 stock recommendation
+ - provide details of stock and its recommendation
+ - details include name of the stock, market price with its graph, decription of the corporate, major indices indicate financial states, reason for the recommendation, and related articles with their links.
+ - user can scroll if the details contatin long information than the height of user's device
+ - user can go back to previous page
+### 7.2.7 index
+ - provide KOSPI/KOSDAQ index and their graphs
+ - provide brief descriptions of market conditions
+img 1 2 3 4 5
+###7.2.8 my profile
+ - user can check profile
+ - user can edit my profile (-> change pw)
+ - user can log out
+ - user can re-select interests
+ - user can re-select style
+ - user can go to settings
+### 7.2.9 settings
+ - user can set notifications for daily recommendation
+ - user can log out
+ - user can delete account
