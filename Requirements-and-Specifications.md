@@ -41,6 +41,11 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized recommendations that match my current focus.
 * Acceptance Criteria
 **Given** that the user is logged in and has already set initial interests, **when* the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
+### 5.1.7 Guest Access
+* User Story
+As a casual user who does not want to create an account, I want to access general stock recommendations without logging in, so that I can conveniently check today’s insights without sharing personal information.
+* Acceptance Criteria
+**Given** that the user is not logged in, **when** the user opens the app in the morning, **then** the system should display general stock recommendations based on daily market analysis without requiring any sign-up or login process.
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
