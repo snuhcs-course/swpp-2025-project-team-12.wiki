@@ -50,7 +50,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 ## 7.1 workflow
 <img width="1280" height="720" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
 
-## 7.2 views <br>
+## 7.2 views
 
 <img width="412" height="917" alt="Splash Screen" src="https://github.com/user-attachments/assets/8339acce-b029-451c-815d-da577f6c708a" />
 <img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/e5b7d34a-7eee-415a-afa1-918f65879a7a" />
@@ -75,10 +75,11 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 #### 7.2.3.b sign in
  - user can log in with id and pw
 
+<hr>
 <img width="412" height="917" alt="Home_Recommendation List" src="https://github.com/user-attachments/assets/7f8066cd-0d1e-404a-8cc2-cd1a45373678" />
 <img width="412" height="917" alt="Home_Recommendation List_No recommendation today" src="https://github.com/user-attachments/assets/7f353443-0847-437c-96f1-f546438687fe" />
 <img width="412" height="917" alt="Recommendation history" src="https://github.com/user-attachments/assets/0d6a0d15-501c-41c0-96f1-0caa34aae5cf" />
-
+<br>
 
 ### 7.2.4 home (list of recommendations)
  - provide vertical list of recommendations for today
@@ -95,8 +96,9 @@ As a proactive investor, I want to understand the detailed reasoning behind each
  - user can pull down to refresh
  - user can select item to see details
 
+<hr>
 <img width="412" height="1926" alt="Stock" src="https://github.com/user-attachments/assets/6223dd18-5bec-4eb5-8ae4-d8a2c1581dd8" />
-
+<br>
 
 ### 7.2.6 stock recommendation
  - provide details of stock and its recommendation
@@ -104,7 +106,9 @@ As a proactive investor, I want to understand the detailed reasoning behind each
  - user can scroll if the details contatin long information than the height of user's device
  - user can go back to previous page
 
+<hr>
 <img width="412" height="917" alt="Indices" src="https://github.com/user-attachments/assets/1568de2d-11ca-4886-94d7-cc860e9bcc4c" />
+<br>
 
 ### 7.2.7 index
  - provide KOSPI/KOSDAQ index and their graphs
