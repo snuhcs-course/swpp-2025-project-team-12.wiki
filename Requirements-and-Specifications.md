@@ -39,8 +39,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 # 6. Non-functional Requirements:
  | Requirement | Domain | Description |
 -| ------------|--------|-------------|
-1| | | |
-2| | | |
-3| | | | 
-4| | | | 
+1|             |        |             |
+
+
 # 7. User Interface Requirements
