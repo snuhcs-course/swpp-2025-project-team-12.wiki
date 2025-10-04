@@ -135,5 +135,43 @@ concept: ocean blue
 ]
 ```
 
+#### Price Financial Crawler
+
+* DataBase Path: f"s3://{bucket}/price-financial-info/year={year}/month={month}/market={market}/{date}.parquet"
+* Storage format: Pandas DataFrame
+```
+[
+    {
+        "ticker":"095570",
+        "name":"AJ네트웍스",
+        "market":"KOSPI",
+        "industry":"일반서비스",
+        "close":4310,
+        "change":35,
+        "change_rate":0.82,
+        "market_cap":195039391290,
+        "BPS":9902.0,
+        "PER":8.89,
+        "PBR":0.44,
+        "EPS":485.0,
+        "DIV":6.26,
+        "DPS":270.0,
+        "ROE":0.048980004
+    }
+]
+```
+
+#### Company Profile Crawler
+
+* DataBase Path: f"s3://{bucket}/company-profile/year={year}/month={month}/market={market}/{date}.parquet"
+* Storage format: Pandas DataFrame
+```
+[
+    {
+        "ticker":"095570",
+        "explanation":"동사는 2000년 OA기기 및 산업용 특수장비의 대여, 판매를 목적으로 설립되어 2013년 아주엘앤에프홀딩스와 합병 후 27개의 종속기업을 보유함. 파렛트, IT솔루션기기, 산업안전장비 렌탈과 베트남 냉장·냉동창고 임대, 유류도소매, H\/W 유통이 주요 사업임. 모바일, 서빙로봇, 키오스크 렌탈을 신규 런칭하고, 전국 유통망을 통해 판매와 유지보수로 로봇시장 입지를 강화하고 있음."
+    }
+]
+```
 
 # 3. testing plan (starting from iteration 3)
