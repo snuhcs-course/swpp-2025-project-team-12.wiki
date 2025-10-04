@@ -18,6 +18,9 @@
 
 # Date: 2025-10-03
 ## Chanwoo Kim
+- ✅ Yesterday: Work on Figma
+- 🔧 Today: Make user stories
+- ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: 
@@ -35,6 +38,9 @@
 
 # Date: 2025-10-02
 ## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on Figma
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: refactor S3 with client class, made interface for providing get, put
