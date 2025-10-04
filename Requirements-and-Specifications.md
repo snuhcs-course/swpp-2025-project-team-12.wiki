@@ -5,11 +5,18 @@
 | 1.0 | 2025.10.05 | First Version (End of Iteration 1) |
 
 # 2. Project Abstract
-Recently, public interest in stock investing has surged, creating an environment where anyone can easily invest. However, it is extremely difficult for individual investors to sift through vast amounts of information such as countless news articles, complex financial statements, and volatile stock price data to make informed investment decisions. 
-This project aims to solve this problem of information asymmetry and the difficulty of analysis.  By utilizing Large Language Model (LLM) technology, we intend to build a recommendation system that automatically analyzes massive datasets to provide direct assistance in investment decision-making. This allows users to make informed judgments based on objective, AI-analyzed data every morning before the market opens, saving them a significant amount of time and effort. This project is important and exciting because it lowers the barrier to entry into the complex stock market, empowering more people to engage in sound investing.
+Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
+
+This project aims to address that challenge by leveraging Large Language Model (LLM) technology. By automatically analyzing massive datasets, we will build a recommendation system that delivers clear, AI-driven insights every morning before the market opens. This system will save users significant time and effort while enabling them to make more informed judgments based on objective, systematically analyzed data.
+
+The importance of this project lies in lowering the entry barrier to the complex stock market. By providing reliable and easy-to-understand AI analysis, it empowers a broader range of people to engage in thoughtful and responsible investing.
 
 # 3. Customer
-Any individual investors who are interested in stock trading or find it difficult to analyze daily market information.
+Our primary customers are individual investors who are interested in stock trading but find it difficult to analyze daily market information. More specifically, this includes:
+- Individuals overwhelmed by the vast amount of market news and data but unsure which information truly matters
+- Those who want to quickly understand complex financial statements and company information
+- Investors who value having objective, structured analysis delivered before the market opens to guide their daily decision-making
+
 # 4. Competitive Landscape
 # 5. Functional Requirements
 ## 5.1 User Stories
