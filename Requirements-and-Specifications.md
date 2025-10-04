@@ -38,9 +38,12 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 **Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
 # 6. Non-functional Requirements:
 | | Requirement    | Domain      | Description |
-|-| ---------------|-------------|----------------------------------------------------|
+|-| ---------------|-------------|-------------|
 |1|                |             |             |
-|-|----------------|-------------|----------------------------------------------------|
+|2| | | |
+|3| | | | 
+|4| | | |
+|5| | | | 
 
 
 # 7. User Interface Requirements
