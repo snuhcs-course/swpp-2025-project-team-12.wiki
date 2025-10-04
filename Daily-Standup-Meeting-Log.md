@@ -28,6 +28,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Minkyun Seo
+- ✅ Yesterday: tune prompt for better output, make prompt git branch and push
+- 🔧 Today: write project abstract, customer, competitive landscape, Design document (financial & company profile crawler part)
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: rearranged branches (merge)
 - 🔧 Today: create demo for iter1
@@ -42,6 +45,9 @@
 - ⚠️ Blockers: None
 ## Jaemin Shim
 ## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: tune prompt for better output, make prompt git branch and push
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: rearrange git branches, check features, and create demo for iteration1
@@ -85,6 +91,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Implement structured output prompt code & test output
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: finished drawing service architecture, git flow
 - 🔧 Today: Weekly team meeting, check gemini api prompting(try gemini for stock recommendation without any resources)
