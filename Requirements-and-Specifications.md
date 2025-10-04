@@ -49,6 +49,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 # 7. User Interface Requirements
 ## 7.1 workflow
 <img width="1920" height="1080" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
+
 ## 7.2 views <br>
 
 <img width="412" height="917" alt="Splash Screen" src="https://github.com/user-attachments/assets/8339acce-b029-451c-815d-da577f6c708a" />
