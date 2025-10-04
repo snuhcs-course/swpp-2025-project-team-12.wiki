@@ -117,6 +117,23 @@ concept: ocean blue
 }
 ```
 
+#### Article Crawler
+* Endpoint: /articles/top50/
+* Request (GET)
+* Response
+```
+[
+  {
+    "title": "올트먼과 손잡은 이재용·최태원···삼성·SK, 오픈AI 초대형 데이터센터 구축 ‘스타게이트’ 참여한다 - 경향신문",
+    "url": "https://www.khan.co.kr/article/202510011846001",
+    "source": "khan",
+    "published_at": "Wed, 01 Oct 2025 09:46:00 GMT",
+    "fetched_at": "2025-10-02T00:43:44.511825+09:00",
+    "content": "공유하기 카카오톡 페이스북 X URL 복사 이메일 보기 설정 글자 크기 보통 크게 아주 크게 컬러 모드 라이트 다크 베이지 그린 컬러 모드 라이트 다크 베이지 그린 본문 요약 삼성그룹과 SK그룹이 오픈AI가 주도하는 초대형 글로벌 인공지능 데이터센터 구축 프로젝트 '스타게이트'에 참여한다. (...)
+    "content_length": 3504
+  }
+]
+```
 
 
 # 3. testing plan (starting from iteration 3)
