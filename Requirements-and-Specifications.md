@@ -50,7 +50,7 @@ As a casual user who does not want to create an account, I want to access genera
 | | Requirement    | Description |
 |-| ---------------|-------------|
 |1| Recommendation Generation Latency |                   |
-|2| Safety | Our application uses JWT tokens stored in cookies. To prevent replay attacks, we implemented a refresh token service and enforce short-lived access tokens with secure, HTTP-only cookies. And also we provide credible third-party login (Kakao, Naver, ...)| 
+|2| Safety | Our application uses JWT tokens stored in cookies. To prevent replay attacks, we implemented a refresh token service and enforce short-lived access tokens with secure, HTTP-only cookies. Also, we provide credible third-party login (Kakao, Naver, ...)| 
 |3| Privacy | We only collect minimal informations from users, including simple profile, and browsing patterns. And one cannot see other accounts' interest, patterns, and so on. | 
 |4| Deployment | | 
 |5| Data Caching | To display pandas DataFrames and provide explanations quickly, selected stock information is cached based on user access patterns using algorithm (LRU like something) |
