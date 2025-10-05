@@ -1,4 +1,8 @@
 # 1. Document Revision History
+| Version | Date | Description |
+|---------|------|-------------|
+| 1.0 | 2025.10.05 | First Version (End of Iteration 1) |
+
 # 2. System Design
 ## Wireframe
 wireframe from Figma <br>
