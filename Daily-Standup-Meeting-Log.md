@@ -20,9 +20,9 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: check git wiki and git branches
+- 🔧 Today: check all iteration 1 works
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -40,7 +40,7 @@
 ## Chanwoo Kim
 ## Donghun Lee
 ## Hyeongseo Youn
-- ✅ Yesterday: 
+- ✅ Yesterday: check git wiki and other documents 
 - 🔧 Today: check git wiki and git branches
 - ⚠️ Blockers: None
 ## Jaemin Shim
@@ -85,7 +85,7 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki 
 - 🔧 Today: work on git wiki & team task schedule, weekly team meeting 
-- ⚠️ Blockers:
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Solve the problem of redirecting to article URL
 - 🔧 Today: None
