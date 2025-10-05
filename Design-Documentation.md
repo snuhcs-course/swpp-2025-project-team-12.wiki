@@ -1,7 +1,8 @@
 # 1. Document Revision History
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | 2025.10.05 | First Version (End of Iteration 1) |
+| 1.0 | 2025.09.30 | Initial version |
+| 1.1 | 2025.10.04 | Added system design |
 
 # 2. System Design
 ## Wireframe
