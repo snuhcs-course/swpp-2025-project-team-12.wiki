@@ -2,7 +2,8 @@
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 1.0 | 2025.10.05 | First Version (End of Iteration 1) |
+| 1.0 | 2025.09.30 | initial version |
+| 1.1 | 2025.10.04 | added all contents |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
