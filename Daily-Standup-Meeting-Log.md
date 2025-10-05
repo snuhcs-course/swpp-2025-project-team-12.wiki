@@ -1,7 +1,13 @@
 # template
 # Date: 2025-XX-XX
 ## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 ## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -21,7 +27,7 @@
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: check git wiki and git branches
-- 🔧 Today: check all iteration 1 works
+- 🔧 Today: check all iteration 1 works 
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: 
