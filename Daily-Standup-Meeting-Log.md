@@ -41,7 +41,7 @@
 ## Donghun Lee
 ## Hyeongseo Youn
 - ✅ Yesterday: 
-- 🔧 Today: 
+- 🔧 Today: check git wiki and git branches
 - ⚠️ Blockers: None
 ## Jaemin Shim
 ## Minkyun Seo
@@ -60,8 +60,8 @@
 - ⚠️ Blockers: None
 ## Donghun Lee
 ## Hyeongseo Youn
-- ✅ Yesterday: 
-- 🔧 Today: 
+- ✅ Yesterday: work on git wiki & team task schedule, weekly team meeting 
+- 🔧 Today: check git wiki and other documents 
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
