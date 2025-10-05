@@ -31,8 +31,8 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Donghun Lee
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: Wrtie Documents on Non-functional requirements.
+- 🔧 Today: None
 - ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: check git wiki and git branches
@@ -57,8 +57,8 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Donghun Lee
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: None
+- 🔧 Today: Wrtie Documents on Non-functional requirements.
 - ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: check git wiki and other documents 
@@ -83,8 +83,8 @@
 - 🔧 Today: Make user stories, Work on Figma, Update Class Diagram, Update Design Documentation, Make minor fixes to MnABE's MarketIndex App
 - ⚠️ Blockers: None
 ## Donghun Lee
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: refactor S3 with client class, made interface for providing get, put
+- 🔧 Today: None
 - ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki & team task schedule, weekly team meeting 
