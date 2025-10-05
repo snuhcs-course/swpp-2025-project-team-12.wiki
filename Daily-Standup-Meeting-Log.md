@@ -17,6 +17,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Seunghyun Lee
 - ✅ Yesterday:
 - 🔧 Today:
@@ -24,7 +27,13 @@
 
 # Date: 2025-10-05
 ## Chanwoo Kim
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Donghun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: check git wiki and git branches
 - 🔧 Today: check all iteration 1 works 
@@ -44,7 +53,13 @@
 
 # Date: 2025-10-04
 ## Chanwoo Kim
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Donghun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: check git wiki and other documents 
 - 🔧 Today: check git wiki and git branches
@@ -68,6 +83,9 @@
 - 🔧 Today: Make user stories, Work on Figma, Update Class Diagram, Update Design Documentation, Make minor fixes to MnABE's MarketIndex App
 - ⚠️ Blockers: None
 ## Donghun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Hyeongseo Youn
 - ✅ Yesterday: work on git wiki & team task schedule, weekly team meeting 
 - 🔧 Today: check git wiki and other documents 
@@ -77,6 +95,9 @@
 - 🔧 Today: Make user stories
 - ⚠️ Blockers: None
 ## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Seunghyun Lee
 - ✅ Yesterday: check gemini api call and try sample stock recommendation (without resources from features)
 - 🔧 Today: rearrange git branches, check features, and create demo for iteration1
@@ -123,6 +144,9 @@
 - 🔧 Today: Solve the problem of redirecting to article URL
 - ⚠️ Blockers: None
 ## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
 ## Seunghyun Lee
 - ✅ Yesterday: finished drawing wireframe
 - 🔧 Today: work on drawing service architecture
