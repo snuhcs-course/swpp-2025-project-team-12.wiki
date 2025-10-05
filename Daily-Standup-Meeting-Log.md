@@ -44,6 +44,9 @@
 - 🔧 Today: check git wiki and git branches
 - ⚠️ Blockers: None
 ## Jaemin Shim
+- ✅ Yesterday: Make user stories
+- 🔧 Today: Write design documents of article crawling
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: tune prompt for better output, make prompt git branch and push
