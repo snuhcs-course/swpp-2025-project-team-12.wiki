@@ -27,9 +27,9 @@
 
 # Date: 2025-10-07
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -53,9 +53,9 @@
 
 # Date: 2025-10-06
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -79,9 +79,9 @@
 
 # Date: 2025-10-05
 ## Chanwoo Kim
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Work on Figma, Make minor fixes to MnABE's MarketIndex App
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Wrtie Documents on Non-functional requirements.
 - 🔧 Today: None
@@ -105,9 +105,9 @@
 
 # Date: 2025-10-04
 ## Chanwoo Kim
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Make user stories, Work on Figma, Update Class Diagram, Update Design Documentation, Make minor fixes to MnABE's MarketIndex App
+- 🔧 Today: Work on Figma, Make minor fixes to MnABE's MarketIndex App
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Wrtie Documents on Non-functional requirements.
