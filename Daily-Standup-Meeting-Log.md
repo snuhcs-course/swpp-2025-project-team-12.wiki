@@ -1,5 +1,5 @@
 # template
-# Date: 2025-XX-XX
+# Date: 2025-10-09
 ## Chanwoo Kim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -13,9 +13,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -39,9 +39,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -65,9 +65,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -91,9 +91,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -117,9 +117,9 @@
 - 🔧 Today: check all iteration 1 works 
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Write design documents of article crawling
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: tune prompt for better output, make prompt git branch and push
 - 🔧 Today: write project abstract, customer, competitive landscape, Design document (financial & company profile crawler part)
