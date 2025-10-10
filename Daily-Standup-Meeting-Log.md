@@ -1,5 +1,5 @@
 # template
-# Date: 2025-10-09
+# Date: 2025-XX-XX
 ## Chanwoo Kim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -12,6 +12,58 @@
 - ✅ Yesterday: 
 - 🔧 Today: 
 - ⚠️ Blockers: 
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-10
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-09
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: None
@@ -36,7 +88,7 @@
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today: 
+- 🔧 Today: None
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
