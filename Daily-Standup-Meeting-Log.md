@@ -53,9 +53,9 @@
 
 # Date: 2025-10-09
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today: 
