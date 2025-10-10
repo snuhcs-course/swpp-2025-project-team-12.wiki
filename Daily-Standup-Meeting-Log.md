@@ -31,9 +31,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Basic User system implementation (login/logout/signup/withdraw)
+- 🔧 Today: User interests history, profile image, name setting implementation
+- ⚠️ Blockers: S3 Access Issue
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: None
@@ -57,9 +57,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: Basic User system implementation (login/logout/signup/withdraw)
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: None
