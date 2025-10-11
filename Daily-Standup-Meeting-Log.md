@@ -27,9 +27,9 @@
 
 # Date: 2025-10-10
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Basic User system implementation (login/logout/signup/withdraw)
 - 🔧 Today: User interests history, profile image, name setting implementation
