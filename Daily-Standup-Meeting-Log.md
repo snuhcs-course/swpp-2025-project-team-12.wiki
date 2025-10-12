@@ -35,9 +35,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday: 
+- ✅ Yesterday: None
 - 🔧 Today: 
-- ⚠️ Blockers: 
+- ⚠️ Blockers: Choosing which Figma wireframe to implement
 ## Jaemin Shim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -61,9 +61,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: 
 - 🔧 Today: 
