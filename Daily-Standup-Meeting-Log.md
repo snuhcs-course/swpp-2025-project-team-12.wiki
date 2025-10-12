@@ -25,6 +25,58 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 
+# Date: 2025-10-12
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Specify exact dependencies for our Android Studio Project, create it, set up Design System, create bottom navigation 
+- ⚠️ Blockers: Choosing which Figma wireframe to implement
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-11
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
 # Date: 2025-10-10
 ## Chanwoo Kim
 - ✅ Yesterday: None
