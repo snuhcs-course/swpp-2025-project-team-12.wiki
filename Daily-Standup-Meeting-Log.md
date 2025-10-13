@@ -1,5 +1,5 @@
 # template
-# Date: 2025-XX-XX
+# Date: 2025-10-13
 ## Chanwoo Kim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -13,9 +13,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Merged git requests
+- 🔧 Today: resolved conflicts of request and bugs of API
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -39,9 +39,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: Choosing which Figma wireframe to implement
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Made API which reads DB/S3
+- 🔧 Today: Merged git requests
+- ⚠️ Blockers: many conflicts appeared
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -65,9 +65,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: Made API which reads DB/S3
+- ⚠️ Blockers: DB scheme was not confirmed yet
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
