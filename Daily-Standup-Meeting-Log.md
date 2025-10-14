@@ -35,8 +35,8 @@
 - 🔧 Today:
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday: implement Home screen, history screen, KOSPI & KOSDAQ screen
-- 🔧 Today: implement Home screen, history screen, KOSPI & KOSDAQ screen
+- ✅ Yesterday: implement Home screen, history screen
+- 🔧 Today: implement Home screen, history screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: 
@@ -62,7 +62,7 @@
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen 
-- 🔧 Today: implement Home screen, history screen, KOSPI & KOSDAQ screen
+- 🔧 Today: implement Home screen, history screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: 
