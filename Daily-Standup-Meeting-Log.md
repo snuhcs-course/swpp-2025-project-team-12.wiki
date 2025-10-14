@@ -61,7 +61,7 @@
 - 🔧 Today:
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday:  implement Home screen
+- ✅ Yesterday: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen 
 - 🔧 Today: implement Home screen, history screen, KOSPI & KOSDAQ screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
@@ -88,7 +88,7 @@
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen (AI-powered stock recommendation lists)
+- 🔧 Today: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen 
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Merged git requests
