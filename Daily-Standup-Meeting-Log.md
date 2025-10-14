@@ -5,8 +5,8 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
+- ✅ Yesterday: None
+- 🔧 Today: Review PR Api #10
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: 
@@ -31,9 +31,9 @@
 - 🔧 Today: Specify exact dependencies for our Android Studio Project, create it, set up Design System, create bottom navigation 
 - ⚠️ Blockers: Choosing which Figma wireframe to implement
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: 
@@ -57,9 +57,9 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: User interests history, profile image, name setting implementation
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: None
