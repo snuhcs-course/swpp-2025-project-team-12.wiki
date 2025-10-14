@@ -1,4 +1,82 @@
 # template
+# Date: 2025-10-XX
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-15
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: implement Home screen, history screen, KOSPI & KOSDAQ screen
+- 🔧 Today: implement Home screen, history screen, KOSPI & KOSDAQ screen
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+# Date: 2025-10-14
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday:  implement Home screen
+- 🔧 Today: implement Home screen, history screen, KOSPI & KOSDAQ screen
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
 # Date: 2025-10-13
 ## Chanwoo Kim
 - ✅ Yesterday: 
@@ -9,9 +87,9 @@
 - 🔧 Today: Review PR Api #10
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen (AI-powered stock recommendation lists)
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Merged git requests
 - 🔧 Today: resolved conflicts of request and bugs of API
@@ -36,8 +114,8 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today: 
-- ⚠️ Blockers: Choosing which Figma wireframe to implement
+- 🔧 Today: None
+- ⚠️ Blockers:  None
 ## Jaemin Shim
 - ✅ Yesterday: Made API which reads DB/S3
 - 🔧 Today: Merged git requests
