@@ -25,6 +25,32 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 
+# Date: 2025-10-16
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: implement Home screen, history screen
+- 🔧 Today: implement Home screen, history screen
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
 # Date: 2025-10-15
 ## Chanwoo Kim
 - ✅ Yesterday: 
