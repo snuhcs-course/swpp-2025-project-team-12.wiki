@@ -12,7 +12,7 @@
   - please make new branches for each tasks from the branch before task.
   - And write dependencies between PRs explicitly.
 
-- except dev, release, demo / follow the rules below.
+- Follow the rules below. (except dev, release, demo)
   - feat/(new features, new functions, and so on)
   - fix/(explanation of bug) 
   - refactor/(explanation of refactor)
