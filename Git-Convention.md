@@ -8,10 +8,12 @@
 - feat/(new features, new functions, and so on)
 - fix/(explanation of bug) 
 - refactor/(explanation of refactor)
-- merge/(explanation of conflict) [Recommand do not use this tag for branch, you will do merge task in dev branch mainly]
+- merge/(explanation of conflict) [Recommend do not use this tag for branch, you will do merge task in dev branch mainly]
 
 ## commit convention
 - the proper number of commits for one task is 2-4
+- - (But, it's case by caes. Or, add unexpected task!)
+- 
 
 
 ## PR convention
