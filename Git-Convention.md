@@ -34,7 +34,8 @@
 
 
 ## PR convention (2025-10-17)
-- Write [P# or A#] in front of the title of PR.
+- PR title template:
+  - [P# or A#]: (~~~ task name ~~~)
 - Fill the PR template's content.
 - Request review to PM or anyone else.
 - We didn't block merge, but recommend getting review
