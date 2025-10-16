@@ -17,16 +17,17 @@
   - refactor/(explanation of refactor)
   - env/(new packages, removed pacakages, gradle settings, .gitignore, and so on)
   - merge/(explanation of conflict)
-    - [Recommend do not use this tag for branch, you will do merge task in dev branch mainly]
+    - [Recommend to do not using this tag for branch, you will do merge task in dev branch mainly]
 
 ## commit convention (2025-10-17)
 - You have to show changes in commit by brief commit messages.
-- Simple guideline for split commits is using tags.
-  - feat/~~~
-  - fix/~~~
-  - refactor/~~~
-  - env/~~~
-  - merge/~~~ (optional)
+- One commit can have a atomic change or molecular change.
+- Simple guideline for split commits is seperate chages by commit tags
+  - feat: ~~~
+  - fix: ~~~
+  - refactor: ~~~
+  - env: ~~~
+  - merge: ~~~ (optional)
 
 
 ## PR convention (2025-10-17)
