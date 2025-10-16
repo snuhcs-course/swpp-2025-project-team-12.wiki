@@ -12,10 +12,10 @@
   - please make new branches for each tasks from the branch before task.
   - And write dependencies between PRs explicitly.
 
-- Follow the rules below. (except dev, release, demo)
+- Follow the rules below (tag/~~~brief explaination~~~). (except dev, release, demo)
   - feat/(new features, new functions, and so on)
-  - fix/(explanation of bug) 
-  - refactor/(explanation of refactor)
+  - fix/(bug) 
+  - refactor/(title of refactor)
   - env/(new packages, removed pacakages, gradle settings, .gitignore, and so on)
   - merge/(explanation of conflict)
     - [Recommend to do not using this tag for branch, you will do merge task in dev branch mainly]
@@ -26,6 +26,7 @@
   - Note. too many commits are bad. Then, it becomes difficult to track commit later.
   - Duplicated commit messages also.
 - Simple guideline for split commits is seperate chages by commit tags.
+  - init: ~~~ 
   - feat: ~~~
   - fix: ~~~
   - refactor: ~~~
