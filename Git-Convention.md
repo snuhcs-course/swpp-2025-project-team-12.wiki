@@ -2,15 +2,16 @@
 - Use development, release, and each feature branch separately
 - The release branch is for the demo release
 - The main branch is for deployment
-- Don't start general task branch from demo, release. Ensure that new branches refer dev branch.
+- Don't start branches from demo or release. Ensure that new branches are from the dev branch.
 - Don't push commits to dev directly (except emergency cases).
 - Delete branch after done tasks (PR merged).
 
 ## branch convention (2025-10-17)
-- branch is unit for one task. (or simple managements, bugs, ...)
+- branch is unit for one task.
   - Even if you want to several tasks in one branch, 
   - please make new branches for each tasks from the branch before task.
   - And write dependencies between PRs explicitly.
+
 - except dev, release, demo / follow the rules below.
   - feat/(new features, new functions, and so on)
   - fix/(explanation of bug) 
@@ -20,9 +21,11 @@
     - [Recommend to do not using this tag for branch, you will do merge task in dev branch mainly]
 
 ## commit convention (2025-10-17)
-- You have to show changes in commit by brief commit messages.
+- You have to show changes in commits by brief commit messages.
 - One commit can have a atomic change or molecular change.
-- Simple guideline for split commits is seperate chages by commit tags
+  - Note. too many commits are bad. Then, it becomes difficult to track commit later.
+  - Duplicated commit messages also.
+- Simple guideline for split commits is seperate chages by commit tags.
   - feat: ~~~
   - fix: ~~~
   - refactor: ~~~
