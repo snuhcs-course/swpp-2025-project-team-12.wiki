@@ -3,7 +3,7 @@
 - The release branch is for the demo release
 - The main branch is for deployment
 - Don't start branches from demo or release. Ensure that new branches are from the dev branch.
-- Don't push commits to dev directly (except emergency cases).
+- Don't push commits to dev directly (except SPECIAL cases).
 - Delete branch after done tasks (PR merged).
 
 ## branch convention (2025-10-17 updated)
