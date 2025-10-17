@@ -68,7 +68,7 @@ As a casual user who does not want to create an account, I want to access genera
 ### 5.1.8 Personalized Recommendation
 * User Story:
 As a registered user, I want to receive personalized stock recommendations based on my interests and risk appetite, so that I can make better investment decisions.
-*Acceptance Criteria:
+* Acceptance Criteria:
 **Given** that the system has collected daily market data and user preferences, **when** the user opens the app in the morning, **then** the app should show a personalized list of 5–10 stock recommendations
 with clear reasoning and news references.
 # 6. Non-functional Requirements:
