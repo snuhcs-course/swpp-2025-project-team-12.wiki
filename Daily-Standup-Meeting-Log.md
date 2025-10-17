@@ -43,9 +43,9 @@
 - 🔧 Today:
 - ⚠️ Blockers: 
 ## Minkyun Seo
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Refine Input, Output, Prompt Template in Various Situation
+- 🔧 Today: Draw Diagrams and Organize White Paper for Prompting
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday:
 - 🔧 Today:
@@ -69,9 +69,9 @@
 - 🔧 Today:
 - ⚠️ Blockers: 
 ## Minkyun Seo
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: None
+- 🔧 Today: Refine input, output, prompt template in various situation.
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday:
 - 🔧 Today:
