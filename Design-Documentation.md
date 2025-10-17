@@ -375,3 +375,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 ---
 
 # 3. testing plan (starting from iteration 3)
+## 3.1 Development Testing
+### 3.1.1 Frontend (Android)
+### 3.1.2 Backend (Django REST)
+## 3.2 Acceptance Testing
