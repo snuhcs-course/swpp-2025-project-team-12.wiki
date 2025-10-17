@@ -3,6 +3,7 @@
 |---------|------|-------------|
 | 1.0 | 2025.09.30 | Initial version |
 | 1.1 | 2025.10.04 | Modified system design |
+| 1.2 | 2025.10.18 | Complemented system design |
 
 # 2. System Design
 ## 2.1 Wireframe & UI Concept
