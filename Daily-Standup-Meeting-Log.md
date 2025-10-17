@@ -25,6 +25,32 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 
+# Date: 2025-10-17
+## Chanwoo Kim
+- ✅ Yesterday: Implement Market Index Fragment, Stock Index Detail Fragment, Apply Material 3 Appbar
+- 🔧 Today: Pull Request FE_MarketIndex branch to FE_Main, Check Pull Reqeust of FE_REC to FE_Main, FE+BE Integration for Market Index Fragment
+- ⚠️ Blockers: No running backend endpoint to use
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
 # Date: 2025-10-16
 ## Chanwoo Kim
 - ✅ Yesterday: Work on Material Design 3 implementation
