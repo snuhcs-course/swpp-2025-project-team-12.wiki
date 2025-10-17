@@ -1,5 +1,5 @@
 # template
-# Date: 2025-10-XX
+# Date: 2025-10-18
 ## Chanwoo Kim
 - ✅ Yesterday: 
 - 🔧 Today: 
@@ -13,9 +13,9 @@
 - 🔧 Today:
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: Modified API by DB schemes
+- 🔧 Today: Complemented design documents
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
@@ -39,9 +39,9 @@
 - 🔧 Today:
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: Automated article/stockIndex crawler by GCP compute engine
+- 🔧 Today: Modified API by DB schemes
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: Draw Diagrams and Organize White Paper for Prompting
 - 🔧 Today: LLM Caller Implementation
@@ -65,9 +65,9 @@
 - 🔧 Today: implement Home screen, history screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: Tried to automate article/stockIndex crawler by ec2
+- 🔧 Today: Automated article/stockIndex crawler by GCP compute engine
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: Refine Input, Output, Prompt Template in Various Situation
 - 🔧 Today: Draw Diagrams and Organize White Paper for Prompting
@@ -91,9 +91,9 @@
 - 🔧 Today: implement Home screen, history screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: Tried to automate article/stockIndex crawler by ec2
+- ⚠️ Blockers: Failed to automate article crawler
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: Refine input, output, prompt template in various situation.
@@ -117,9 +117,9 @@
 - 🔧 Today: implement Home screen, history screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: resolved conflicts of request and bugs of API
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
