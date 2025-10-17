@@ -65,6 +65,12 @@ As a flexible investor, I want to modify my investment interests frequently, so 
 As a casual user who does not want to create an account, I want to access general stock recommendations without logging in, so that I can conveniently check today’s insights without sharing personal information.
 * Acceptance Criteria
 **Given** that the user is not logged in, **when** the user opens the app in the morning, **then** the system should display general stock recommendations based on daily market analysis without requiring any sign-up or login process.
+### 5.1.8 Personalized Recommendation
+* User Story:
+As a registered user, I want to receive personalized stock recommendations based on my interests and risk appetite, so that I can make better investment decisions.
+*Acceptance Criteria:
+**Given** that the system has collected daily market data and user preferences, **when** the user opens the app in the morning, **then** the app should show a personalized list of 5–10 stock recommendations
+with clear reasoning and news references.
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
