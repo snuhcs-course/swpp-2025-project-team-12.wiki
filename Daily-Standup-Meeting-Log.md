@@ -44,7 +44,7 @@
 - ⚠️ Blockers: 
 ## Minkyun Seo
 - ✅ Yesterday: Draw Diagrams and Organize White Paper for Prompting
-- 🔧 Today: .
+- 🔧 Today: LLM Caller Implementation
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday:
