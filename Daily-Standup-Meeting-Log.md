@@ -27,9 +27,9 @@
 
 # Date: 2025-10-16
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Work on Material Design 3 implementation
+- 🔧 Today: Implement Market Index Fragment, Stock Index Detail Fragment, Apply Material 3 Appbar
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today:
@@ -53,9 +53,9 @@
 
 # Date: 2025-10-15
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Work on Material Design 3 implementation
+- 🔧 Today: Work on Material Design 3 implementation
+- ⚠️ Blockers: Learning curve for Kotlin/XML
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today:
@@ -79,9 +79,9 @@
 
 # Date: 2025-10-14
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Work on Material Design 3 implementation
+- 🔧 Today: Work on Material Design 3 implementation
+- ⚠️ Blockers: Learning curve for Kotlin/XML
 ## Donghun Lee
 - ✅ Yesterday: 
 - 🔧 Today:
@@ -105,9 +105,9 @@
 
 # Date: 2025-10-13
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Specify exact dependencies for our Android Studio Project, create it, set up Design System, create bottom navigation 
+- 🔧 Today: Work on Material Design 3 implementation
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Review PR Api #10
