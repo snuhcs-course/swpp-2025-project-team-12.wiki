@@ -31,8 +31,8 @@
 - 🔧 Today: Pull Request FE_MarketIndex branch to FE_Main, Check Pull Reqeust of FE_REC to FE_Main, FE+BE Integration for Market Index Fragment
 - ⚠️ Blockers: No running backend endpoint to use
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
+- ✅ Yesterday: None 
+- 🔧 Today: Refine git convention and user system (feat investment strategy, and so on ... please refer PR)
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday:
@@ -57,8 +57,8 @@
 - 🔧 Today: Implement Market Index Fragment, Stock Index Detail Fragment, Apply Material 3 Appbar
 - ⚠️ Blockers: None
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: implement Home screen, history screen
@@ -83,8 +83,8 @@
 - 🔧 Today: Work on Material Design 3 implementation
 - ⚠️ Blockers: Learning curve for Kotlin/XML
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: implement Home screen, history screen
@@ -109,9 +109,9 @@
 - 🔧 Today: Work on Material Design 3 implementation
 - ⚠️ Blockers: Learning curve for Kotlin/XML
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
-- ⚠️ Blockers: 
+- ✅ Yesterday: Review PR Api #10
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: made new branch FE_REC from branch MnA_FE then merge with branch FE and implement Home screen 
 - 🔧 Today: implement Home screen, history screen
