@@ -56,21 +56,33 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 **Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
 **Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
 ### 5.1.6 Interest Update
-* User Story
+* User Story  
 As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized recommendations that match my current focus.
-* Acceptance Criteria
+* Acceptance Criteria  
 **Given** that the user is logged in and has already set initial interests, **when* the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
 ### 5.1.7 Guest Access
-* User Story
+* User Story  
 As a casual user who does not want to create an account, I want to access general stock recommendations without logging in, so that I can conveniently check today’s insights without sharing personal information.
-* Acceptance Criteria
+* Acceptance Criteria  
 **Given** that the user is not logged in, **when** the user opens the app in the morning, **then** the system should display general stock recommendations based on daily market analysis without requiring any sign-up or login process.
 ### 5.1.8 Personalized Recommendation
-* User Story:
+* User Story  
 As a registered user, I want to receive personalized stock recommendations based on my interests and risk appetite, so that I can make better investment decisions.
-* Acceptance Criteria:
+* Acceptance Criteria  
 **Given** that the system has collected daily market data and user preferences, **when** the user opens the app in the morning, **then** the app should show a personalized list of 5–10 stock recommendations
 with clear reasoning and news references.
+
+## 5.2 Good Recommendation Criteria (Revised for Tag-Based Personalization)
+To define what makes a “good” recommendation in Daily Insight (tag-based):
+* Precision@K: ratio of top-K recommended stocks that outperform KOSPI/KOSDAQ next-day returns.
+* Tag Relevance: All personalized recommendations must match the user’s selected interest tags.
+* Exposure Control: No duplication of the same issuer/share class within a day’s list.
+* Explainability: each pick must include reasoning tied to relevant news and/or key financial metrics.
+* Risk Control: when RSI/volatility (and similar regime signals) breach thresholds, switch to “Hold” mode instead of issuing new buy suggestions; show the reason.
+
+
+These criteria ensure recommendations are accurate, strictly aligned with user-selected tags, and controlled against over-concentration, while remaining transparent and risk-aware.
+
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
