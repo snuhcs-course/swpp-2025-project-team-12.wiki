@@ -1,6 +1,8 @@
 Don't remove entry (instead, write rejected, accepted)
 
-# Provide Reply
+# High quality visualization of informations (2025-10-16)
+
+# Provide Reply (interaction between users)
 
 # Self Reprospective on recommendation
 
