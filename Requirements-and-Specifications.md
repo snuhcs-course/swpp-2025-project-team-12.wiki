@@ -95,97 +95,179 @@ These criteria ensure recommendations are accurate, strictly aligned with user-s
 
 
 # 7. User Interface Requirements
-## 7.1 workflow
+## 7.1 workflow (Screen Transitions)
+The screen flow of Daily Insight proceeds as follows:
 <img width="1280" height="720" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
+1. **Start App**  
+   - If a **valid refresh token** exists → move directly to **Home (List of Stock Recommendations)**.  
+   - If the token is **invalid or absent** → go to **Sign in / up menu**.
+
+2. **Sign in / up menu**  
+   - User can choose either **Sign in** or **Sign up**.  
+   - After successful login → move to **Home**.  
+   - After successful sign-up → proceed to **Set Interests** → **Set Investment Style**, then move to **Home**.
+
+3. **Home (List of Stock Recommendations)**  
+   - Displays daily personalized recommendations.  
+   - Navigation bar allows transitions to:  
+     - **Recommendation History**  
+     - **Index Information (KOSPI / KOSDAQ)**  
+     - **My Profile**  
+   - Selecting a stock item → opens **Stock Recommendation (Detail)** page.  
+   - “No data” → triggers fallback screen (“No recommendation today”).
+
+4. **Stock Recommendation (Detail)**  
+   - Shows reasoning, related news, and financial information.  
+   - **Return button** → back to **Home**.
+
+5. **Recommendation History**  
+   - Displays previous recommendation lists with corresponding dates.  
+   - Selecting a past item → opens its detail page.  
+   - **Return button** → back to **Home**.
+
+6. **My Profile**  
+   - Allows access to:  
+     - **Edit Profile** (→ **Change Password**)  
+     - **Re-select Interests**  
+     - **Select Investment Style**  
+     - **Settings** (→ **Set Notifications**)  
+   - **Logout** → return to **Sign in / up menu**.
+
+7. **Failure and Exceptional Cases**  
+   - **Invalid token** → redirected to **Sign in / up menu**.  
+   - **Network timeout or API failure** → show error popup with “Retry” option.  
+   - **Empty data** → show “No recommendation today” fallback screen.  
+   - **LLM reasoning unavailable** → display cached data with a “Partial Analysis” notice.
 
 ## 7.2 views
 
+---
+
+### 7.2.1 Splash / Start App
 <img width="412" height="917" alt="Splash Screen" src="https://github.com/user-attachments/assets/8339acce-b029-451c-815d-da577f6c708a" />
 <img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/e5b7d34a-7eee-415a-afa1-918f65879a7a" />
 
-### 7.2.1. splash screen
-### 7.2.2. starting page (Sign in/up menu)
- - user can select whether they would sign in or sign up
+* Automatically checks refresh token validity.  
+* If valid → moves to **Home**.  
+* If invalid → moves to **Sign in / up menu**.
 
-<hr>
+**Failure Case Handling**
+TODO
 
-### 7.2.3
+---
+
+### 7.2.2 Sign in / up Menu
 <img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/7b74f163-5487-4df7-87ce-1895e36a6f94" />
 <img width="412" height="917" alt="Create profile" src="https://github.com/user-attachments/assets/07097683-65da-4550-91ee-2071e7fb5594" />
 <img width="412" height="917" alt="Create profile_2" src="https://github.com/user-attachments/assets/7f2effab-0d44-413c-996a-442859c6a4a4" />
 <img width="412" height="917" alt="Sign in" src="https://github.com/user-attachments/assets/08ff7885-0086-4ad7-80fe-0e983c6e3de4" />
 
-#### 7.2.3.a sign up
-##### 7.2.3.a.1 sign up
- - user can create account with new id and pw
-##### 7.2.3.a.2 set interests
- - show keywords related to stocks
- - user can choose multiple interest among given keywords
-##### 7.2.3.a.3 set invest style
- - user can choose only one invest style
-#### 7.2.3.b sign in
- - user can log in with id and pw
+* User selects **Sign in** or **Sign up**.  
+* Provides quick access for guest mode in future extension.
 
-<hr>
+**Failure Case Handling**
+TODO
+
+---
+
+### 7.2.3 Sign in
+- Input ID and password to log in.  
+- On success → move to **Home**.
+
+**Failure Case Handling**
+- Invalid ID/PW → TODO
+
+---
+
+### 7.2.4 Sign up → Set Interests → Set Investment Style
+- Multi-step registration:  
+  1. Create account (ID + password)  
+  2. Choose interest tags (e.g., semiconductor, bio, finance)  
+  3. Select investment style (aggressive, balanced, conservative)  
+- On completion → move to **Home**.
+
+**Failure Case Handling**
+- Missing fields → TODO
+
+---
+
+### 7.2.5 Home (List of Stock Recommendations)
 <img width="412" height="917" alt="Home_Recommendation List" src="https://github.com/user-attachments/assets/7f8066cd-0d1e-404a-8cc2-cd1a45373678" />
 <img width="412" height="917" alt="Home_Recommendation List_No recommendation today" src="https://github.com/user-attachments/assets/7f353443-0847-437c-96f1-f546438687fe" />
+
+- Default landing page after login.  
+- Displays daily personalized recommendations based on user’s tags and risk style.  
+- Navigation bar links to: **History**, **Index Info**, **My Profile**.  
+- Pull down to refresh data.  
+- Tap stock item → **Stock Recommendation Detail**.
+
+**Failure Case Handling**
+- Empty recommendation list → show “No recommendation today.”  
+- Network offline → TODO
+
+---
+
+### 7.2.6 Stock Recommendation (Detail)
 <img width="412" height="917" alt="Recommendation history" src="https://github.com/user-attachments/assets/0d6a0d15-501c-41c0-96f1-0caa34aae5cf" />
-<br>
 
-### 7.2.4 home (list of recommendations)
- - provide vertical list of recommendations for today
- - each item includes brief information of stock and reason for recommendation
- - user can scroll to bottom
- - user can pull down to refresh
- - user can select item to see details
-#### 7.2.4.1 no recommendations
- - display that there is no recommendation today
-### 7.2.5 recommendation history
- - provide vertical list of past recommendations
- - each item includes brief information of stock and reason for recommendation
- - user can scroll to bottom
- - user can pull down to refresh
- - user can select item to see details
+- Shows selected stock’s name, price graph, financial indices, reasoning text, and related news links.  
+- Scrollable content.  
+- Return button → back to Home.
+**Failure Case Handling**
+- News unavailable → hide news section + note “News data unavailable today.”
 
-<hr>
+---
+
+### 7.2.7 Recommendation History
 <img width="412" height="1926" alt="Stock" src="https://github.com/user-attachments/assets/6223dd18-5bec-4eb5-8ae4-d8a2c1581dd8" />
-<br>
 
-### 7.2.6 stock recommendation
- - provide details of stock and its recommendation
- - details include name of the stock, market price with its graph, decription of the corporate, major indices indicate financial states, reason for the recommendation, and related articles with their links.
- - user can scroll if the details contatin long information than the height of user's device
- - user can go back to previous page
+- Lists past recommendations chronologically.  
+- Each item shows summary and recommendation date.  
+- Tap item → detail view.
 
-<hr>
+**Failure Case Handling**
+- No history data → text “No recommendation history available.”  
+TODO
+
+---
+
+### 7.2.8 Index Information (KOSPI / KOSDAQ)
 <img width="412" height="917" alt="Indices" src="https://github.com/user-attachments/assets/1568de2d-11ca-4886-94d7-cc860e9bcc4c" />
-<br>
 
-### 7.2.7 index
- - provide KOSPI/KOSDAQ index and their graphs
- - provide brief descriptions of market conditions
+- Shows latest index numbers, graph, and short commentary on market trend.  
+- Swipe or tab to switch between KOSPI and KOSDAQ.
 
-<hr>
+**Failure Case Handling**
+TODO
+
+---
+
+### 7.2.9 My Profile
 <img width="412" height="917" alt="User profile" src="https://github.com/user-attachments/assets/e42fc68c-0e0e-4040-9e01-68ba3fc4164d" />
 <img width="412" height="917" alt="Change interest" src="https://github.com/user-attachments/assets/65e8d043-03fd-425c-8225-862478d0330a" />
 <img width="412" height="917" alt="change info" src="https://github.com/user-attachments/assets/d3d8bb98-b13c-4f27-aecf-de4c2bf83c1e" />
 <img width="412" height="917" alt="Change PW" src="https://github.com/user-attachments/assets/0dabc106-2411-4c5d-b141-d92c4f577716" />
-<br>
 
-### 7.2.8 my profile
- - user can check profile
- - user can edit my profile (-> change pw)
- - user can log out
- - user can re-select interests
- - user can re-select style
- - user can go to settings
+- Displays user information and preferences.  
+- Allows:  
+  - **Edit Profile → Change Password**  
+  - **Re-select Interests**  
+  - **Select Investment Style**  
+  - **Settings → Set Notifications**  
+  - **Logout**
 
-<hr>
+**Failure Case Handling**
+TODO
+
+---
+
+### 7.2.10 Settings
 <img width="412" height="917" alt="Settings" src="https://github.com/user-attachments/assets/46404bc8-58db-440a-b9c9-344511cda3f2" />
 <img width="412" height="917" alt="Alarm settings" src="https://github.com/user-attachments/assets/991d0125-c165-4eb0-8b1f-85ced7882dd0" />
-<br>
 
-### 7.2.9 settings
- - user can set notifications for daily recommendation
- - user can log out
- - user can delete account
+- Manage daily notification options and account preferences.  
+- Delete account → confirmation popup before execution.
+
+**Failure Case Handling**
+- Permission denied → “Notification permission not granted.”  
+- Delete error → “Account removal failed – please contact support.”
