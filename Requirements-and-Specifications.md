@@ -152,7 +152,7 @@ The screen flow of Daily Insight proceeds as follows:
 * If invalid → moves to **Sign in / up menu**.
 
 **Failure Case Handling**
-TODO
+- TODO
 
 ---
 
@@ -166,7 +166,7 @@ TODO
 * Provides quick access for guest mode in future extension.
 
 **Failure Case Handling**
-TODO
+- TODO
 
 ---
 
@@ -210,11 +210,21 @@ TODO
 ### 7.2.6 Stock Recommendation (Detail)
 <img width="412" height="917" alt="Recommendation history" src="https://github.com/user-attachments/assets/0d6a0d15-501c-41c0-96f1-0caa34aae5cf" />
 
-- Shows selected stock’s name, price graph, financial indices, reasoning text, and related news links.  
-- Scrollable content.  
-- Return button → back to Home.
+- Displays detailed information for a selected stock.  
+- The view contains multiple sections:  
+  - **Stock header**: stock name, current price, and daily change (%)  
+  - **Price chart**: line graph with selectable periods (1W / 3M / 6M / 1Y)  
+  - **Market summary**: shows recent quarterly and annual performance data  
+  - **Valuation metrics**: PE Ratio, Price to Book Value, Price to Cashflow, etc.  
+  - **Dividend information**: payout ratio, yield, and latest ex-dividend date  
+
+**User Interaction**
+- Selecting a stock from the Home screen opens this view.  
+- The period selector (1W / 3M / 6M / 1Y) dynamically updates the chart.  
+- Scrolling reveals more financial details below the chart.  
+- The back arrow button returns to the Home screen.
 **Failure Case Handling**
-- News unavailable → hide news section + note “News data unavailable today.”
+- News unavailable → hide news section + note “News data unavailable.”
 
 ---
 
@@ -227,18 +237,22 @@ TODO
 
 **Failure Case Handling**
 - No history data → text “No recommendation history available.”  
-TODO
+- TODO
 
 ---
 
 ### 7.2.8 Index Information (KOSPI / KOSDAQ)
 <img width="412" height="917" alt="Indices" src="https://github.com/user-attachments/assets/1568de2d-11ca-4886-94d7-cc860e9bcc4c" />
 
-- Shows latest index numbers, graph, and short commentary on market trend.  
-- Swipe or tab to switch between KOSPI and KOSDAQ.
+- Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
+- Each index shows:
+  - Current index value  
+  - Daily change (absolute and percentage)  
+  - Short textual summary  
+- Tapping each index area opens a **detailed chart view** for that market.  
 
 **Failure Case Handling**
-TODO
+- TODO
 
 ---
 
@@ -257,7 +271,7 @@ TODO
   - **Logout**
 
 **Failure Case Handling**
-TODO
+- TODO
 
 ---
 
@@ -269,5 +283,4 @@ TODO
 - Delete account → confirmation popup before execution.
 
 **Failure Case Handling**
-- Permission denied → “Notification permission not granted.”  
-- Delete error → “Account removal failed – please contact support.”
+- Notification permission denied → Request notification permission  
