@@ -60,7 +60,7 @@ As a proactive investor, I want to understand the detailed reasoning behind each
 * User Story  
 As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized recommendations that match my current focus.
 * Acceptance Criteria  
-**Given** that the user is logged in and has already set initial interests, **when* the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
+**Given** that the user is logged in and has already set initial interests, **when** the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
 ### 5.1.7 Guest Access
 * User Story  
 As a casual user who does not want to create an account, I want to access general stock recommendations without logging in, so that I can conveniently check today’s insights without sharing personal information.
@@ -151,7 +151,8 @@ The screen flow of Daily Insight proceeds as follows:
 * If invalid → moves to **Sign in / up menu**.
 
 **Failure Case Handling**
-- None
+- Invalid or expired token (TOKEN_INVALID, TOKEN_EXPIRED) → Redirect to Sign in / up screen with toast message.  
+- Snapshot not found or network timeout (SNAPSHOT_404, NETWORK_TIMEOUT) → Proceed to Home screen in “pending” mode with top error banner and Retry button.
 
 ---
 
@@ -162,23 +163,26 @@ The screen flow of Daily Insight proceeds as follows:
 * Provides quick access for guest mode in future extension.
 
 **Failure Case Handling**
-- TODO
+- Network failure → Inline error message (NETWORK_ERROR_SIGNIN) and Retry option.  
+- Server 4xx/5xx errors → Temporary service banner + “Contact Support” link.
 
 ---
 
 ### 7.2.3 Sign in
-![image](https://github.com/user-attachments/assets/eb03e76e-8814-4c77-b865-e9fe225a5484)
+![image](https://github.com/user-attachments/assets/1b4021b4-e83d-48b0-a16b-76c302fd5116)
 
 - Input ID and password to log in.  
 - On success → move to **Home**.
 
 **Failure Case Handling**
-- Invalid ID/PW → TODO
+- Invalid credentials (INVALID_CREDENTIALS) → Warning text under input field; show CAPTCHA after 3 failed attempts.  
+- Server error (AUTH_5XX) → Top error banner and Retry option.  
+- Rate limit exceeded (RATE_LIMIT) → Display remaining cooldown seconds before next attempt.
 
 ---
 
 ### 7.2.4 Sign up → Set Interests → Set Investment Style
-![image](https://github.com/user-attachments/assets/1b4021b4-e83d-48b0-a16b-76c302fd5116)
+![image](https://github.com/user-attachments/assets/eb03e76e-8814-4c77-b865-e9fe225a5484)
 ![image](https://github.com/user-attachments/assets/3093947c-1686-4862-b757-43206d587705)
 ![image](https://github.com/user-attachments/assets/2c36f947-6fda-40bd-9245-b7357e3077b9)
 
@@ -189,7 +193,9 @@ The screen flow of Daily Insight proceeds as follows:
 - On completion → move to **Home**.
 
 **Failure Case Handling**
-- Missing fields → TODO
+- Missing required fields (FORM_MISSING) → Highlight the missing field and show inline notice.  
+- Duplicate ID or conflict (DUP_USER) → Error text under ID input field.  
+- Network timeout → Temporarily save progress and show “Please retry” prompt.
 
 ---
 
@@ -204,7 +210,8 @@ The screen flow of Daily Insight proceeds as follows:
 
 **Failure Case Handling**
 - Empty recommendation list → show “No recommendation today.”  
-- Network offline → TODO
+- Offline mode → Show offline banner and, if available, last cached list.  
+- Outdated snapshot → Show “Last updated: YYYY-MM-DD HH:mm” timestamp banner.
 
 ---
 
@@ -225,7 +232,9 @@ The screen flow of Daily Insight proceeds as follows:
 - Scrolling reveals more financial details below the chart.  
 - The back arrow button returns to the Home screen.
 **Failure Case Handling**
-- News unavailable → hide news section + note “News data unavailable.”
+- Missing news data (NEWS_EMPTY) → Hide news section and display “News data unavailable.”  
+- Metrics load failure (METRIC_TIMEOUT) → Show metric skeleton view and message “Try again later.”  
+- Incomplete chart data → Restrict selectable periods to available data range.
 
 ---
 
@@ -237,8 +246,8 @@ The screen flow of Daily Insight proceeds as follows:
 - Tap item → detail view.
 
 **Failure Case Handling**
-- No history data → text “No recommendation history available.”  
-- TODO
+- No history data → Display text “No recommendation history available.”  
+- Missing snapshot for specific date (SNAPSHOT_MISSING) → Disable item and show tooltip explaining missing data.
 
 ---
 
@@ -254,7 +263,8 @@ The screen flow of Daily Insight proceeds as follows:
 - Tapping each index area opens a **detailed chart view** for that market.  
 
 **Failure Case Handling**
-- TODO
+- Delayed data (INDEX_DELAY) → Display badge “Data may not be real-time.”  
+- API failure → Show placeholder chart skeleton and Retry button.
 
 ---
 
@@ -273,7 +283,8 @@ The screen flow of Daily Insight proceeds as follows:
   - **Logout**
 
 **Failure Case Handling**
-- TODO
+- Save failure (PROFILE_SAVE_FAIL) → Roll back unsaved changes and show error banner.  
+- Permission or session error → Prompt user to re-login via toast message and link.
 
 ---
 
@@ -285,4 +296,5 @@ The screen flow of Daily Insight proceeds as follows:
 - Delete account → confirmation popup before execution.
 
 **Failure Case Handling**
-- Notification permission denied → Request notification permission  
+- Notification permission denied → Show system settings link for enabling notifications.  
+- Account deletion failure → Display “Deletion failed, please try again later” message and offer Retry or Contact Support options.
