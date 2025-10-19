@@ -6,8 +6,8 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: implement stock detail screen
@@ -33,8 +33,8 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today:
+- ✅ Yesterday: Refine git convention and user system (feat investment strategy, and so on ... please refer PR)
+- 🔧 Today: None
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
 - ✅ Yesterday: implement stock detail screen
