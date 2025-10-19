@@ -22,9 +22,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: test log in & sign up feature with server part
+- 🔧 Today: fix bugs of log in & sign up feature, handle unsuccessful responses
+- ⚠️ Blockers: None
 
 
 # Date: 2025-10-18
@@ -49,9 +49,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen, log in & sign up feature implementation completed, network configuration for FE
+- 🔧 Today: test log in & sign up feature with server part
+- ⚠️ Blockers: None
 
 # Date: 2025-10-17
 ## Chanwoo Kim
@@ -75,9 +75,9 @@
 - 🔧 Today: LLM Caller Implementation
 - ⚠️ Blockers: None
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen, log in & sign up feature implementation
+- 🔧 Today: Splash screen, log in & sign up feature implementation
+- ⚠️ Blockers: learning curve for applying Splash screen logic on different android version
 
 # Date: 2025-10-16
 ## Chanwoo Kim
@@ -101,9 +101,9 @@
 - 🔧 Today: Draw Diagrams and Organize White Paper for Prompting
 - ⚠️ Blockers: None
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: start screen, log in screen, sign up screen, initial profile setup screens(interests, style) implementation completed
+- 🔧 Today: Splash screen, log in & sign up feature implementation
+- ⚠️ Blockers: learning curve for applying Google Material Design components
 
 # Date: 2025-10-15
 ## Chanwoo Kim
@@ -127,9 +127,9 @@
 - 🔧 Today: Refine input, output, prompt template in various situation.
 - ⚠️ Blockers: None
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen, start screen, log in screen, sign up screen implementation
+- 🔧 Today: Splash screen, start screen, log in screen, sign up screen implementation
+- ⚠️ Blockers: learning curve for applying Google Material Design components
 
 # Date: 2025-10-14
 ## Chanwoo Kim
@@ -153,9 +153,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen implementation
+- 🔧 Today: Splash screen, start screen, log in screen, sign up screen implementation
+- ⚠️ Blockers: learning curve for applying Google Material Design components
 
 # Date: 2025-10-13
 ## Chanwoo Kim
@@ -179,9 +179,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen implementation
+- 🔧 Today: Splash screen implementation
+- ⚠️ Blockers: learning curve for kotlin/xml syntax
 
 # Date: 2025-10-12
 ## Chanwoo Kim
@@ -205,9 +205,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen implementation
+- 🔧 Today: Splash screen implementation
+- ⚠️ Blockers: learning curve for kotlin/xml syntax
 
 # Date: 2025-10-11
 ## Chanwoo Kim
@@ -231,9 +231,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: Splash screen implementation
+- 🔧 Today: Splash screen implementation
+- ⚠️ Blockers: learning curve for kotlin/xml syntax
 
 # Date: 2025-10-10
 ## Chanwoo Kim
@@ -257,9 +257,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: None
+- 🔧 Today: Splash screen implementation
+- ⚠️ Blockers: None
 
 # Date: 2025-10-09
 ## Chanwoo Kim
@@ -283,9 +283,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-08
 ## Chanwoo Kim
@@ -309,9 +309,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-07
 ## Chanwoo Kim
@@ -335,9 +335,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-06
 ## Chanwoo Kim
@@ -361,9 +361,9 @@
 - 🔧 Today:
 - ⚠️ Blockers:
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers:
+- ✅ Yesterday: create demo for iter1
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-05
 ## Chanwoo Kim
