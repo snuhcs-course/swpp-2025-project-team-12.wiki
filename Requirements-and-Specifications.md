@@ -156,7 +156,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.2 Sign in / up Menu
-![image](https://github.com/user-attachments/assets/641d9a85-a68f-409a-bcbd-627c0bdbbcc1)
+![image](https://github.com/user-attachments/assets/9b22ead3-3b09-44b3-a07b-13ff8113b8c0)
 
 * User selects **Sign in** or **Sign up**.  
 * Provides quick access for guest mode in future extension.
@@ -209,7 +209,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.6 Stock Recommendation (Detail)
-![image](https://github.com/user-attachments/assets/4ece3885-f147-4a6f-8eb6-693457cc21ab)
+![image](https://github.com/user-attachments/assets/846bfb69-cdbb-4e23-b3e9-7ec7c614662b)
 
 - Displays detailed information for a selected stock.  
 - The view contains multiple sections:  
