@@ -144,23 +144,19 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.1 Splash / Start App
-<img width="412" height="917" alt="Splash Screen" src="https://github.com/user-attachments/assets/8339acce-b029-451c-815d-da577f6c708a" />
-<img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/e5b7d34a-7eee-415a-afa1-918f65879a7a" />
+![image](https://github.com/user-attachments/assets/ff933ea3-2438-41e5-9dfd-b7ef5259daae)
 
 * Automatically checks refresh token validity.  
 * If valid → moves to **Home**.  
 * If invalid → moves to **Sign in / up menu**.
 
 **Failure Case Handling**
-- TODO
+- None
 
 ---
 
 ### 7.2.2 Sign in / up Menu
-<img width="412" height="917" alt="Sign up" src="https://github.com/user-attachments/assets/7b74f163-5487-4df7-87ce-1895e36a6f94" />
-<img width="412" height="917" alt="Create profile" src="https://github.com/user-attachments/assets/07097683-65da-4550-91ee-2071e7fb5594" />
-<img width="412" height="917" alt="Create profile_2" src="https://github.com/user-attachments/assets/7f2effab-0d44-413c-996a-442859c6a4a4" />
-<img width="412" height="917" alt="Sign in" src="https://github.com/user-attachments/assets/08ff7885-0086-4ad7-80fe-0e983c6e3de4" />
+![image](https://github.com/user-attachments/assets/641d9a85-a68f-409a-bcbd-627c0bdbbcc1)
 
 * User selects **Sign in** or **Sign up**.  
 * Provides quick access for guest mode in future extension.
@@ -171,6 +167,8 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.3 Sign in
+![image](https://github.com/user-attachments/assets/eb03e76e-8814-4c77-b865-e9fe225a5484)
+
 - Input ID and password to log in.  
 - On success → move to **Home**.
 
@@ -180,6 +178,10 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.4 Sign up → Set Interests → Set Investment Style
+![image](https://github.com/user-attachments/assets/1b4021b4-e83d-48b0-a16b-76c302fd5116)
+![image](https://github.com/user-attachments/assets/3093947c-1686-4862-b757-43206d587705)
+![image](https://github.com/user-attachments/assets/2c36f947-6fda-40bd-9245-b7357e3077b9)
+
 - Multi-step registration:  
   1. Create account (ID + password)  
   2. Choose interest tags (e.g., semiconductor, bio, finance)  
@@ -192,8 +194,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.5 Home (List of Stock Recommendations)
-<img width="412" height="917" alt="Home_Recommendation List" src="https://github.com/user-attachments/assets/7f8066cd-0d1e-404a-8cc2-cd1a45373678" />
-<img width="412" height="917" alt="Home_Recommendation List_No recommendation today" src="https://github.com/user-attachments/assets/7f353443-0847-437c-96f1-f546438687fe" />
+![image](https://github.com/user-attachments/assets/9033befb-1e68-4e65-96ae-aa14139ddb66)
 
 - Default landing page after login.  
 - Displays daily personalized recommendations based on user’s tags and risk style.  
@@ -208,7 +209,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.6 Stock Recommendation (Detail)
-<img width="412" height="917" alt="Recommendation history" src="https://github.com/user-attachments/assets/0d6a0d15-501c-41c0-96f1-0caa34aae5cf" />
+![image](https://github.com/user-attachments/assets/4ece3885-f147-4a6f-8eb6-693457cc21ab)
 
 - Displays detailed information for a selected stock.  
 - The view contains multiple sections:  
@@ -229,7 +230,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.7 Recommendation History
-<img width="412" height="1926" alt="Stock" src="https://github.com/user-attachments/assets/6223dd18-5bec-4eb5-8ae4-d8a2c1581dd8" />
+![image](https://github.com/user-attachments/assets/ca4e0e2b-1288-4e7a-af31-a640d0413df2)
 
 - Lists past recommendations chronologically.  
 - Each item shows summary and recommendation date.  
@@ -242,7 +243,8 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.8 Index Information (KOSPI / KOSDAQ)
-<img width="412" height="917" alt="Indices" src="https://github.com/user-attachments/assets/1568de2d-11ca-4886-94d7-cc860e9bcc4c" />
+![image](https://github.com/user-attachments/assets/543e0092-7b01-402d-842f-ad4a4b7c827b)
+![image](https://github.com/user-attachments/assets/4f496136-7f85-4732-be18-ccde482c1d5b)
 
 - Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
 - Each index shows:
@@ -256,7 +258,7 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.9 My Profile
+### 7.2.9 My Profile (Not Implement yet)
 <img width="412" height="917" alt="User profile" src="https://github.com/user-attachments/assets/e42fc68c-0e0e-4040-9e01-68ba3fc4164d" />
 <img width="412" height="917" alt="Change interest" src="https://github.com/user-attachments/assets/65e8d043-03fd-425c-8225-862478d0330a" />
 <img width="412" height="917" alt="change info" src="https://github.com/user-attachments/assets/d3d8bb98-b13c-4f27-aecf-de4c2bf83c1e" />
