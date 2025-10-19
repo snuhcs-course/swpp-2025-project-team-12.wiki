@@ -1,3 +1,6 @@
+# 2025-10-16
+1. UI theme: Google Material Design 3 (1.13.0)
+
 # 2025-10-02
 1. Handle pull request of team exercise today : PM (Hyeongseo Youn)
 2. Update design document by this saturday(10-04)
