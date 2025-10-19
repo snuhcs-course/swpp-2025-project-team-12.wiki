@@ -10,7 +10,7 @@
     - update customers : Minkyun Seo
     - research and update competitive landscape : Minkyun Seo
     - research, create, and update user cases, stories, and acceptance criteria : Chanwoo Kim, Jaemin Shim
-    - update non-functional requirements : Donghoon Lee
+    - update non-functional requirements : Donghun Lee
     - update user interface requirements with figma : Seunghyun Lee
 4. Organize(Create new/merge) branch needed and make demo for iteration1 by this saturday(10-04) : Seunghyun Lee
 
