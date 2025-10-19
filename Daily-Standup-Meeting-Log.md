@@ -14,9 +14,9 @@
 - 🔧 Today:  implement stock detail screen and pull request & merge to FE_main branch
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday:
-- 🔧 Today:
-- ⚠️ Blockers: None
+- ✅ Yesterday: Complemented design documents
+- 🔧 Today: Merged FE branches
+- ⚠️ Blockers: Many conflicts occurred
 ## Minkyun Seo
 - ✅ Yesterday:
 - 🔧 Today:
