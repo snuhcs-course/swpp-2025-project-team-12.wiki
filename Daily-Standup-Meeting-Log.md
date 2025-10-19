@@ -2,9 +2,9 @@
 
 # Date: 2025-10-19
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: FE+BE Integration for Market Index Fragment
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: None
@@ -29,9 +29,9 @@
 
 # Date: 2025-10-18
 ## Chanwoo Kim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Pull Request FE_MarketIndex branch to FE_Main, Check Pull Request of FE_REC to FE_Main, FE+BE Integration for Market Index Fragment
+- 🔧 Today: FE+BE Integration for Market Index Fragment
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Refine git convention and user system (feat investment strategy, and so on ... please refer PR)
 - 🔧 Today: None
