@@ -1,4 +1,32 @@
 # template
+
+# Date: 2025-10-19
+## Chanwoo Kim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today:
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: implement stock detail screen
+- 🔧 Today:  implement stock detail screen and pull request & merge to FE_main branch
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers:
+
+
 # Date: 2025-10-18
 ## Chanwoo Kim
 - ✅ Yesterday: 
@@ -9,8 +37,8 @@
 - 🔧 Today:
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: implement stock detail screen
+- 🔧 Today:  implement stock detail screen 
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Modified API by DB schemes
@@ -35,8 +63,8 @@
 - 🔧 Today: Refine git convention and user system (feat investment strategy, and so on ... please refer PR)
 - ⚠️ Blockers: 
 ## Hyeongseo Youn
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: implement Home screen, history screen
+- 🔧 Today: implement stock detail screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Automated article/stockIndex crawler by GCP compute engine
