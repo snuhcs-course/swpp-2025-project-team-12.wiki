@@ -1,5 +1,11 @@
 # template
 
+# Date: 2025-10-20
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
 # Date: 2025-10-19
 ## Chanwoo Kim
 - ✅ Yesterday: FE+BE Integration for Market Index Fragment
