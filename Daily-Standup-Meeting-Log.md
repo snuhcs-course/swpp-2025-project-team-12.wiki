@@ -1,9 +1,17 @@
-# template
+# Date: 2025-10-21
+## Seunghyun Lee
+- ✅ Yesterday: successfully added logic of style selection (allow to select only one, button enable/disable)
+- 🔧 Today: add logic of interest selection (allow multiple choice)
+- ⚠️ Blockers: None
 
 # Date: 2025-10-20
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: None
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: fix bugs of log in & sign up feature, handle unsuccessful responses
+- 🔧 Today: add logic of style selection (allow to select only one, button enable/disable)
 - ⚠️ Blockers: None
 
 # Date: 2025-10-19
