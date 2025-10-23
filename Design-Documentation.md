@@ -6,29 +6,11 @@
 | 1.2 | 2025.10.18 | Complemented system design |
 
 # 2. System Design
-## 2.1 Wireframe & UI Concept
-* Wireframe (Figma, ver2, 2025-10-23)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
-* Wireframe (Figma, ver1, 2025-09-30)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
-### 2.1.1 Color Palette 
-Ver 2 (Concept: Modern Black & White)
-* Primary: #2C2C2C Light Black <br>
-* Secondary: #000000 Black <br>
-* Tertiary: #F5F5F5 Grey <br>
-* Background: #FFFFFF White <br>
-* Text: Black #000000, Red #E0144C, Blue #2563EB <br>
-
-Ver 1 (Concept: Ocean Blue)
-* Primary: #50CAFF <br>
-* Secondary: #5DE7FF <br>
-* Tertiary: #93FFFF <br>
-* Background: #EEF2F3 <br>
-* Text: Black #000000, Red #F40000, Blue #0019F4 <br>
-
-## 2.2 Service Architecture
-### 2.2.1 Overview (2025-09-30 ver1)
+## 2.1 Service Architecture
+### 2.1.1 Overview (2025-09-30 ver1)
 ![SWPP team12 service architecture](https://github.com/user-attachments/assets/51c36eac-412e-43db-8a7d-2a5d9e7ae14c)
 
-### 2.2.2 Components & Data Flow
+### 2.1.2 Components & Data Flow
 
 - **Frontend (Android)**
   - Renders Home/Recommendations, Stock Detail, Market Index, History, Profile/Settings
@@ -62,13 +44,13 @@ Ver 1 (Concept: Ocean Blue)
   2) (06:00 KST, daily) backend aggregates articles + index summary + prior snapshots → LLM → recommendation set  
   3) Frontend fetches `/marketindex/*`, `/articles/*`, `/recommendation/*` → renders Home/Detail/Index/History
 
-## 2.3 Data Model & Class Diagram
+## 2.2 Data Model & Class Diagram
 The diagram below summarizes core domain models and relations.
 
 
 <img width="720" height="649" alt="image" src="https://github.com/user-attachments/assets/26fd3282-07f1-4ff2-a742-c3ddad2264f0" />
 
-### 2.3.1 Entities (concise)
+### 2.2.1 Entities (concise)
 **User**
 * id: uuid, email: string, name: string
 * interests: list<string>
@@ -108,20 +90,20 @@ The diagram below summarizes core domain models and relations.
 * asof_date: date, per-index label/confidence, drivers/risks summary
 ***
 
-2.3.2 Relations
+2.2.2 Relations
 * User 1 — N Recommendation (personalized only; general recs have user_id = null)
 * Recommendation 1 — 1 StockInfo (aggregation)
 * StockInfo 1 — 1 PriceFinancialInfo (latest snapshot joined by ticker+date)
 * Recommendation * — * NewsRef (cited sources)
 Naming consistency: use PriceFinancialInfo, field type datetime (lowercase) across docs.
 
-# 2.4 Implementation Details
+# 2.3 Implementation Details
 
 This section describes the backend implementation details, including key API endpoints, data formats, and crawling schedules.
 
 ---
 
-### 2.4.1 Market Index
+### 2.3.1 Market Index
 
 **Purpose:** Provide KOSPI/KOSDAQ index data for current status, historical view, and summary statistics.  
 Data is stored in **Amazon S3** each day and served to frontend via REST API.
@@ -240,7 +222,7 @@ Data is stored in **Amazon S3** each day and served to frontend via REST API.
 
 ---
 
-### 2.4.2 Article Crawler
+### 2.3.2 Article Crawler
 
 **Purpose:** Collect and store daily financial news articles for use in LLM-based recommendation reasoning.  
 Articles are fetched from Google News RSS feeds, resolved to their original domains, and saved to **Amazon S3** in partitioned format.
@@ -281,7 +263,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-## 2.4.3 Price Financial Crawler
+## 2.3.3 Price Financial Crawler
 
 **Purpose:** Fetch daily closing prices and financial ratios for all listed stocks (KOSPI/KOSDAQ).
 
@@ -318,7 +300,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-## 2.4.4 Company Profile Crawler
+## 2.3.4 Company Profile Crawler
 
 **Purpose:** Update corporate profiles and descriptions monthly.
 
@@ -342,7 +324,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-## 2.4.5 Summary of Crawling Schedule
+## 2.3.5 Summary of Crawling Schedule
 
 | Crawler | Schedule (KST) | Frequency | Target | S3 Path |
 |----------|----------------|------------|---------|----------|
@@ -352,7 +334,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-## 2.4.6 Integration with Recommendation System
+## 2.3.6 Integration with Recommendation System
 
 1. **Nightly data preparation**
    - `price-financial-info` and `company-profile` updated at 19:00.
@@ -370,7 +352,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-## 2.4.7 Security & Logging
+## 2.3.7 Security & Logging
 
 - **Secret Handling:**  
   - No plaintext AWS keys in crontab.  
