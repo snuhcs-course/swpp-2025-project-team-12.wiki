@@ -4,7 +4,7 @@ Don't remove entry (instead, write rejected, accepted)
 
 # Provide Reply (interaction between users)
 
-# Self Reprospective on recommendation
+# [Accepted] Self Reprospective on recommendation
 
 # [Accepted] Macro Info 에 대한 LLM 설명
 
