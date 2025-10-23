@@ -1,4 +1,4 @@
-# Date: 2025-10-22
+# Date: 2025-10-23
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
 - 🔧 Today: update figma design / store cookies in local, use cookies, automated login when cookies are valid (access token, refresh token)
