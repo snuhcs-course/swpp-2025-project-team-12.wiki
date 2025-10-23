@@ -5,6 +5,7 @@
 | 1.0 | 2025.09.30 | initial version |
 | 1.1 | 2025.10.04 | added all contents |
 | 1.2 | 2025.10.18 | added explanation of recommendation feature |
+| x.x | 2025.xx.xx | updated Figma Wireframe to Ver 2, |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
