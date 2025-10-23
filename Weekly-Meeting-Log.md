@@ -1,8 +1,3 @@
-# 2025-10-23
-1. split BE testing tasks
-2. add Recommendatiaon approproateness checking implementation task.
-3. Hold 'Connection test between server and DB' / 'Connect FE with BE' tasks
-
 # 2025.10.23
 
 [Meeting]
@@ -39,15 +34,20 @@ Testing and coverage results must be completed before the next TA meeting.
 Clear mapping between user cases and features enhances persuasiveness.
 In particular, the stock recommendation explanation section and index-based situation description are key, but the current UI’s explanation area is too small → requires improvement.
 
-[Additional Considerations]
+Additional Considerations:
 
 There is some doubt about the feasibility of generating successful stock recommendations purely through prompting.
 If it were truly effective, many people would already be wealthy using this method — suggesting a need to reflect on the limitations of this approach and potential ways to improve it.
 
-# 2025-10-16
+[Backend Meeting]
+1. split BE testing tasks
+2. add Recommendatiaon approproateness checking implementation task.
+3. Hold 'Connection test between server and DB' / 'Connect FE with BE' tasks
+
+# 2025.10.16
 1. UI theme: Google Material Design 3 (1.13.0)
 
-# 2025-10-02
+# 2025.10.02
 1. Handle pull request of team exercise today : PM (Hyeongseo Youn)
 2. Update design document by this saturday(10-04)
     - update implementation details of back-end part : BE team should update their own work
@@ -60,7 +60,7 @@ If it were truly effective, many people would already be wealthy using this meth
     - update user interface requirements with figma : Seunghyun Lee
 4. Organize(Create new/merge) branch needed and make demo for iteration1 by this saturday(10-04) : Seunghyun Lee
 
-# 2025-09-25
+# 2025.09.25
 1. Divide back-end and front-end team
     - FE team : Seunghyun Lee, Hyeongseo Youn
     - BE team : Chanwoo Kim, Donghoon Lee, Jaemin Shim, Minkyun Seo
