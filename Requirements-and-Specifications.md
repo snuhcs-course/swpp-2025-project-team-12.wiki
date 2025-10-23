@@ -95,10 +95,30 @@ These criteria ensure recommendations are accurate, strictly aligned with user-s
 
 
 # 7. User Interface Requirements
-## 7.1 workflow (Screen Transitions)
+## 7.1 Wireframe & UI Concept
+* Wireframe (Figma, ver2, 2025-10-23)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
+* Wireframe (Figma, ver1, 2025-09-30)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
+### 7.1.1 Color Palette 
+Ver 2 (Concept: Modern Black & White)
+* Primary: #2C2C2C Light Black <br>
+* Secondary: #000000 Black <br>
+* Tertiary: #F5F5F5 Grey <br>
+* Background: #FFFFFF White <br>
+* Text: Black #000000, Red #E0144C, Blue #2563EB <br>
+
+Ver 1 (Concept: Ocean Blue)
+* Primary: #50CAFF <br>
+* Secondary: #5DE7FF <br>
+* Tertiary: #93FFFF <br>
+* Background: #EEF2F3 <br>
+* Text: Black #000000, Red #F40000, Blue #0019F4 <br>
+
+Ver 2
+<img width="4275" alt="Figma_wireframe_daily_insight" src="https://github.com/user-attachments/assets/9f1be080-6c8f-4632-89f3-4691abd5f4d5" />
+
+## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
 <img width="1280" height="720" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
-<img width="4275" alt="Figma_wireframe_daily_insight" src="https://github.com/user-attachments/assets/9f1be080-6c8f-4632-89f3-4691abd5f4d5" />
 
 1. **Start App**  
    - If a **valid refresh token** exists → move directly to **Home (List of Stock Recommendations)**.  
