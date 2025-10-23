@@ -1,7 +1,7 @@
 # Date: 2025-10-23
 ## Chanwoo Kim
 - ✅ Yesterday: None
-- 🔧 Today: Work on figma wireframe
+- 🔧 Today: Update Figma design, work on android architecture unification
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
