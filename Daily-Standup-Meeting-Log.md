@@ -3,6 +3,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Update Figma design, work on android architecture unification
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
 - 🔧 Today: update figma design / store cookies in local, use cookies, automated login when cookies are valid (access token, refresh token)
@@ -12,6 +16,10 @@
 ## Chanwoo Kim
 - ✅ Yesterday: Unify Code Style of three different coders
 - 🔧 Today: None
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: nothing...
@@ -23,6 +31,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Unify Code Style of three different coders
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: successfully added logic of style selection (allow to select only one, button enable/disable)
 - 🔧 Today: add logic of interest selection (allow multiple choice)
@@ -32,6 +44,10 @@
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: None
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: fix bugs of log in & sign up feature, handle unsuccessful responses
