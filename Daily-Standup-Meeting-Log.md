@@ -1,16 +1,28 @@
 # Date: 2025-10-23
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on figma wireframe
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
 - 🔧 Today: update figma design / store cookies in local, use cookies, automated login when cookies are valid (access token, refresh token)
 - ⚠️ Blockers: None
 
 # Date: 2025-10-22
+## Chanwoo Kim
+- ✅ Yesterday: Unify Code Style of three different coders
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: nothing...
 - 🔧 Today: add logic of interest selection (allow multiple choice)
 - ⚠️ Blockers: None
 
 # Date: 2025-10-21
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Unify Code Style of three different coders
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: successfully added logic of style selection (allow to select only one, button enable/disable)
 - 🔧 Today: add logic of interest selection (allow multiple choice)
