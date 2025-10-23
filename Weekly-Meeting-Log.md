@@ -1,18 +1,17 @@
 # 2025.10.23
 
-[Meeting]
+**[Meeting]**
 
 Goal: Ensure the app runs smoothly and looks polished before the midterm presentation.
+
 Backtesting: Begin verifying the performance of the recommendation algorithm (backtesting) as soon as possible, but it will not be included in the midterm presentation due to time constraints.
+
 To-do list:
+* Implement the recommendation feature using Retrofit
+* Unify the design of the detailed page graphs
+* Resolve the login token issue
 
-Implement the recommendation feature using Retrofit
-
-Unify the design of the detailed page graphs
-
-Resolve the login token issue
-
-[TA Meeting]
+**[TA Meeting]**
 
 Topic: Q&A on Frontend Testing
 
@@ -21,7 +20,7 @@ Q: It’s difficult to determine what exactly should be tested on the frontend.
 Also, low test coverage will not result in any penalties, so no need to worry too much about it.
 
 Q: If a function includes a DTO, will the DTO also be counted in the coverage?
-→ Needs to be checked manually.
+→ Needs to be checked
 
 Feedback:
 
@@ -36,10 +35,9 @@ In particular, the stock recommendation explanation section and index-based situ
 
 Additional Considerations:
 
-There is some doubt about the feasibility of generating successful stock recommendations purely through prompting.
-If it were truly effective, many people would already be wealthy using this method — suggesting a need to reflect on the limitations of this approach and potential ways to improve it.
+There is some doubt about the feasibility of generating successful stock recommendations purely through prompting. If it were truly effective, many people would already be wealthy using this method — suggesting a need to reflect on the limitations of this approach and potential ways to improve it.
 
-[Backend Meeting]
+**[Backend Meeting]**
 1. split BE testing tasks
 2. add Recommendatiaon approproateness checking implementation task.
 3. Hold 'Connection test between server and DB' / 'Connect FE with BE' tasks
