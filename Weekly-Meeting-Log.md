@@ -1,3 +1,8 @@
+# 2025-10-23
+1. split BE testing tasks
+2. add Recommendatiaon approproateness checking implementation task.
+3. Hold 'Connection test between server and DB' / 'Connect FE with BE' tasks
+
 # 2025-10-16
 1. UI theme: Google Material Design 3 (1.13.0)
 
