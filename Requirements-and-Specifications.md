@@ -97,7 +97,7 @@ These criteria ensure recommendations are accurate, strictly aligned with user-s
 
 # 7. User Interface Requirements
 ## 7.1 Wireframe & UI Concept
-* Wireframe (Figma, ver2, 2025-10-23)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
+* Wireframe (Figma, ver2, 2025-10-6)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
 * Wireframe (Figma, ver1, 2025-09-30)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
 ### 7.1.1 Color Palette 
 Ver 2 (Concept: Modern Black & White)
