@@ -368,5 +368,26 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 # 3. testing plan (starting from iteration 3)
 ## 3.1 Development Testing
 ### 3.1.1 Frontend (Android)
+**Unit Testing**<br>
+Framework: JUnit<br>
+Coverage goals: 80%
+
+**Integration Testing**<br>
+Framework: Espresso, Mockito<br>
+Coverage goals: 80%
+
+**ViewModels (StateFlow/LiveData)**
+* TodayViewModel
+* HistoryViewModel
+* StockDetailViewModel
+* MarketIndexViewModel
+
+**View**
+
+**Models**
+
+**Network Layer**
+
+
 ### 3.1.2 Backend (Django REST)
 ## 3.2 Acceptance Testing
