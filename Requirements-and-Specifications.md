@@ -98,6 +98,8 @@ These criteria ensure recommendations are accurate, strictly aligned with user-s
 ## 7.1 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
 <img width="1280" height="720" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
+<img width="4275" alt="Figma_wireframe_daily_insight" src="https://github.com/user-attachments/assets/9f1be080-6c8f-4632-89f3-4691abd5f4d5" />
+
 1. **Start App**  
    - If a **valid refresh token** exists → move directly to **Home (List of Stock Recommendations)**.  
    - If the token is **invalid or absent** → go to **Sign in / up menu**.
