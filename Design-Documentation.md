@@ -7,9 +7,16 @@
 
 # 2. System Design
 ## 2.1 Wireframe & UI Concept
-* Wireframe (Figma, ver1, 2025-09-30) <br>
-* https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
-### 2.1.1 Color Palette (Concept: Ocean Blue)
+* Wireframe (Figma, ver2, 2025-10-23) : https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
+* Wireframe (Figma, ver1, 2025-09-30) : https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
+### 2.1.1 Color Palette 
+Ver 2 (Concept: Modern Black & White)
+* Primary: #2C2C2C Light Black <br>
+* Secondary: #000000 Black <br>
+* Tertiary: #F5F5F5 Grey <br>
+* Background: #FFFFFF White <br>
+<br>
+Ver 1 (Concept: Ocean Blue)
 * Primary: #50CAFF <br>
 * Secondary: #5DE7FF <br>
 * Tertiary: #93FFFF <br>
