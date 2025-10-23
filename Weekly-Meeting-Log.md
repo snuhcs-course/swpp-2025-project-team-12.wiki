@@ -1,43 +1,41 @@
 # 2025.10.23
 
-**[Meeting]**
+## [Meeting]
 
-Goal: Ensure the app runs smoothly and looks polished before the midterm presentation.
+* **Goal:** Have the app look polished and work smoothly by the midterm presentation.
+* **Backtesting:** Begin validating the recommendation algorithm’s performance (backtesting) as soon as possible, but exclude it from the midterm presentation due to time constraints.
 
-Backtesting: Begin verifying the performance of the recommendation algorithm (backtesting) as soon as possible, but it will not be included in the midterm presentation due to time constraints.
+**To-dos:**
 
-To-do list:
-* Implement the recommendation feature using Retrofit
-* Unify the design of the detailed page graphs
-* Resolve the login token issue
+* Implement the recommendation feature with **Retrofit**.
+* Standardize the graph design on the detail page.
+* Resolve issues related to the login token.
 
-**[TA Meeting]**
+## [TA Meeting]
 
-Topic: Q&A on Frontend Testing
+**Q&A on FE Testing**
 
-Q: It’s difficult to determine what exactly should be tested on the frontend.
-→ Focus testing on the ViewModel. In other words, test only function-based logic; data structures like DTOs do not need to be tested.
-Also, low test coverage will not result in any penalties, so no need to worry too much about it.
+* **Question:** It’s hard to know exactly what to test on the FE side.
+  → **Answer:** Focus tests around the **ViewModel**. In other words, it’s sufficient to test logic in the form of functions; parts that only define data structures (like **DTOs**) don’t need tests. Don’t worry too much if test **coverage** is low—there’s no penalty for that.
 
-Q: If a function includes a DTO, will the DTO also be counted in the coverage?
-→ Needs to be checked
+* **Question:** If a function that includes a DTO is tested, is the DTO also counted toward coverage?
+  → **Answer:** Needs to be verified directly.
 
-Feedback:
+**Feedback:**
 
-The schedule currently lacks clear deadlines → Be sure to specify them in future timelines.
+* The schedule lacks clear deadlines → Specify due dates in future plans.
+* **Testing and coverage must be produced before the next TA meeting.**
 
-Testing and coverage results must be completed before the next TA meeting.
+**Considerations Before the Midterm Presentation**
 
-[Considerations Before Midterm Presentation]
+* Clear mapping between user cases and features strengthens persuasiveness.
+* The explanation section for stock recommendations and the context explanation using indices are key, but the current UI’s explanation area is too small → needs improvement.
 
-Clear mapping between user cases and features enhances persuasiveness.
-In particular, the stock recommendation explanation section and index-based situation description are key, but the current UI’s explanation area is too small → requires improvement.
+**Additional Considerations**
 
-Additional Considerations:
+* There is doubt about how realistic stock recommendations are with prompting alone. If it were truly effective, many would already be getting rich from it; therefore, reflect on the approach’s limitations and possible directions for improvement.
 
-There is some doubt about the feasibility of generating successful stock recommendations purely through prompting. If it were truly effective, many people would already be wealthy using this method — suggesting a need to reflect on the limitations of this approach and potential ways to improve it.
-
-**[Backend Meeting]**
+## [Backend Meeting]
 1. split BE testing tasks
 2. add Recommendatiaon approproateness checking implementation task.
 3. Hold 'Connection test between server and DB' / 'Connect FE with BE' tasks
