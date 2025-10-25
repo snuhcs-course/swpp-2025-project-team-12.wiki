@@ -1,4 +1,28 @@
+# Date: 2025-10-26
+## Donghun Lee
+- ✅ Yesterday:
+- 🔧 Today:
+- ⚠️ Blockers: 
+
+
+# Date: 2025-10-25
+## Donghun Lee
+- ✅ Yesterday: deliver Backend on EC2. research CSRF Token.
+- 🔧 Today: CSRF token issue resolving methods.
+- ⚠️ Blockers: 
+
+
+# Date: 2025-10-24
+## Donghun Lee
+- ✅ Yesterday: Weekly meeting.
+- 🔧 Today: deliver Backend on EC2. research CSRF Token.
+- ⚠️ Blockers: 
+
 # Date: 2025-10-23
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Weekly meeting.
+- ⚠️ Blockers: 
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: Update Figma design, work on android architecture unification
@@ -13,6 +37,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-22
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None.
+- ⚠️ Blockers: 
 ## Chanwoo Kim
 - ✅ Yesterday: Unify Code Style of three different coders
 - 🔧 Today: None
@@ -27,6 +55,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-21
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: Unify Code Style of three different coders
@@ -41,6 +73,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-20
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: None
