@@ -1,7 +1,7 @@
 # Date: 2025-10-26
 ## Donghun Lee
 - ✅ Yesterday: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
-- 🔧 Today: Write user/info, /user/style test codes.
+- 🔧 Today: Write user/info, /user/style test codes. provide llm output in marketindex/stockindex/latest
 - ⚠️ Blockers: 
 ## Minkyun Seo
 - ✅ Yesterday: Implement Code for LLm Caller - 2
