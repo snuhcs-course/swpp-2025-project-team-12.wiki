@@ -4,7 +4,7 @@
 - 🔧 Today: Write user/info, /user/style test codes.
 - ⚠️ Blockers: 
 ## Minkyun Seo
-- ✅ Yesterday:
+- ✅ Yesterday: Implement Code for LLm Caller - 2
 - 🔧 Today: Upload LLM Caller to ec2 and set Crontab & Prepare Midterm Presentation
 - ⚠️ Blockers: None
 
