@@ -3,20 +3,30 @@
 - ✅ Yesterday: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
 - 🔧 Today: Write user/info, /user/style test codes.
 - ⚠️ Blockers: 
-
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today: Upload LLM Caller to ec2 and set Crontab & Prepare Midterm Presentation
+- ⚠️ Blockers: None
 
 # Date: 2025-10-25
 ## Donghun Lee
 - ✅ Yesterday: deliver Backend on EC2. research CSRF Token.
 - 🔧 Today: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
 - ⚠️ Blockers: 
-
+## Minkyun Seo
+- ✅ Yesterday: Implement Code for LLm Caller - 1
+- 🔧 Today: Implement Code for LLm Caller - 2
+- ⚠️ Blockers: None
 
 # Date: 2025-10-24
 ## Donghun Lee
 - ✅ Yesterday: Weekly meeting.
 - 🔧 Today: deliver Backend on EC2. research CSRF Token.
 - ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday: Weekly meeting
+- 🔧 Today: Implement Code for LLm Caller - 1
+- ⚠️ Blockers: None
 
 # Date: 2025-10-23
 ## Donghun Lee
@@ -34,6 +44,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
 - 🔧 Today: update figma design / store cookies in local, use cookies, automated login when cookies are valid (access token, refresh token)
+- ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Weekly Meeting
 - ⚠️ Blockers: None
 
 # Date: 2025-10-22
