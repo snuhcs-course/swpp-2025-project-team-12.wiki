@@ -1,14 +1,14 @@
 # Date: 2025-10-26
 ## Donghun Lee
-- ✅ Yesterday:
-- 🔧 Today:
+- ✅ Yesterday: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
+- 🔧 Today: Write user/info, /user/style test codes.
 - ⚠️ Blockers: 
 
 
 # Date: 2025-10-25
 ## Donghun Lee
 - ✅ Yesterday: deliver Backend on EC2. research CSRF Token.
-- 🔧 Today: CSRF token issue resolving methods.
+- 🔧 Today: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
 - ⚠️ Blockers: 
 
 
