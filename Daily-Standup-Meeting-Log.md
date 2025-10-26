@@ -7,6 +7,10 @@
 - ✅ Yesterday: Implement Code for LLm Caller - 2
 - 🔧 Today: Upload LLM Caller to ec2 and set Crontab & Prepare Midterm Presentation
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: improve article crawler
+- 🔧 Today: Make test code for api
+- ⚠️ Blockers: None
 
 # Date: 2025-10-25
 ## Donghun Lee
@@ -17,6 +21,10 @@
 - ✅ Yesterday: Implement Code for LLm Caller - 1
 - 🔧 Today: Implement Code for LLm Caller - 2
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Made test code for article crawler
+- 🔧 Today: improve article crawler
+- ⚠️ Blockers: Many conflicts occurred when using playright
 
 # Date: 2025-10-24
 ## Donghun Lee
@@ -26,6 +34,10 @@
 ## Minkyun Seo
 - ✅ Yesterday: Weekly meeting
 - 🔧 Today: Implement Code for LLm Caller - 1
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: plan more tasks about testing code
+- 🔧 Today: Made test code for article crawler
 - ⚠️ Blockers: None
 
 # Date: 2025-10-23
@@ -40,6 +52,10 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today:  None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: plan more tasks about testing code
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: add logic of interest selection (allow multiple choice)
@@ -63,6 +79,10 @@
 - ✅ Yesterday: None
 - 🔧 Today:  None
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: nothing...
 - 🔧 Today: add logic of interest selection (allow multiple choice)
@@ -81,6 +101,10 @@
 - ✅ Yesterday: None
 - 🔧 Today:  None
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: successfully added logic of style selection (allow to select only one, button enable/disable)
 - 🔧 Today: add logic of interest selection (allow multiple choice)
@@ -98,6 +122,10 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today:  None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Merged FE branches
+- 🔧 Today: None
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: fix bugs of log in & sign up feature, handle unsuccessful responses
