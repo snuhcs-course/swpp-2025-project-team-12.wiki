@@ -1,3 +1,21 @@
+# Date: 2025-10-29
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: None
+
+# Date: 2025-10-28
+## Seunghyun Lee
+- ✅ Yesterday: csrf token handling on android
+- 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: None
+
+# Date: 2025-10-27
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: csrf token handling on android
+- ⚠️ Blockers: None
+
 # Date: 2025-10-26
 ## Donghun Lee
 - ✅ Yesterday: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
@@ -10,6 +28,10 @@
 ## Jaemin Shim
 - ✅ Yesterday: improve article crawler
 - 🔧 Today: Make test code for api
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: FE-send integrated user style to the server
+- 🔧 Today: csrf token handling on android
 - ⚠️ Blockers: None
 
 # Date: 2025-10-25
@@ -25,6 +47,10 @@
 - ✅ Yesterday: Made test code for article crawler
 - 🔧 Today: improve article crawler
 - ⚠️ Blockers: Many conflicts occurred when using playright
+## Seunghyun Lee
+- ✅ Yesterday: FE-send interest to the server
+- 🔧 Today: FE-send strategy to the server
+- ⚠️ Blockers: None
 
 # Date: 2025-10-24
 ## Donghun Lee
@@ -38,6 +64,10 @@
 ## Jaemin Shim
 - ✅ Yesterday: plan more tasks about testing code
 - 🔧 Today: Made test code for article crawler
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: add cookie manager to retrofit instance on android - figure the issue of handling access token, refresh token
+- 🔧 Today: send selected user style to the server
 - ⚠️ Blockers: None
 
 # Date: 2025-10-23
