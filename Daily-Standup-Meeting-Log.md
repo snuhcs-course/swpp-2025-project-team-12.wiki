@@ -1,7 +1,21 @@
+# Date: 2025-10-30
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
+- 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen, weekly meeting.
+- ⚠️ Blockers: None
+
 # Date: 2025-10-29
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
 - ⚠️ Blockers: None
 
 # Date: 2025-10-28
@@ -9,11 +23,19 @@
 - ✅ Yesterday: csrf token handling on android
 - 🔧 Today: Write test code for signing in/up and initial style setup
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-27
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: csrf token handling on android
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
 - ⚠️ Blockers: None
 
 # Date: 2025-10-26
@@ -33,6 +55,10 @@
 - ✅ Yesterday: FE-send integrated user style to the server
 - 🔧 Today: csrf token handling on android
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-25
 ## Donghun Lee
@@ -51,12 +77,20 @@
 - ✅ Yesterday: FE-send interest to the server
 - 🔧 Today: FE-send strategy to the server
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 
 # Date: 2025-10-24
 ## Donghun Lee
 - ✅ Yesterday: Weekly meeting.
 - 🔧 Today: deliver Backend on EC2. research CSRF Token.
 - ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: Weekly meeting.
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: Weekly meeting
 - 🔧 Today: Implement Code for LLm Caller - 1
@@ -81,7 +115,7 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today:  None
+- 🔧 Today: Weekly meeting.
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
