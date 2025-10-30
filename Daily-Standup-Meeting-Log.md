@@ -7,6 +7,10 @@
 - ✅ Yesterday: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
 - 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen, weekly meeting.
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: provide llm recommendation api (general / personalized)
+- 🔧 Today: weekly meeting.
+- ⚠️ Blockers: 
 
 # Date: 2025-10-29
 ## Seunghyun Lee
@@ -17,6 +21,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: provide llm recommendation api (general / personalized)
+- ⚠️ Blockers: 
 
 # Date: 2025-10-28
 ## Seunghyun Lee
@@ -27,6 +35,10 @@
 - ✅ Yesterday: None
 - 🔧 Today:  None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-10-27
 ## Seunghyun Lee
@@ -37,6 +49,10 @@
 - ✅ Yesterday: None
 - 🔧 Today:  None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: Write user/info, /user/style test codes. provide llm output in marketindex/stockindex/latest
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-10-26
 ## Donghun Lee
