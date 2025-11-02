@@ -1,11 +1,30 @@
+# Date: 2025-11-03
+## Hyeongseo Youn
+- ✅ Yesterday: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
+- 🔧 Today: ?
+- ⚠️ Blockers: None
+
+# Date: 2025-11-02
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
+- ⚠️ Blockers: None
+
+# Date: 2025-11-01
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
+
 # Date: 2025-10-30
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Write test code for signing in/up and initial style setup
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
-- ✅ Yesterday: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
-- 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen, weekly meeting.
+- ✅ Yesterday: None
+- 🔧 Today: weekly meeting.
 - ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: provide llm recommendation api (general / personalized)
@@ -19,7 +38,7 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today: Write test code 3 screens-home screen, personalized recommendation screen, stock detail screen.
+- 🔧 Today: None
 - ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: None
