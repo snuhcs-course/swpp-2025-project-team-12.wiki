@@ -336,9 +336,10 @@ The screen flow of Daily Insight proceeds as follows:
   - Focus: Article services, recommendation logic, market data processing
 
 #### Frontend: Android (Kotlin)
-- **Architecture**: TBD (To Be Determined)
-- **Testing Status**: TODO - Frontend testing not yet implemented
+- **Architecture**: TBD (To Be Determined by frontend team)
+- **Testing Status**: TODO - Template ready for frontend developers
 - **Planned Coverage**: 80%+ (industry standard for mobile)
+- **Timeline**: Starting soon (frontend team will implement)
 
 **Overall Coverage Goal: 90%+**
 - Rationale: Balance between reliability and development speed
@@ -354,9 +355,9 @@ The screen flow of Daily Insight proceeds as follows:
 | **PM** | Mingyun | - Review test coverage reports<br>- Approve PRs based on coverage<br>- Define testing standards | ✅ Active |
 | **Backend Developer** | **Jaemin** | - S3, utils, decorators<br>- apps/api, apps/articles<br>- apps/MarketIndex<br>- Maintain 90%+ coverage | ✅ Complete (95%) |
 | **Backend Developer** | Donghoon | - apps/user module<br>- User authentication tests<br>- Profile management tests | ✅ Complete (97%) |
-| **Frontend Developer** | Hyungseo | - Android UI components<br>- Integration tests | ⏳ TODO |
-| **Frontend Developer** | Chanwoo | - Android UI components<br>- Integration tests | ⏳ TODO |
-| **Frontend Developer** | Seunghyun | - Android UI components<br>- Integration tests | ⏳ TODO |
+| **Frontend Developer** | Hyungseo | - Android UI components<br>- Integration tests | 🔜 Starting Soon |
+| **Frontend Developer** | Chanwoo | - Android UI components<br>- Integration tests | 🔜 Starting Soon |
+| **Frontend Developer** | Seunghyun | - Android UI components<br>- Integration tests | 🔜 Starting Soon |
 
 **Current Test Coverage by Developer**
 
@@ -372,7 +373,7 @@ The screen flow of Daily Insight proceeds as follows:
 - ✅ apps/user: 97% (593 lines, 19 miss)
 
 *Frontend (All frontend developers):*
-- ⏳ Android tests: Not yet implemented
+- 🔜 Android tests: Starting soon (template and guidelines ready)
 
 ### 8.1.3 When (Test Execution Strategy)
 
@@ -642,15 +643,16 @@ coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
 2. **Manual Test Execution**: No CI/CD automation yet
    - Planned: GitHub Actions in future iterations
 
-3. **Frontend Testing**: Not yet implemented
-   - Planned: Start in Iteration 4
+3. **Frontend Testing**: Template ready, implementation starting soon
+   - Status: Backend testing complete, frontend team ready to start
+   - Tools: Android Testing Framework (JUnit, Espresso)
+   - Timeline: Starting implementation in current iteration
 
 ### 8.6.2 Future Testing Goals (Post-Iteration 3)
-- [ ] Achieve 95%+ overall backend coverage
-- [ ] Implement Android frontend tests (Kotlin)
+- [ ] Achieve 97%+ overall backend coverage
+- [ ] **Implement Android frontend tests (In Progress)** - Frontend team starting implementation
 - [ ] Add E2E tests (Espresso for Android)
 - [ ] Set up CI/CD pipeline (GitHub Actions)
 - [ ] Improve integration test data management
 - [ ] Add performance regression tests
 - [ ] Implement mutation testing for critical paths
-
