@@ -17,6 +17,9 @@
 - ✅ Yesterday: None
 - 🔧 Today: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - ⚠️ Blockers: None
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ⚠️ Blockers: None
 
 # Date: 2025-11-01
 ## Chanwoo Kim
@@ -30,6 +33,9 @@
 ## Minkyun Seo
 - ✅ Yesterday: Implement code that converts cross-sectional data into time-series format 
 - 🔧 Today: Deploy data converter to ec2 with crontab setting
+- ⚠️ Blockers: None
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
 
 # Date: 2025-10-30
@@ -53,6 +59,9 @@
 - ✅ Yesterday: None
 - 🔧 Today: Implement code that converts cross-sectional data into time-series format 
 - ⚠️ Blockers: None
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ⚠️ Blockers: None
 
 # Date: 2025-10-29
 ## Chanwoo Kim
@@ -71,6 +80,9 @@
 - ✅ Yesterday: None
 - 🔧 Today: provide llm recommendation api (general / personalized)
 - ⚠️ Blockers: 
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ⚠️ Blockers: None
 
 # Date: 2025-10-28
 ## Chanwoo Kim
@@ -89,6 +101,9 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: 
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ⚠️ Blockers: None
 
 # Date: 2025-10-27
 ## Chanwoo Kim
@@ -107,6 +122,9 @@
 - ✅ Yesterday: Write user/info, /user/style test codes. provide llm output in marketindex/stockindex/latest
 - 🔧 Today: None
 - ⚠️ Blockers: 
+- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ⚠️ Blockers: None
 
 # Date: 2025-10-26
 ## Chanwoo Kim
