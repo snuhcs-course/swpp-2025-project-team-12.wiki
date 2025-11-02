@@ -366,11 +366,11 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
-# 8. Testing Requirements
+# 3. Testing Requirements
 
-## 8.1 Testing Plan
+## 3.1 Testing Plan
 
-### 8.1.1 Architecture and Testing Goal
+### 3.1.1 Architecture and Testing Goal
 
 **Project Architecture**
 
@@ -398,7 +398,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 - Critical modules (authentication, S3, API) require 95%+
 - Backend-first approach: Achieve backend coverage before frontend implementation
 
-### 8.1.2 Who (Test Responsibility)
+### 3.1.2 Who (Test Responsibility)
 
 **Team Structure (6 members total)**
 
@@ -427,7 +427,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 *Frontend (All frontend developers):*
 - 🔜 Android tests: Starting soon (template and guidelines ready)
 
-### 8.1.3 When (Test Execution Strategy)
+### 3.1.3 When (Test Execution Strategy)
 
 **Current Workflow (Iteration 3)**
 
@@ -458,13 +458,13 @@ Our testing workflow follows this sequence:
 
 **Current Status**: Manual execution at each step. CI/CD automation planned for future iterations.
 
-## 8.2 Testing Results (Current Status - Iteration 3)
+## 3.2 Testing Results (Current Status - Iteration 3)
 
-### 8.2.1 Overall Coverage: **96%** (Backend Only)
+### 3.2.1 Overall Coverage: **96%** (Backend Only)
 
 **Note**: Frontend testing not yet implemented. Coverage statistics below reflect backend modules only.
 
-### 8.2.2 Backend Coverage by Architecture Layer
+### 3.2.2 Backend Coverage by Architecture Layer
 
 #### Model Layer (97%+ ✅)
 
@@ -522,7 +522,7 @@ Our testing workflow follows this sequence:
 | utils/token_handler.py | 20 | 0 | 100% | ✅ |
 | utils/validation.py | 31 | 0 | 100% | ✅ |
 
-### 8.2.3 Module Summary
+### 3.2.3 Module Summary
 
 | Module | Total Lines | Coverage | Status |
 |--------|-------------|----------|--------|
@@ -534,7 +534,7 @@ Our testing workflow follows this sequence:
 | **apps/MarketIndex** | 221 | 95% | ✅ |
 | **apps/user** | 593 | 97% | ✅ |
 
-### 8.2.4 Test Statistics
+### 3.2.4 Test Statistics
 
 - **Total Tests**: 459 tests
 - **Passing**: 420 tests (91.5%)
@@ -547,7 +547,7 @@ Our testing workflow follows this sequence:
 2. API authentication requirements (personalized endpoints)
 3. These are expected failures for integration tests without complete infrastructure
 
-### 8.2.5 Coverage by Test Type
+### 3.2.5 Coverage by Test Type
 
 **Unit Tests (Primary Focus)**
 - Coverage: 95%+
@@ -561,7 +561,7 @@ Our testing workflow follows this sequence:
 - Status: ⚠️ Some failures due to missing S3 data
 - Execution: Slower (~18 seconds)
 
-### 8.2.6 Excluded from Coverage
+### 3.2.6 Excluded from Coverage
 
 **By Design:**
 - `apps/articles/crawler_main.py`: 93% (CLI tool, `__main__` block excluded)
@@ -573,9 +573,9 @@ Our testing workflow follows this sequence:
 **Lower Priority:**
 - None - All modules meet coverage standards ✅
 
-## 8.3 Test Types and Methodology
+## 3.3 Test Types and Methodology
 
-### 8.3.1 Unit Tests (Primary)
+### 3.3.1 Unit Tests (Primary)
 - **Purpose**: Validate individual functions and methods in isolation
 - **Tools**: pytest, unittest.mock
 - **Scope**: 
@@ -600,7 +600,7 @@ def test_get_stock_info_kospi(self, mock_post):
     assert '005930' in result.index
 ```
 
-### 8.3.2 Integration Tests
+### 3.3.2 Integration Tests
 - **Purpose**: Validate component interactions and API contracts
 - **Tools**: Django TestCase, RequestFactory
 - **Scope**:
@@ -620,16 +620,16 @@ def test_api_recommendations_general(self):
     self.assertIn('recommendations', data)
 ```
 
-### 8.3.3 Mock Testing Strategy
+### 3.3.3 Mock Testing Strategy
 - **S3 Operations**: Mock boto3 client to avoid real AWS calls
 - **External APIs**: Mock requests library for news/market data
 - **Database**: Use Django test database (automatic cleanup)
 - **Time-Dependent Code**: Mock datetime for deterministic tests
 - **File I/O**: Mock file operations for speed
 
-## 8.4 Test Execution Commands
+## 3.4 Test Execution Commands
 
-### 8.4.1 Running Tests Locally
+### 3.4.1 Running Tests Locally
 ```bash
 # Run all tests
 python manage.py test
@@ -649,7 +649,7 @@ coverage html
 open htmlcov/index.html
 ```
 
-### 8.4.2 Running Specific Test Categories
+### 3.4.2 Running Specific Test Categories
 ```bash
 # Unit tests only
 python manage.py test S3.tests utils.tests decorators.tests
@@ -669,7 +669,7 @@ coverage report --include="apps/articles/*" --omit="*/tests/*"
 coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
 ```
 
-## 8.5 Quality Gates and Standards
+## 3.5 Quality Gates and Standards
 
 ### 8.5.1 Pre-Merge Checklist
 - [ ] All unit tests pass locally
@@ -678,16 +678,16 @@ coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
 - [ ] Code review approved by PM
 - [ ] Integration tests pass (or failures documented)
 
-### 8.5.2 Coverage Standards by Module Type
+### 3.5.2 Coverage Standards by Module Type
 - **Critical Modules** (S3, Authentication, API): 95%+ required
 - **Business Logic** (Services, Models): 90%+ required
 - **Views/Controllers**: 90%+ required
 - **Utilities**: 95%+ required
 - **CLI Tools**: 80%+ acceptable (main blocks excluded)
 
-## 8.6 Known Issues and Future Improvements
+## 3.6 Known Issues and Future Improvements
 
-### 8.6.1 Current Limitations
+### 3.6.1 Current Limitations
 1. **Integration Test Failures**: Some tests fail due to incomplete LLM pipeline
    - Reason: LLM recommendation logic still in development, S3 data upload temporarily paused
    - Solution: Complete LLM pipeline implementation or use mock data for tests
@@ -700,7 +700,7 @@ coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
    - Tools: Android Testing Framework (JUnit, Espresso)
    - Timeline: Starting implementation in current iteration
 
-### 8.6.2 Future Testing Goals (Post-Iteration 3)
+### 3.6.2 Future Testing Goals (Post-Iteration 3)
 - [ ] Achieve 97%+ overall backend coverage
 - [ ] **Implement Android frontend tests (In Progress)** - Frontend team starting implementation
 - [ ] Add E2E tests (Espresso for Android)
