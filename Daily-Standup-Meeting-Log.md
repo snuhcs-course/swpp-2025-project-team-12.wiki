@@ -7,6 +7,10 @@
 - ✅ Yesterday: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - 🔧 Today: ?
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: Write test code for signing in/up and initial style setup
+- 🔧 Today: change UI of signing up - replace tag/strategy to portfolio
+- ⚠️ Blockers: None
 
 # Date: 2025-11-02
 ## Chanwoo Kim
@@ -39,6 +43,10 @@
 - ✅ Yesterday: Make test codes for S3 with upgrading coverage
 - 🔧 Today: Make test codes for api with upgrading coverage
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: Write test code for signing in/up and initial style setup
+- 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: learning curve for the Toast test
 
 # Date: 2025-10-31
 ## Chanwoo Kim
@@ -46,9 +54,9 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Seunghyun Lee
-- ✅ Yesterday:
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Write test code for signing in/up and initial style setup
+- 🔧 Today: Write test code for signing in/up and initial style setup
+- ⚠️ Blockers: learning curve for the Toast test
 ## Hyeongseo Youn
 - ✅ Yesterday: 
 - 🔧 Today: 
