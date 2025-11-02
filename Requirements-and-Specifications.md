@@ -657,23 +657,4 @@ coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
 - [ ] Add performance regression tests
 - [ ] Implement mutation testing for critical paths
 
-## 8.7 Testing Best Practices (Lessons Learned)
-
-### 8.7.1 What Worked Well
-1. **TDD Approach**: Writing tests immediately after code helped catch bugs early
-2. **Mock Strategy**: Mocking external services (S3, APIs) made tests fast and reliable
-3. **Modular Test Files**: Separate test files per module improved organization
-4. **Coverage Goals**: Setting clear targets (90%+) motivated comprehensive testing
-
-### 8.7.2 Challenges Faced
-1. **Integration Test Data**: Managing test data for S3-dependent tests was challenging
-2. **Test Execution Time**: Some integration tests are slow (~33 seconds total)
-3. **Team Coordination**: Ensuring everyone runs tests before committing required discipline
-
-### 8.7.3 Recommendations for Future Iterations
-1. Use fixtures for consistent test data
-2. Separate fast unit tests from slow integration tests
-3. Implement pre-commit hooks to run tests automatically
-4. Create test data setup scripts for integration tests
-5. Document test patterns and conventions in team wiki
 
