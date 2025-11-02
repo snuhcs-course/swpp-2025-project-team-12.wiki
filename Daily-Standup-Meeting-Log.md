@@ -17,6 +17,7 @@
 - ✅ Yesterday: None
 - 🔧 Today: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - ⚠️ Blockers: None
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
 - 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
@@ -34,6 +35,7 @@
 - ✅ Yesterday: Implement code that converts cross-sectional data into time-series format 
 - 🔧 Today: Deploy data converter to ec2 with crontab setting
 - ⚠️ Blockers: None
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
 - 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
@@ -59,6 +61,7 @@
 - ✅ Yesterday: None
 - 🔧 Today: Implement code that converts cross-sectional data into time-series format 
 - ⚠️ Blockers: None
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
 - 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
@@ -80,6 +83,7 @@
 - ✅ Yesterday: None
 - 🔧 Today: provide llm recommendation api (general / personalized)
 - ⚠️ Blockers: 
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
 - 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
@@ -101,6 +105,7 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: 
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
 - 🔧 Today: Make test codes for S3 crawler with upgrading coverage
 - ⚠️ Blockers: None
@@ -122,8 +127,9 @@
 - ✅ Yesterday: Write user/info, /user/style test codes. provide llm output in marketindex/stockindex/latest
 - 🔧 Today: None
 - ⚠️ Blockers: 
-- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+## Jaemin Shim
+- ✅ Yesterday: Make test code for api
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-10-26
@@ -166,7 +172,7 @@
 - 🔧 Today: Implement Code for LLm Caller - 2
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: Made test code for article crawler
+- ✅ Yesterday: Make test code for article crawler
 - 🔧 Today: improve article crawler
 - ⚠️ Blockers: Many conflicts occurred when using playright
 ## Seunghyun Lee
@@ -197,7 +203,7 @@
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: plan more tasks about testing code
-- 🔧 Today: Made test code for article crawler
+- 🔧 Today: Make test code for article crawler
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: add cookie manager to retrofit instance on android - figure the issue of handling access token, refresh token
@@ -493,7 +499,7 @@
 - 🔧 Today: None
 - ⚠️ Blockers:  None
 ## Jaemin Shim
-- ✅ Yesterday: Made API which reads DB/S3
+- ✅ Yesterday: Make API which reads DB/S3
 - 🔧 Today: Merged git requests
 - ⚠️ Blockers: many conflicts appeared
 ## Minkyun Seo
@@ -520,7 +526,7 @@
 - ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
-- 🔧 Today: Made API which reads DB/S3
+- 🔧 Today: Make API which reads DB/S3
 - ⚠️ Blockers: DB scheme was not confirmed yet
 ## Minkyun Seo
 - ✅ Yesterday:
