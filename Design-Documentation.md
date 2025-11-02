@@ -383,12 +383,6 @@ Coverage goals: 80%
 * StockDetailViewModel
 * MarketIndexViewModel
 
-**View**
-
-**Models**
-
-**Network Layer**
-
 
 ### 3.1.2 Backend (Django REST)
 ## 3.2 Acceptance Testing
