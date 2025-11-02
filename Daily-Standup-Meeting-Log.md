@@ -1,16 +1,28 @@
 # Date: 2025-11-03
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - 🔧 Today: ?
 - ⚠️ Blockers: None
 
 # Date: 2025-11-02
+## Chanwoo Kim
+- ✅ Yesterday: Frontend Testing
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - ⚠️ Blockers: None
 
 # Date: 2025-11-01
+## Chanwoo Kim
+- ✅ Yesterday: Frontend Testing
+- 🔧 Today:  Frontend Testing
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: None
@@ -21,6 +33,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-30
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today:  Frontend Testing
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Write test code for signing in/up and initial style setup
@@ -39,6 +55,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-29
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Write test code for signing in/up and initial style setup
@@ -53,6 +73,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-10-28
+## Chanwoo Kim
+- ✅ Yesterday: Work on MarketIndex Fragment
+- 🔧 Today:  None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: csrf token handling on android
 - 🔧 Today: Write test code for signing in/up and initial style setup
@@ -67,6 +91,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-10-27
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on MarketIndex Fragment
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: csrf token handling on android
@@ -81,6 +109,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-10-26
+## Chanwoo Kim
+- ✅ Yesterday: Work on MarketIndex fragment
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
 - 🔧 Today: Write user/info, /user/style test codes. provide llm output in marketindex/stockindex/latest
@@ -103,6 +135,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-25
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on MarketIndex fragment
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: deliver Backend on EC2. research CSRF Token.
 - 🔧 Today: CSRF token issue resolving methods. Refactor S3 Client. Write user/ test code
@@ -125,6 +161,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-10-24
+## Chanwoo Kim
+- ✅ Yesterday: Update Figma design, work on android architecture unification, Weekly meeting.
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Weekly meeting.
 - 🔧 Today: deliver Backend on EC2. research CSRF Token.
@@ -153,7 +193,7 @@
 - ⚠️ Blockers: 
 ## Chanwoo Kim
 - ✅ Yesterday: None
-- 🔧 Today: Update Figma design, work on android architecture unification
+- 🔧 Today: Update Figma design, work on android architecture unification, Weekly meeting.
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
