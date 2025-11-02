@@ -18,8 +18,8 @@
 - 🔧 Today: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ✅ Yesterday: Make test codes for api with upgrading coverage
+- 🔧 Today: Edit documents for testing
 - ⚠️ Blockers: None
 
 # Date: 2025-11-01
@@ -36,8 +36,34 @@
 - 🔧 Today: Deploy data converter to ec2 with crontab setting
 - ⚠️ Blockers: None
 ## Jaemin Shim
+- ✅ Yesterday: Make test codes for S3 with upgrading coverage
+- 🔧 Today: Make test codes for api with upgrading coverage
+- ⚠️ Blockers: None
+
+# Date: 2025-10-31
+## Chanwoo Kim
+- ✅ Yesterday:
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Seunghyun Lee
+- ✅ Yesterday:
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Hyeongseo Youn
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Donghun Lee
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday:
+- 🔧 Today: 
+- ⚠️ Blockers:
+## Jaemin Shim
 - ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- 🔧 Today: Make test codes for S3 with upgrading coverage
 - ⚠️ Blockers: None
 
 # Date: 2025-10-30
@@ -62,8 +88,8 @@
 - 🔧 Today: Implement code that converts cross-sectional data into time-series format 
 - ⚠️ Blockers: None
 ## Jaemin Shim
-- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ✅ Yesterday: None
+- 🔧 Today: Make test codes for article crawler crawler with upgrading coverage
 - ⚠️ Blockers: None
 
 # Date: 2025-10-29
@@ -84,8 +110,8 @@
 - 🔧 Today: provide llm recommendation api (general / personalized)
 - ⚠️ Blockers: 
 ## Jaemin Shim
-- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-10-28
@@ -106,8 +132,8 @@
 - 🔧 Today: None
 - ⚠️ Blockers: 
 ## Jaemin Shim
-- ✅ Yesterday: Make test codes for article crawler with upgrading coverage
-- 🔧 Today: Make test codes for S3 crawler with upgrading coverage
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-10-27
