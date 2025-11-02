@@ -313,3 +313,367 @@ The screen flow of Daily Insight proceeds as follows:
 - Permission or session error → Prompt user to re-login via toast message and link.
 - Notification permission denied → Show system settings link for enabling notifications.  
 - Account deletion failure → Display “Deletion failed, please try again later” message and offer Retry or Contact Support options.
+
+# 8. Testing Requirements
+
+## 8.1 Testing Plan
+
+### 8.1.1 Architecture and Testing Goal
+
+**Project Architecture**
+
+#### Backend: Django MVC
+- **Model Layer**: Business logic, database operations, data validation
+  - Target: 95%+ coverage
+  - Focus: S3 integration, API models, authentication logic
+  
+- **View Layer**: API endpoints, request/response handling
+  - Target: 95%+ coverage
+  - Focus: All REST endpoints, error handling, authentication
+
+- **Controller/Services**: Business logic, data processing
+  - Target: 90%+ coverage
+  - Focus: Article services, recommendation logic, market data processing
+
+#### Frontend: Android (Kotlin)
+- **Architecture**: TBD (To Be Determined)
+- **Testing Status**: TODO - Frontend testing not yet implemented
+- **Planned Coverage**: 80%+ (industry standard for mobile)
+
+**Overall Coverage Goal: 90%+**
+- Rationale: Balance between reliability and development speed
+- Critical modules (authentication, S3, API) require 95%+
+- Backend-first approach: Achieve backend coverage before frontend implementation
+
+### 8.1.2 Who (Test Responsibility)
+
+**Team Structure (6 members total)**
+
+| Role | Name | Responsibility | Status |
+|------|------|---------------|--------|
+| **PM** | Mingyun | - Review test coverage reports<br>- Approve PRs based on coverage<br>- Define testing standards | ✅ Active |
+| **Backend Developer** | **Jaemin** | - S3, utils, decorators<br>- apps/api, apps/articles<br>- apps/MarketIndex<br>- Maintain 90%+ coverage | ✅ Complete (95%) |
+| **Backend Developer** | Donghoon | - apps/user module<br>- User authentication tests<br>- Profile management tests | ✅ Complete (97%) |
+| **Frontend Developer** | Hyungseo | - Android UI components<br>- Integration tests | ⏳ TODO |
+| **Frontend Developer** | Chanwoo | - Android UI components<br>- Integration tests | ⏳ TODO |
+| **Frontend Developer** | Seunghyun | - Android UI components<br>- Integration tests | ⏳ TODO |
+
+**Current Test Coverage by Developer**
+
+*Backend (Jaemin's responsibility):*
+- ✅ S3: 99% (178 lines)
+- ✅ utils: 100% (90 lines)
+- ✅ decorators: 100% (61 lines)
+- ✅ apps/api: 93% (217 lines)
+- ✅ apps/articles: 95% (285 lines)
+- ✅ apps/MarketIndex: 95% (221 lines)
+
+*Backend (Donghoon's responsibility):*
+- ✅ apps/user: 97% (593 lines, 19 miss)
+
+*Frontend (All frontend developers):*
+- ⏳ Android tests: Not yet implemented
+
+### 8.1.3 When (Test Execution Strategy)
+
+**Current Workflow (Iteration 3)**
+
+Our testing workflow follows this sequence:
+```
+1. Write code
+   ↓
+2. Write tests for the code
+   ↓
+3. Run tests locally
+   ↓
+4. If tests pass → Commit
+   ↓
+5. Push to feature branch
+   ↓
+6. Create Pull Request
+   ↓
+7. PM reviews code + coverage
+   ↓
+8. If approved → Merge to dev
+```
+
+**Test Execution Points**
+- **Before Every Commit**: Local test execution (manual)
+- **Before PR**: Full test suite with coverage report
+- **Before Merge**: PM reviews test results
+- **Before Deployment**: Integration tests on dev branch
+
+**Current Status**: Manual execution at each step. CI/CD automation planned for future iterations.
+
+## 8.2 Testing Results (Current Status - Iteration 3)
+
+### 8.2.1 Overall Coverage: **95%** (Backend Only)
+
+**Note**: Frontend testing not yet implemented. Coverage statistics below reflect backend modules only.
+
+### 8.2.2 Backend Coverage by Architecture Layer
+
+#### Model Layer (97%+ ✅)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/api/models.py | 57 | 0 | 100% | ✅ |
+| apps/user/models.py | 14 | 0 | 100% | ✅ |
+| S3/__init__.py | 31 | 0 | 100% | ✅ |
+| S3/base.py | 99 | 1 | 99% | ✅ |
+| S3/finance.py | 48 | 0 | 100% | ✅ |
+
+#### View Layer (97%+ ✅)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/api/views.py | 58 | 0 | 100% | ✅ |
+| apps/articles/views.py | 17 | 0 | 100% | ✅ |
+| apps/MarketIndex/views.py | 38 | 1 | 97% | ✅ |
+| decorators/require_auth.py | 48 | 0 | 100% | ✅ |
+| decorators/default_error_handler.py | 11 | 0 | 100% | ✅ |
+
+#### Controller/Service Layer (94%+ ✅)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/articles/services.py | 42 | 0 | 100% | ✅ |
+| apps/api/recommendations/general.py | 17 | 1 | 94% | ✅ |
+| apps/api/recommendations/personalized.py | 29 | 15 | 48% | ⚠️ |
+| apps/api/articles/top.py | 24 | 0 | 100% | ✅ |
+| apps/MarketIndex/stockindex_manager.py | 174 | 9 | 95% | ✅ |
+
+#### User Management Layer (97% ✅)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/user/views.py | 102 | 14 | 86% | ✅ |
+| apps/user/tests.py | 96 | 2 | 98% | ✅ |
+| apps/user/info/tests.py | 126 | 0 | 100% | ✅ |
+| apps/user/style/tests.py | 70 | 0 | 100% | ✅ |
+| apps/user/style/page.py | 18 | 2 | 89% | ✅ |
+| apps/user/style/root.py | 29 | 1 | 97% | ✅ |
+| apps/user/info/name.py | 28 | 0 | 100% | ✅ |
+| apps/user/info/password.py | 25 | 0 | 100% | ✅ |
+| apps/user/info/profile.py | 28 | 0 | 100% | ✅ |
+| apps/user/models.py | 14 | 0 | 100% | ✅ |
+
+#### Utility Layer (100% ✅)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| utils/debug_print.py | 4 | 0 | 100% | ✅ |
+| utils/for_api.py | 20 | 0 | 100% | ✅ |
+| utils/pagination.py | 12 | 0 | 100% | ✅ |
+| utils/time.py | 3 | 0 | 100% | ✅ |
+| utils/token_handler.py | 20 | 0 | 100% | ✅ |
+| utils/validation.py | 31 | 0 | 100% | ✅ |
+
+### 8.2.3 Module Summary
+
+| Module | Total Lines | Coverage | Status |
+|--------|-------------|----------|--------|
+| **S3** | 178 | 99% | ✅ |
+| **utils** | 90 | 100% | ✅ |
+| **decorators** | 61 | 100% | ✅ |
+| **apps/api** | 217 | 93% | ✅ |
+| **apps/articles** | 285 | 95% | ✅ |
+| **apps/MarketIndex** | 221 | 95% | ✅ |
+| **apps/user** | 593 | 97% | ✅ |
+
+### 8.2.4 Test Statistics
+
+- **Total Tests**: 459 tests
+- **Passing**: 420 tests (91.5%)
+- **Failing**: 39 tests (8.5% - mostly integration tests requiring live S3 data)
+- **Test Execution Time**: ~33 seconds
+- **Test Files**: 15+ files
+
+**Note on Failing Tests**: Most failures are due to:
+1. Missing S3 data for recent dates (integration tests expecting live data)
+2. API authentication requirements (personalized endpoints)
+3. These are expected failures for integration tests without live infrastructure
+
+### 8.2.5 Coverage by Test Type
+
+**Unit Tests (Primary Focus)**
+- Coverage: 95%+
+- Tests: ~380 tests
+- Status: ✅ Complete
+- Execution: Fast (~15 seconds)
+
+**Integration Tests**
+- Coverage: Variable (depends on live data availability)
+- Tests: ~79 tests
+- Status: ⚠️ Some failures due to missing S3 data
+- Execution: Slower (~18 seconds)
+
+### 8.2.6 Excluded from Coverage
+
+**By Design:**
+- `apps/articles/crawler_main.py`: 93% (CLI tool, `__main__` block excluded)
+- `apps/MarketIndex/stockindex_manager.py`: 95% (CLI `__main__` block excluded)
+- `manage.py`: Django boilerplate
+- `*/migrations/*`: Auto-generated files
+- `*/__pycache__/*`: Compiled bytecode
+
+**Lower Priority:**
+- `apps/api/recommendations/personalized.py`: 48% (backend logic incomplete, will improve in next iteration)
+
+## 8.3 Test Types and Methodology
+
+### 8.3.1 Unit Tests (Primary)
+- **Purpose**: Validate individual functions and methods in isolation
+- **Tools**: pytest, unittest.mock
+- **Scope**: 
+  - Business logic validation
+  - Data processing functions
+  - Utility functions
+  - Model methods
+- **Coverage Target**: 95%+
+- **Example**:
+```python
+def test_get_stock_info_kospi(self, mock_post):
+    """Test KOSPI data fetching"""
+    # Arrange
+    mock_response = create_mock_csv_response()
+    mock_post.return_value = mock_response
+    
+    # Act
+    result = get_stock_info("20251104", "STK")
+    
+    # Assert
+    assert isinstance(result, pd.DataFrame)
+    assert '005930' in result.index
+```
+
+### 8.3.2 Integration Tests
+- **Purpose**: Validate component interactions and API contracts
+- **Tools**: Django TestCase, RequestFactory
+- **Scope**:
+  - API endpoint responses
+  - Database operations
+  - S3 data flow
+  - Authentication flows
+- **Coverage Target**: 90%+
+- **Example**:
+```python
+def test_api_recommendations_general(self):
+    """Test general recommendations endpoint"""
+    response = self.client.get('/api/recommendations/general/')
+    
+    self.assertEqual(response.status_code, 200)
+    data = response.json()
+    self.assertIn('recommendations', data)
+```
+
+### 8.3.3 Mock Testing Strategy
+- **S3 Operations**: Mock boto3 client to avoid real AWS calls
+- **External APIs**: Mock requests library for news/market data
+- **Database**: Use Django test database (automatic cleanup)
+- **Time-Dependent Code**: Mock datetime for deterministic tests
+- **File I/O**: Mock file operations for speed
+
+## 8.4 Test Execution Commands
+
+### 8.4.1 Running Tests Locally
+```bash
+# Run all tests
+python manage.py test
+
+# Run with coverage
+coverage run manage.py test
+coverage report --omit="*/tests/*,*/migrations/*"
+
+# Run specific module
+python manage.py test apps.api.tests
+
+# Run with verbose output
+python manage.py test -v 2
+
+# Generate HTML coverage report
+coverage html
+open htmlcov/index.html
+```
+
+### 8.4.2 Running Specific Test Categories
+```bash
+# Unit tests only
+python manage.py test S3.tests utils.tests decorators.tests
+
+# Integration tests only
+python manage.py test apps.api.tests.integration
+
+# Single test file
+python manage.py test apps.api.tests.integration.test_s3_and_db_integration
+
+# By module
+coverage report --include="S3/*" --omit="*/tests/*"
+coverage report --include="utils/*" --omit="*/tests/*"
+coverage report --include="decorators/*" --omit="*/tests/*"
+coverage report --include="apps/api/*" --omit="*/tests/*"
+coverage report --include="apps/articles/*" --omit="*/tests/*"
+coverage report --include="apps/MarketIndex/*" --omit="*/tests/*"
+```
+
+## 8.5 Quality Gates and Standards
+
+### 8.5.1 Pre-Merge Checklist
+- [ ] All unit tests pass locally
+- [ ] Coverage ≥ 90% for new code
+- [ ] No new linting errors
+- [ ] Code review approved by PM
+- [ ] Integration tests pass (or failures documented)
+
+### 8.5.2 Coverage Standards by Module Type
+- **Critical Modules** (S3, Authentication, API): 95%+ required
+- **Business Logic** (Services, Models): 90%+ required
+- **Views/Controllers**: 90%+ required
+- **Utilities**: 95%+ required
+- **CLI Tools**: 80%+ acceptable (main blocks excluded)
+
+## 8.6 Known Issues and Future Improvements
+
+### 8.6.1 Current Limitations
+1. **Integration Test Failures**: Some tests fail due to missing live S3 data
+   - Solution: Mock S3 data or ensure test data exists
+   
+2. **Manual Test Execution**: No CI/CD automation yet
+   - Planned: GitHub Actions in future iterations
+
+3. **Frontend Testing**: Not yet implemented
+   - Planned: Start in Iteration 4
+
+4. **Personalized Recommendations**: Lower coverage (48%)
+   - Reason: Backend logic incomplete
+   - Planned: Improve in next iteration
+
+### 8.6.2 Future Testing Goals (Post-Iteration 3)
+- [ ] Achieve 95%+ overall backend coverage
+- [ ] Implement Android frontend tests (Kotlin)
+- [ ] Add E2E tests (Espresso for Android)
+- [ ] Set up CI/CD pipeline (GitHub Actions)
+- [ ] Improve integration test data management
+- [ ] Add performance regression tests
+- [ ] Implement mutation testing for critical paths
+
+## 8.7 Testing Best Practices (Lessons Learned)
+
+### 8.7.1 What Worked Well
+1. **TDD Approach**: Writing tests immediately after code helped catch bugs early
+2. **Mock Strategy**: Mocking external services (S3, APIs) made tests fast and reliable
+3. **Modular Test Files**: Separate test files per module improved organization
+4. **Coverage Goals**: Setting clear targets (90%+) motivated comprehensive testing
+
+### 8.7.2 Challenges Faced
+1. **Integration Test Data**: Managing test data for S3-dependent tests was challenging
+2. **Test Execution Time**: Some integration tests are slow (~33 seconds total)
+3. **Team Coordination**: Ensuring everyone runs tests before committing required discipline
+
+### 8.7.3 Recommendations for Future Iterations
+1. Use fixtures for consistent test data
+2. Separate fast unit tests from slow integration tests
+3. Implement pre-commit hooks to run tests automatically
+4. Create test data setup scripts for integration tests
+5. Document test patterns and conventions in team wiki
+
