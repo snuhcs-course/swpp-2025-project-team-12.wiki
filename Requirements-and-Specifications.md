@@ -5,7 +5,7 @@
 | 1.0 | 2025.09.30 | initial version |
 | 1.1 | 2025.10.04 | added all contents |
 | 1.2 | 2025.10.18 | added explanation of recommendation feature |
-| x.x | 2025.xx.xx | updated Figma Wireframe to Ver 2, |
+| 1.3 | 2025.11.02 | updated Figma Wireframe to Ver 2 |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
@@ -115,7 +115,8 @@ Ver 1 (Concept: Ocean Blue)
 * Text: Black #000000, Red #F40000, Blue #0019F4 <br>
 
 Ver 2
-<img width="4275" alt="Figma_wireframe_daily_insight" src="https://github.com/user-attachments/assets/9f1be080-6c8f-4632-89f3-4691abd5f4d5" />
+<img width="4275" alt="Slice 1" src="https://github.com/user-attachments/assets/d2dbecc7-6643-4b71-beb8-9509063b51d5" />
+
 
 ## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
@@ -291,11 +292,11 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.9 My Profile (Not Implement yet)
-<img width="412" height="917" alt="User profile" src="https://github.com/user-attachments/assets/e42fc68c-0e0e-4040-9e01-68ba3fc4164d" />
-<img width="412" height="917" alt="Change interest" src="https://github.com/user-attachments/assets/65e8d043-03fd-425c-8225-862478d0330a" />
-<img width="412" height="917" alt="change info" src="https://github.com/user-attachments/assets/d3d8bb98-b13c-4f27-aecf-de4c2bf83c1e" />
-<img width="412" height="917" alt="Change PW" src="https://github.com/user-attachments/assets/0dabc106-2411-4c5d-b141-d92c4f577716" />
+### 7.2.9 My Profile & Settings (Not Implemented yet)
+<img width="206" alt="Android Compact - 11" src="https://github.com/user-attachments/assets/c940d111-fb47-46dc-a239-ce7e8bbe4d33" />
+<img width="206" alt="Android Compact - 13" src="https://github.com/user-attachments/assets/0483eb3c-f4aa-48af-b489-3f65e5b2ecc5" />
+<img width="206" alt="Android Compact - 12" src="https://github.com/user-attachments/assets/79c8c056-dead-4b2a-a62d-b3fe4a811bc0" />
+
 
 - Displays user information and preferences.  
 - Allows:  
@@ -304,20 +305,11 @@ The screen flow of Daily Insight proceeds as follows:
   - **Select Investment Style**  
   - **Settings → Set Notifications**  
   - **Logout**
+  - Manage daily notification options and account preferences.  
+  - Delete account → confirmation popup before execution.
 
 **Failure Case Handling**
 - Save failure (PROFILE_SAVE_FAIL) → Roll back unsaved changes and show error banner.  
 - Permission or session error → Prompt user to re-login via toast message and link.
-
----
-
-### 7.2.10 Settings
-<img width="412" height="917" alt="Settings" src="https://github.com/user-attachments/assets/46404bc8-58db-440a-b9c9-344511cda3f2" />
-<img width="412" height="917" alt="Alarm settings" src="https://github.com/user-attachments/assets/991d0125-c165-4eb0-8b1f-85ced7882dd0" />
-
-- Manage daily notification options and account preferences.  
-- Delete account → confirmation popup before execution.
-
-**Failure Case Handling**
 - Notification permission denied → Show system settings link for enabling notifications.  
 - Account deletion failure → Display “Deletion failed, please try again later” message and offer Retry or Contact Support options.
