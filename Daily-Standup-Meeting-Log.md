@@ -15,7 +15,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: None
-
+## Minkyun Seo
+- ✅ Yesterday: Implement code that converts cross-sectional data into time-series format 
+- 🔧 Today: Deploy data converter to ec2 with crontab setting
+- ⚠️ Blockers: None
 
 # Date: 2025-10-30
 ## Seunghyun Lee
@@ -30,6 +33,10 @@
 - ✅ Yesterday: provide llm recommendation api (general / personalized)
 - 🔧 Today: weekly meeting.
 - ⚠️ Blockers: 
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Implement code that converts cross-sectional data into time-series format 
+- ⚠️ Blockers: None
 
 # Date: 2025-10-29
 ## Seunghyun Lee
