@@ -1,7 +1,7 @@
 # Date: 2025-11-03
 ## Chanwoo Kim
 - ✅ Yesterday: None
-- 🔧 Today:  None
+- 🔧 Today:  Product Management for Iteration 4
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
