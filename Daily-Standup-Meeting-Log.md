@@ -5,7 +5,7 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: integrate home screen and history screen, modify its design and write test code for issue screen and stock detail screen
-- 🔧 Today: ?
+- 🔧 Today: delete finshed git branches and add tasks at team schedule
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: Write test code for signing in/up and initial style setup
