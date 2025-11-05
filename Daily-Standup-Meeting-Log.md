@@ -11,6 +11,10 @@
 - ✅ Yesterday: Write test code for signing in/up and initial style setup
 - 🔧 Today: change UI of signing up - replace tag/strategy to portfolio
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: provide automated api documentation
+- 🔧 Today: bug fix (marketindex/stockindex/latest)
+- ⚠️ Blockers: 
 
 # Date: 2025-11-02
 ## Chanwoo Kim
@@ -25,6 +29,10 @@
 - ✅ Yesterday: Make test codes for api with upgrading coverage
 - 🔧 Today: Edit documents for testing
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: provide automated api documentation
+- ⚠️ Blockers: 
 
 # Date: 2025-11-01
 ## Chanwoo Kim
@@ -47,6 +55,10 @@
 - ✅ Yesterday: Write test code for signing in/up and initial style setup
 - 🔧 Today: Write test code for signing in/up and initial style setup
 - ⚠️ Blockers: learning curve for the Toast test
+## Donghun Lee
+- ✅ Yesterday:  API documentation research
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-10-31
 ## Chanwoo Kim
@@ -62,8 +74,8 @@
 - 🔧 Today: 
 - ⚠️ Blockers: 
 ## Donghun Lee
-- ✅ Yesterday: 
-- 🔧 Today: 
+- ✅ Yesterday: weekly meeting
+- 🔧 Today: API documentation research
 - ⚠️ Blockers: 
 ## Minkyun Seo
 - ✅ Yesterday:
