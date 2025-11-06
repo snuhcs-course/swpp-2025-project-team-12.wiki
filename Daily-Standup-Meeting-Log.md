@@ -1,6 +1,22 @@
+# Date: 2025-11-06
+## Seunghyun Lee
+- ✅ Yesterday: initial portfolio setup with MVVM pattern
+- 🔧 Today: check running portfolio setup with the server
+- ⚠️ Blockers: None
+
+# Date: 2025-11-05
+## Seunghyun Lee
+- ✅ Yesterday: draw layout for initial portfolio setup
+- 🔧 Today: initial portfolio setup with MVVM pattern
+- ⚠️ Blockers: None
+
+# Date: 2025-11-04
+## Seunghyun Lee
+- ✅ Yesterday: implement custom cookiejar for automated login
+- 🔧 Today: implement automated login, draw layout for initial portfolio setup
+- ⚠️ Blockers: None
+
 # Date: 2025-11-03
-# Date: 2025-11-03
-# Date: 2025-11-03# Date: 2025-11-03
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today:  Product Management for Iteration 4
