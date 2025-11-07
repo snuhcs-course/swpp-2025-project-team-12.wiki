@@ -1,3 +1,9 @@
+# Date: 2025-11-07
+## Seunghyun Lee
+- ✅ Yesterday: check running portfolio setup with the server
+- 🔧 Today: fix userflow
+- ⚠️ Blockers: None
+
 # Date: 2025-11-06
 ## Seunghyun Lee
 - ✅ Yesterday: initial portfolio setup with MVVM pattern
