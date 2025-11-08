@@ -375,7 +375,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 **Description:**  
 KOSPI, KOSDAQ의 기업 개요 정보
 
-**Schedule:**
+**Schedule:**  
 매월 첫 거래일 오전 8시 이전
 
 **Example DataFrame**
