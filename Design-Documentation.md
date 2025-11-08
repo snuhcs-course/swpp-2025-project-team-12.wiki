@@ -370,15 +370,18 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ### Company Profile
 **S3 Path:**  
-`s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={market}/{date}.parquet`
+`s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
 **Description:**  
-월 1회 업데이트되는 기업 개요 정보 (KOSPI / KOSDAQ)
+KOSPI, KOSDAQ의 기업 개요 정보
+
+**Schedule**
+매월 첫 거래일 오전 8시 이전
 
 **Example DataFrame**
-| ticker | name | market | industry | explanation | updated_at |
-|--------|------|---------|-----------|--------------|-------------|
-| 095570 | AJ네트웍스 | KOSPI | 일반서비스 | OA기기 및 산업용 장비 대여 및 판매 | 2025-11-07 19:00:00 |
+| ticker | explanation |
+|:-------|:-------------|
+| **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
 
 ### News Articles
 **S3 Path:**  
