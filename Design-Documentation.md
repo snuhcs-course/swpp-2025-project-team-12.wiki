@@ -451,9 +451,18 @@ KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 
 **Example DataFrame**
-| title | url | source | section | published_at | fetched_at | content_length |
-|-------|-----|---------|----------|---------------|-------------|----------------|
-| 삼성·SK, 오픈AI 데이터센터 '스타게이트' 참여 | https://www.khan.co.kr/... | khan | business | 2025-11-07T08:30:00Z | 2025-11-07T09:00:00Z | 3560 |
+```json
+[
+  {"title"          : "李, 재계 총수들과 10일 간담회 추진 - 조선일보",
+   "url"            : "https://www.chosun.com/politics/politics_general/2025/11/07/K2NYTHYBOFEJBFDI6VDCFFECQQ/",
+   "source"         : "chosun",
+   "section"        : "BUSINESS",
+   "published_at"   : "Thu, 06 Nov 2025 15:47:00 GMT",
+   "fetched_at"     : "2025-11-07T06:01:28.585923+09:00",
+   "content"        : "마스가 등 대미 투자 후속 논의 이재명 대통령이 오는 10일 이재용 삼성전자 회장, 최태원 ...",
+   "content_length" : 1423},
+]
+```
 
 ---
 
