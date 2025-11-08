@@ -376,7 +376,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 KOSPI, KOSDAQ의 기업 개요 정보
 
 **Schedule**  
-매월 첫 거래일 장 종류 후 오후 8시 이전 보장
+매월 첫 거래일 장 종류 후 오후 8시 30분 이전 보장
 
 **Example (DataFrame)**
 | index(ticker) | explanation |
@@ -451,7 +451,7 @@ KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 
 **Schedule**  
-매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+매 첫 거래일 아침 장 시작 전 오전 6시 이전 보장
 
 **Example (json)**
 ```json
