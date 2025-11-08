@@ -366,6 +366,19 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ---
 
+## 2.3.8 Data Storage & S3 Configuration
+
+- **Secret Handling:**  
+  - No plaintext AWS keys in crontab.  
+  - Use IAM Role (preferred) or `.env` loaded via `source` in cron job.  
+- **Logging:**  
+  - All cron outputs redirected:  
+    - `>> /home/ec2-user/crawler.log 2>&1`  
+    - `>> /home/ec2-user/marketindex.log 2>&1`  
+  - Logs rotated weekly; sensitive data redacted.
+
+---
+
 # 3. Testing Requirements
 
 ## 3.1 Testing Plan
