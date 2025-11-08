@@ -379,7 +379,7 @@ KOSPI, KOSDAQ의 기업 개요 정보
 매월 첫 거래일 장 종류 후 오후 8시 이전 보장
 
 **Example (DataFrame)**
-| ticker | explanation |
+| index(ticker) | explanation |
 |:-------|:-------------|
 | **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
 
@@ -397,7 +397,7 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 ```json
 {
   "index"          : "KOSPI",
-  "date"           : '2025-11-04',
+  "date"           : "2025-11-04",
   "open"           : 4219.24,
   "high"           : 4226.75,
   "low"            : 4117.91,
@@ -410,15 +410,19 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 
 ### C: Price & Financial Info
 **S3 Path:**  
-`s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={market}/{date}.parquet`
+`s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
 **Description:**  
-매 거래일 종가 이후 저장되는 주가 및 재무 스냅샷
+KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
+
+**Schedule:**  
+매 거래일 장 종료 후 오후 8시 이전 보장
 
 **Example DataFrame**
-| ticker | name | market | close | change | change_rate | PER | PBR | ROE | BPS | EPS |
-|--------|------|---------|--------|--------|--------------|------|------|------|------|------|
-| 005930 | 삼성전자 | KOSPI | 76100 | 500 | 0.66 | 13.4 | 1.8 | 0.15 | 42000 | 5650 |
+| index(ticker) | name | market | industry | close | change | change_rate | market_cap | BPS | PER | PBR | EPS | DIV | DPS | ROE |
+|---------|------|---------|-----------|--------|---------|--------------|-------------|------|------|------|------|------|------|------|
+| **005930** | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.3 | 1446.0 | 0.0854 |
+| **005380** | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.7 | 47615.0 | 4.12 | 12000.0 | 0.1151 |
 
 ### D: Price & Financial Info Instant
 **S3 Path:**  
