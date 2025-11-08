@@ -1,7 +1,23 @@
+# Date: 2025-11-09
+## Hyeongseo Youn
+- ✅ Yesterday: FE: refactor tabs
+- 🔧 Today: FE: refactor tabs
+- ⚠️ Blockers: None
+
+# Date: 2025-11-08
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: FE: refactor tabs
+- ⚠️ Blockers: None
+
 # Date: 2025-11-07
 ## Seunghyun Lee
 - ✅ Yesterday: check running portfolio setup with the server
 - 🔧 Today: fix userflow
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-06
