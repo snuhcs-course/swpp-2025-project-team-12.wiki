@@ -376,24 +376,34 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 KOSPI, KOSDAQ의 기업 개요 정보
 
 **Schedule:**  
-매월 첫 거래일 오전 8시 이전
+매월 첫 거래일 장 종류 후 오후 8시 이전 보장
 
-**Example DataFrame**
+**Example (DataFrame)**
 | ticker | explanation |
 |:-------|:-------------|
 | **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
 
 ### B: Stock Indices
 **S3 Path:**  
-`s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{index}.json`
+`s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{KOSPI|KOSDAQ}.json`
 
 **Description:**  
 KOSPI / KOSDAQ 지수 일별 요약 데이터
 
-**Example DataFrame**
-| index | date | open | high | low | close | change_amount | change_percent | volume |
-|--------|------|------|------|-----|--------|----------------|----------------|---------|
-| KOSPI | 2025-11-07 | 3548.11 | 3565.90 | 3510.22 | 3551.75 | 42.54 | 1.21 | 398200 |
+**Schedule:**  
+매 거래일 장 종류 후 오후 8시 이전 보장
+
+**Example (json)**
+```json
+{'index': 'KOSPI',
+ 'date': '2025-11-04',
+ 'open': 4219.24,
+ 'high': 4226.75,
+ 'low': 4117.91,
+ 'close': 4121.74,
+ 'change_amount': -100.13,
+ 'change_percent': -2.37,
+ 'volume': 423500}
 
 ### C: Price & Financial Info
 **S3 Path:**  
