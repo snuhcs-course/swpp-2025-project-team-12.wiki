@@ -369,13 +369,13 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 ## 2.3.8 Data Storage & S3 Configuration
 
 ### A: Company Profile
-**S3 Path:**  
+**S3 Path**  
 `s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
-**Description:**  
+**Description**  
 KOSPI, KOSDAQ의 기업 개요 정보
 
-**Schedule:**  
+**Schedule**  
 매월 첫 거래일 장 종류 후 오후 8시 이전 보장
 
 **Example (DataFrame)**
@@ -385,13 +385,13 @@ KOSPI, KOSDAQ의 기업 개요 정보
 | **005380** | 동사는 1967년 설립됐으며, 자동차 및 부품 제조·판매, 금융, 철도차량 제작을 ... |
 
 ### B: Stock Indices
-**S3 Path:**  
+**S3 Path**  
 `s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{KOSPI|KOSDAQ}.json`
 
-**Description:**  
+**Description**  
 KOSPI / KOSDAQ 지수 일별 요약 데이터
 
-**Schedule:**  
+**Schedule**  
 매 거래일 장 종류 후 오후 8시 이전 보장
 
 **Example (json)**
@@ -410,32 +410,32 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 ```
 
 ### C: Price & Financial Info
-**S3 Path:**  
+**S3 Path**  
 `s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
-**Description:**  
+**Description**  
 KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 
-**Schedule:**  
+**Schedule**  
 매 거래일 장 종료 후 오후 8시 이전 보장
 
-**Example DataFrame**
+**Example (DataFrame)**
 | index(ticker) | name | market | industry | close | change | change_rate | market_cap | BPS | PER | PBR | EPS | DIV | DPS | ROE |
 |---------|------|---------|-----------|--------|---------|--------------|-------------|------|------|------|------|------|------|------|
 | **005930** | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.3 | 1446.0 | 0.0854 |
 | **005380** | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.7 | 47615.0 | 4.12 | 12000.0 | 0.1151 |
 
 ### D: Price & Financial Info Instant
-**S3 Path:**  
+**S3 Path**  
 `s3://swpp-12-bucket/price-financial-info-instant/instant_since_2020.parquet`
 
-**Description:**  
+**Description**  
 빠른 데이터 접근을 위해 2020년부터의 price-financial-info 데이터를 멀티인덱스 형태로 한 파일에 저장
 
-**Schedule:**
+**Schedule**
 매 거래일 장 종류 후 오후 8시 30분 이전 보장
 
-**Example MultiIndex DataFrame**
+**Example (MultiIndex DataFrame)**
 | index1(date) | index2(count) | name     | market | industry     |  close | change | change_rate |    market_cap     |    BPS  |  PER  | PBR |   EPS  | DIV |   DPS  |       ROE        | ticker | date |
 |:--------------|--------------:|:----------|:--------|:--------------|-------:|-------:|------------:|------------------:|--------:|------:|----:|-------:|----:|-------:|------------------:|:------:|:------:|
 | 2025-10-31 | 381 | 삼성전자 | KOSPI | 전기·전자 | 107500 | 3400 | 3.27 | 636361076615000 | 57951.0 | 21.72 | 1.86 | 4950.0 | 1.35 | 1446.0 | 0.0854 | 005930 | 2025-10-31 |
@@ -450,7 +450,10 @@ KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 **Description:**  
 Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 
-**Example DataFrame**
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+
+**Example (json)**
 ```json
 [
   {"title"          : "李, 재계 총수들과 10일 간담회 추진 - 조선일보",
