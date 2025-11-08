@@ -467,6 +467,36 @@ Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 ]
 ```
 
+### F: LLM Output | Market & Index Overview
+**S3 Path:**  
+`s3://swpp-12-bucket/llm-output/market-index-overview/year={YYYY}/month={MM}/{date}.json`
+
+**Description:**  
+시장전반, KOSPI 지수, KOSDAQ 지수에 대한 LLM의 설명
+
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+
+**Example (json)**
+```json
+{}
+```
+
+### G: LLM Output | Company Overview
+**S3 Path:**  
+`s3://swpp-12-bucket/llm-output/company-overview/year={YYYY}/month={MM}/{date}.json`
+
+**Description:**  
+KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
+
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+
+**Example (json)**
+```json
+{}
+```
+
 ---
 
 # 3. Testing Requirements
