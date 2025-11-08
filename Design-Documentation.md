@@ -368,9 +368,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ## 2.3.8 Data Storage & S3 Configuration
 
----
-
-### 🏢 Company Profile
+### Company Profile
 **S3 Path:**  
 `s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={market}/{date}.parquet`
 
@@ -382,9 +380,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 |--------|------|---------|-----------|--------------|-------------|
 | 095570 | AJ네트웍스 | KOSPI | 일반서비스 | OA기기 및 산업용 장비 대여 및 판매 | 2025-11-07 19:00:00 |
 
----
-
-### 📰 News Articles
+### News Articles
 **S3 Path:**  
 `s3://swpp-12-bucket/news-articles/year={YYYY}/month={MM}/day={DD}/multi_section_top100.json`
 
@@ -396,9 +392,7 @@ Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 |-------|-----|---------|----------|---------------|-------------|----------------|
 | 삼성·SK, 오픈AI 데이터센터 '스타게이트' 참여 | https://www.khan.co.kr/... | khan | business | 2025-11-07T08:30:00Z | 2025-11-07T09:00:00Z | 3560 |
 
----
-
-### 📈 Stock Indices
+### Stock Indices
 **S3 Path:**  
 `s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{index}.json`
 
@@ -410,9 +404,7 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 |--------|------|------|------|-----|--------|----------------|----------------|---------|
 | KOSPI | 2025-11-07 | 3548.11 | 3565.90 | 3510.22 | 3551.75 | 42.54 | 1.21 | 398200 |
 
----
-
-### 💹 Price & Financial Info (EOD)
+### Price & Financial Info (EOD)
 **S3 Path:**  
 `s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={market}/{date}.parquet`
 
@@ -424,9 +416,7 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 |--------|------|---------|--------|--------|--------------|------|------|------|------|------|
 | 005930 | 삼성전자 | KOSPI | 76100 | 500 | 0.66 | 13.4 | 1.8 | 0.15 | 42000 | 5650 |
 
----
-
-### ⚡ Price & Financial Info (Instant, since 2020)
+### Price & Financial Info (Instant, since 2020)
 **S3 Path:**  
 `s3://swpp-12-bucket/price-financial-info-instant/instant_since_2020.parquet`
 
