@@ -395,15 +395,17 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 
 **Example (json)**
 ```json
-{'index': 'KOSPI',
- 'date': '2025-11-04',
- 'open': 4219.24,
- 'high': 4226.75,
- 'low': 4117.91,
- 'close': 4121.74,
- 'change_amount': -100.13,
- 'change_percent': -2.37,
- 'volume': 423500}
+{
+  "index"          : "KOSPI",
+  "date"           : '2025-11-04',
+  "open"           : 4219.24,
+  "high"           : 4226.75,
+  "low"            : 4117.91,
+  "close"          : 4121.74,
+  "change_amount"  : -100.13,
+  "change_percent" : -2.37,
+  "volume"         : 423500
+}
 ```
 
 ### C: Price & Financial Info
