@@ -3,11 +3,19 @@
 - ✅ Yesterday: FE: refactor tabs
 - 🔧 Today: FE: refactor tabs
 - ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday: Implement and Upload Improved llm caller for general, kospi, kosdaq to ec2
+- 🔧 Today: Implement and Upload Improved llm caller per every stock to ec2
+- ⚠️ Blockers: None
 
 # Date: 2025-11-08
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: FE: refactor tabs
+- ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday: Write document to data frame in S3
+- 🔧 Today: Implement and Upload Improved llm caller for general, kospi, kosdaq to ec2
 - ⚠️ Blockers: None
 
 # Date: 2025-11-07
@@ -19,11 +27,19 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday: Erase Redunduant index info
+- 🔧 Today: Write document to data frame in S3
+- ⚠️ Blockers: None
 
 # Date: 2025-11-06
 ## Seunghyun Lee
 - ✅ Yesterday: initial portfolio setup with MVVM pattern
 - 🔧 Today: check running portfolio setup with the server
+- ⚠️ Blockers: None
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Erase Redunduant index info
 - ⚠️ Blockers: None
 
 # Date: 2025-11-05
