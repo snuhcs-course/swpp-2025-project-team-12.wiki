@@ -1,3 +1,8 @@
+# 2025.11.06
+## Decisions & Changes
+*
+*
+
 # 2025.10.23
 
 ## [Meeting]
