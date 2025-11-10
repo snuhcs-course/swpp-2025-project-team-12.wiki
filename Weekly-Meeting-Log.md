@@ -1,7 +1,15 @@
 # 2025.11.06
 ## Decisions & Changes
-*
-*
+1. Tab Restructure
+* The first tab (Stock) now shows a scrollable list of top 100 stocks (sorted by market cap). Tapping a stock opens its detail page.
+* The second tab (Market) displays overall market conditions in addition to KOSPI and KOSDAQ indices by adding a new top summary box.
+* The third tab (Profile) remains for user information; the previous recommendation feature has been removed.
+
+2. Stock Detail Page Update
+* The chart section now includes four summary tables below the graph (Size, Value, Profitability, Dividend) to display key financial metrics for the latest years.
+
+3. TA Feedback
+* The TA suggested adding a chatbot feature to enhance user interaction
 
 # 2025.10.23
 
