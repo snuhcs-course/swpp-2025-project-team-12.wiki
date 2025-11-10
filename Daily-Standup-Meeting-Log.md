@@ -1,4 +1,10 @@
 # Date: 2025-11-09
+## Minkyun Seo
+- ✅ Yesterday: Implement and Upload Improved llm caller per every stock to ec2
+- 🔧 Today: reduce stock numbers & change model to gpt-5-nano llm caller 
+- ⚠️ Blockers: None
+
+# Date: 2025-11-09
 ## Hyeongseo Youn
 - ✅ Yesterday: FE: refactor tabs
 - 🔧 Today: FE: refactor tabs
