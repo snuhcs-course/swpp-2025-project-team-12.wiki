@@ -7,6 +7,10 @@
 - ✅ Yesterday: Check existing FE test code
 - 🔧 Today: Edit previous FE test code
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: provide new endpoints
+- ⚠️ Blockers: 
 
 # Date: 2025-11-09
 ## Hyeongseo Youn
@@ -21,6 +25,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Check existing FE test code
 - ⚠️ Blockers: Fail because of changing the structures of FE
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-08
 ## Hyeongseo Youn
@@ -35,6 +43,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-07
 ## Seunghyun Lee
@@ -53,6 +65,10 @@
 - ✅ Yesterday: Validate API Contract
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-06
 ## Seunghyun Lee
@@ -67,6 +83,10 @@
 - ✅ Yesterday: Extend Test Coverage for Crawlers and MarketIndex
 - 🔧 Today: Validate API Contract
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-05
 ## Seunghyun Lee
@@ -77,6 +97,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Extend Test Coverage for Crawlers and MarketIndex
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-04
 ## Seunghyun Lee
@@ -87,6 +111,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: bug fix (marketindex/stockindex/latest)
+- 🔧 Today: None
+- ⚠️ Blockers: 
 
 # Date: 2025-11-03
 ## Chanwoo Kim
