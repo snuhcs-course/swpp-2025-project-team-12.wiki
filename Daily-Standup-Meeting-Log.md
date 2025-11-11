@@ -3,6 +3,10 @@
 - ✅ Yesterday: Implement and Upload Improved llm caller per every stock to ec2
 - 🔧 Today: reduce stock numbers & change model to gpt-5-nano llm caller 
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Check existing FE test code
+- 🔧 Today: Edit previous FE test code
+- ⚠️ Blockers: None
 
 # Date: 2025-11-09
 ## Hyeongseo Youn
@@ -13,6 +17,10 @@
 - ✅ Yesterday: Implement and Upload Improved llm caller for general, kospi, kosdaq to ec2
 - 🔧 Today: Implement and Upload Improved llm caller per every stock to ec2
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Check existing FE test code
+- ⚠️ Blockers: Fail because of changing the structures of FE
 
 # Date: 2025-11-08
 ## Hyeongseo Youn
@@ -22,6 +30,10 @@
 ## Minkyun Seo
 - ✅ Yesterday: Write document to data frame in S3
 - 🔧 Today: Implement and Upload Improved llm caller for general, kospi, kosdaq to ec2
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-07
@@ -37,6 +49,10 @@
 - ✅ Yesterday: Erase Redunduant index info
 - 🔧 Today: Write document to data frame in S3
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Validate API Contract
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-11-06
 ## Seunghyun Lee
@@ -47,17 +63,29 @@
 - ✅ Yesterday: None
 - 🔧 Today: Erase Redunduant index info
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Extend Test Coverage for Crawlers and MarketIndex
+- 🔧 Today: Validate API Contract
+- ⚠️ Blockers: None
 
 # Date: 2025-11-05
 ## Seunghyun Lee
 - ✅ Yesterday: draw layout for initial portfolio setup
 - 🔧 Today: initial portfolio setup with MVVM pattern
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Extend Test Coverage for Crawlers and MarketIndex
+- ⚠️ Blockers: None
 
 # Date: 2025-11-04
 ## Seunghyun Lee
 - ✅ Yesterday: implement custom cookiejar for automated login
 - 🔧 Today: implement automated login, draw layout for initial portfolio setup
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-03
@@ -77,6 +105,10 @@
 - ✅ Yesterday: provide automated api documentation
 - 🔧 Today: bug fix (marketindex/stockindex/latest)
 - ⚠️ Blockers: 
+## Jaemin Shim
+- ✅ Yesterday: Edit documents for testing
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-11-02
 ## Chanwoo Kim
