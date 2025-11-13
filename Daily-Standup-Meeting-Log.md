@@ -1,3 +1,21 @@
+# Date: 2025-11-13
+## Seunghyun Lee
+- ✅ Yesterday: implement profile fragment
+- 🔧 Today: fix keyboard usage (apply collapse, target)
+- ⚠️ Blockers: None
+
+# Date: 2025-11-12
+## Seunghyun Lee
+- ✅ Yesterday: implement profile fragment (without log in)
+- 🔧 Today: implement profile fragment (with log in
+- ⚠️ Blockers: None
+
+# Date: 2025-11-11
+## Seunghyun Lee
+- ✅ Yesterday: draw fragment of profile
+- 🔧 Today: implement profile fragment (differs with log in state)
+- ⚠️ Blockers: None
+
 # Date: 2025-11-10
 ## Minkyun Seo
 - ✅ Yesterday: Implement and Upload Improved llm caller per every stock to ec2
@@ -11,6 +29,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: provide new endpoints
 - ⚠️ Blockers: 
+## Seunghyun Lee
+- ✅ Yesterday: draw layout (change id, change pw, withdraw, favorite list activities)
+- 🔧 Today: draw fragment of profile
+- ⚠️ Blockers: None
 
 # Date: 2025-11-09
 ## Hyeongseo Youn
@@ -29,6 +51,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers: 
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: draw layout of user info (profile tab)
+- ⚠️ Blockers: None
 
 # Date: 2025-11-08
 ## Hyeongseo Youn
@@ -46,7 +72,11 @@
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: None
-- ⚠️ Blockers: 
+- ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: fix userflow
+- 🔧 Today: draw layout of user info (profile tab)
+- ⚠️ Blockers: None 
 
 # Date: 2025-11-07
 ## Seunghyun Lee
