@@ -1,22 +1,38 @@
 # Date: 2025-11-13
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Fix Android Scrolling, Bottom navbar, and top navbar
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: implement profile fragment
 - 🔧 Today: fix keyboard usage (apply collapse, target)
 - ⚠️ Blockers: None
 
 # Date: 2025-11-12
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: implement profile fragment (without log in)
 - 🔧 Today: implement profile fragment (with log in
 - ⚠️ Blockers: None
 
 # Date: 2025-11-11
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: draw fragment of profile
 - 🔧 Today: implement profile fragment (differs with log in state)
 - ⚠️ Blockers: None
 
 # Date: 2025-11-10
+## Chanwoo Kim
+- ✅ Yesterday: Product Management for Iteration 4
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: Implement and Upload Improved llm caller per every stock to ec2
 - 🔧 Today: reduce stock numbers & change model to gpt-5-nano llm caller 
@@ -35,6 +51,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-09
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Product Management for Iteration 4
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: FE: refactor tabs
 - 🔧 Today: FE: refactor tabs
@@ -57,6 +77,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-08
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: FE: refactor tabs
@@ -79,6 +103,10 @@
 - ⚠️ Blockers: None 
 
 # Date: 2025-11-07
+## Chanwoo Kim
+- ✅ Yesterday: Product Management for Iteration 4
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: check running portfolio setup with the server
 - 🔧 Today: fix userflow
@@ -101,6 +129,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-11-06
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Product Management for Iteration 4
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: initial portfolio setup with MVVM pattern
 - 🔧 Today: check running portfolio setup with the server
@@ -119,6 +151,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-11-05
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: draw layout for initial portfolio setup
 - 🔧 Today: initial portfolio setup with MVVM pattern
@@ -133,6 +169,10 @@
 - ⚠️ Blockers: 
 
 # Date: 2025-11-04
+## Chanwoo Kim
+- ✅ Yesterday: Product Management for Iteration 4
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: implement custom cookiejar for automated login
 - 🔧 Today: implement automated login, draw layout for initial portfolio setup
