@@ -7,6 +7,11 @@
 - ✅ Yesterday: implement profile fragment
 - 🔧 Today: fix keyboard usage (apply collapse, target)
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: refactor market index screen and make graph Load efficiently
+- 🔧 Today: refactor stock detail with sscreen with new content and connect market index screen's summaries with BE
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-12
 ## Chanwoo Kim
@@ -17,6 +22,10 @@
 - ✅ Yesterday: implement profile fragment (without log in)
 - 🔧 Today: implement profile fragment (with log in
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: refactor market index screen and make graph Load efficiently
+- ⚠️ Blockers: None
 
 # Date: 2025-11-11
 ## Chanwoo Kim
@@ -26,6 +35,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: draw fragment of profile
 - 🔧 Today: implement profile fragment (differs with log in state)
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-10
@@ -49,6 +62,11 @@
 - ✅ Yesterday: draw layout (change id, change pw, withdraw, favorite list activities)
 - 🔧 Today: draw fragment of profile
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-09
 ## Chanwoo Kim
