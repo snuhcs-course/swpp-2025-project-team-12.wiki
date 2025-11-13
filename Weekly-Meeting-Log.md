@@ -5,6 +5,9 @@
 - increase main memory
 - review buiseness logic
 
+## User Stories
+- Light! Breif! Daily! review on news and market
+
 
 # 2025.11.06
 ## Decisions & Changes
