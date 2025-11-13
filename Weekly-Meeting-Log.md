@@ -1,3 +1,11 @@
+# 2025.11.13
+
+## latency Discussion
+- use polars
+- increase main memory
+- review buiseness logic
+
+
 # 2025.11.06
 ## Decisions & Changes
 1. Tab Restructure
