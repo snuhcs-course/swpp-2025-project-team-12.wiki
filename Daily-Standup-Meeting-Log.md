@@ -1,3 +1,22 @@
+# Date: 2025-11-15
+## Hyeongseo Youn
+- ✅ Yesterday: feat stock detail with screen with new content and connect with BE
+- 🔧 Today: feat stock briefing screen with new content and connect with BE
+- ⚠️ Blockers: None
+
+# Date: 2025-11-15
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: feat stock detail with screen with new content and connect with BE
+- ⚠️ Blockers: None
+
+# Date: 2025-11-14
+## Hyeongseo Youn
+- ✅ Yesterday: feat stock detail with screen with new content and connect market index screen's summaries with BE
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
+
 # Date: 2025-11-13
 ## Chanwoo Kim
 - ✅ Yesterday: None
@@ -8,8 +27,8 @@
 - 🔧 Today: fix keyboard usage (apply collapse, target)
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
-- ✅ Yesterday: refactor market index screen and make graph Load efficiently
-- 🔧 Today: refactor stock detail with sscreen with new content and connect market index screen's summaries with BE
+- ✅ Yesterday: feat market index screen and make graph Load efficiently
+- 🔧 Today: feat stock detail with screen with new content and connect market index screen's summaries with BE
 - ⚠️ Blockers: None
 
 
@@ -24,7 +43,7 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
-- 🔧 Today: refactor market index screen and make graph Load efficiently
+- 🔧 Today: feat market index screen and make graph Load efficiently
 - ⚠️ Blockers: None
 
 # Date: 2025-11-11
