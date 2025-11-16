@@ -4,12 +4,13 @@
 | 1.0 | 2025.09.30 | Initial version |
 | 1.1 | 2025.10.04 | Modified system design |
 | 1.2 | 2025.10.18 | Complemented system design |
-| 1.3 | 2025.11.02 | Added testing plan, |
+| 1.3 | 2025.11.02 | Added testing plan |
+| 1.4 | 2025.11.06 | Updated System Design |
 
 # 2. System Design
-## 2.1 Service Architecture
-### 2.1.1 Overview (2025-09-30 ver1)
-![SWPP team12 service architecture](https://github.com/user-attachments/assets/51c36eac-412e-43db-8a7d-2a5d9e7ae14c)
+## 2.1 System Architecture
+### 2.1.1 Overview (2025-11-16 ver)
+![system_architecture_diagram](https://github.com/user-attachments/assets/d6e29c11-8645-4472-9243-d66cc923008e)
 
 ### 2.1.2 Components & Data Flow
 
@@ -48,55 +49,110 @@
 ## 2.2 Data Model & Class Diagram
 The diagram below summarizes core domain models and relations.
 
+### 2.2.1 Android
 
-<img width="720" height="649" alt="image" src="https://github.com/user-attachments/assets/26fd3282-07f1-4ff2-a742-c3ddad2264f0" />
+![android_class_diagram](https://github.com/user-attachments/assets/486af545-65e7-4b15-98bc-bd00389683e2)
 
-### 2.2.1 Entities (concise)
-**User**
-* id: uuid, email: string, name: string
-* interests: list<string>
-* risk_profile: enum {Aggressive, Balanced, Safe}
-* created_at: datetime, updated_at: datetime
-***
+**Layer 1: Activities (Application Entry Points)**
 
-**Recommendation**
-* id: uuid, user_id: uuid | null (null → general)
-* ticker: string, reason: string, links: list<NewsRef>
-* date: date, type: enum {general, personalized}
-* expected_direction: enum {up, neutral, down}
-* confidence: float (0.0–1.0) ← used in quality evaluation
-* regime: enum {risk_on, neutral, risk_off}
-***
+Main Activity - primary navigation coordinator
+Authentication activities (SignIn, SignUp)
+Profile setup activities (SetInterest, SetStyle, SetPortfolio)
+User management activities (FavoriteList, ChangeName, ChangePassword, Withdraw)
+Start flow activities (Splash, Start)
 
-**NewsRef**
-* title: string, url: string, source: string, published_at: datetime 
-***
+**Layer 2: Fragments (UI Layer)**
 
-**StockInfo**
-* ticker: string, name: string, market: string (KOSPI|KOSDAQ), industry: string
-***
+StockFragment - stock recommendations display
+StockDetailFragment - individual stock details with charts
+MarketIndexFragment - KOSPI/KOSDAQ indices
+StockIndexDetailFragment - historical index analysis
+ProfileFragment - user profile and settings
 
-**PriceFinancialInfo**
-* Time-stamped metrics (daily snapshot):
-* close, change, change_rate, market_cap, BPS, PER, PBR, EPS, DPS, DIV, ROE, ...
-***
+**Layer 3: ViewModels (Presentation Logic)**
 
-**MarketIndex (Aggregates)**
-* index: string (KOSPI|KOSDAQ), date: date
-* open, high, low, close, volume
-* Precomputed stats: 30d_high/low/avg, 52w_high/low, data_points
-***
+StockViewModel, StockDetailViewModel
+MarketIndexViewModel, StockIndexDetailViewModel
+ProfileViewModel, PortfolioViewModel, FavoriteListViewModel
 
-**MarketSentimentReport (planned)**
-* asof_date: date, per-index label/confidence, drivers/risks summary
-***
+**Layer 4: Data Layer (Repositories)**
 
-2.2.2 Relations
-* User 1 — N Recommendation (personalized only; general recs have user_id = null)
-* Recommendation 1 — 1 StockInfo (aggregation)
-* StockInfo 1 — 1 PriceFinancialInfo (latest snapshot joined by ticker+date)
-* Recommendation * — * NewsRef (cited sources)
-Naming consistency: use PriceFinancialInfo, field type datetime (lowercase) across docs.
+Repository interfaces and implementations
+RemoteRepository, RemoteStockRepository
+MarketIndexRepository, MockRepository
+
+**Layer 5: Network Layer**
+
+RetrofitInstance - HTTP client configuration
+ApiService - REST API endpoints
+MyCookieJar - session management
+
+**Layer 6: Database and Cache**
+
+AppDatabase (Room)
+Cache entities and DAOs
+Type converters
+DataStore for preferences
+
+**Layer 7: Data Models**
+
+Authentication DTOs
+Stock and Market DTOs
+Response wrappers
+Domain models
+
+**Layer 8: UI Components and Utilities**
+
+Chart components (MPAndroidChart integration)
+RecyclerView adapters
+Common utilities and formatters
+ServiceLocator for dependency injection
+
+### 2.2.2
+
+#### 2.2.2.1 Backend Class Diagram
+
+![backend_class_diagram](https://github.com/user-attachments/assets/a3087caf-d357-438f-ab27-9a35805ba68b)
+
+This diagram shows the Django REST Framework backend architecture organized into layers:
+
+**Models Layer (Data/Database):**
+
+User - authentication and profile management
+Style - user preferences and investment strategy
+RecommendationBatch - container for daily stock recommendations
+RecommendationItem - individual stock recommendations
+Enums (TextChoices) for batch levels, audience, regime, and direction
+
+**Views Layer (API Endpoints):**
+
+APIView - core operations (health, data reload, stock overview/reports, company list)
+Recommendations API - today's and historical recommendations
+User API - authentication (CSRF, login, signup, preferences, portfolio)
+MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
+Articles API - top news articles
+
+**Services Layer:**
+
+S3 Services (S3BaseClient, FinanceBucket) - AWS S3 data retrieval
+ArticleService - news article management
+MarketIndexManager - stock index operations
+LLM Services - AI-generated summaries
+InstantDataService - cache management
+
+**Utilities Layer:**
+
+Decorators (@default_error_handler, @require_auth)
+Utility functions (pagination, validation, API helpers)
+Authentication utils (JWT token handling, store)
+Data processing (type conversion, logging, timestamps)
+
+**Crawlers Layer:**
+
+Finance Crawler - stock prices and financial data
+Market Index Crawler - KOSPI/KOSDAQ data
+Articles Crawler - news scraping
+Price-Financial Crawler - historical data
 
 # 2.3 Implementation Details
 
