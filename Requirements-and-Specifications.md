@@ -68,11 +68,11 @@ To define what makes a “good” summarization in Daily Insight (tag-based):
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
 |-| ---------------|-------------|
-|1| Recommendation Generation Latency | Since stock recommendation data is pre-collected every morning through scheduled web crawling and saved in S3 storage, real-time recommendation generation does not require significant computation time. The system can respond within 1–2 seconds per request |
-|2| Safety | The application uses JWT tokens stored in secure, HTTP-only cookies. To prevent replay attacks, a refresh token mechanism is implemented, and all communications are enforced over HTTPS. Additionally, third-party authentication (Kakao, Naver, etc.) is supported to enhance user trust and convenience. | 
-|3| Privacy | We collect only minimal user information, including basic profiles, areas of interest, and browsing patterns. User data is isolated, ensuring that no account can access or view another user's activity or preferences.| 
+|1| Briefing Latency | Since data are pre-collected every morning through scheduled web crawling and saved in S3 storage, real-time briefing does not require significant computation time. We implemented shared memory store system so that the system can respond within 1 seconds per request (with pickle, byte transform for faster response) |
+|2| Safety | The application uses JWT tokens stored in secure, HTTP-only cookies. To prevent replay attacks, a refresh token mechanism is implemented, and all communications are enforced over HTTPS. And, applying django's CSRF token also. | 
+|3| Privacy | We collect only minimal user information, including basic profiles and portfolios. User data is isolated, ensuring that no account can access or view another user's activity or preferences. | 
 |4| Deployment | The application is deployed manually on AWS EC2 instances. Deployment versions are managed directly by the development team without CI/CD automation to ensure controlled and stable releases. | 
-|5| Data Caching | To display pandas DataFrames and provide explanations quickly while managing memory, selected stock information is cached based on user access patterns using an LRU (Least Recently Used)–style caching algorithm implemented in FrontEnd level |
+|5| Infinite Scroll | The application shows stock list with infinite scroll in order of market capitalization. So users can check important stocks easily and see many stocks smoothly. |
 
 
 # 7. User Interface Requirements
