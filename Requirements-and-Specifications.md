@@ -6,12 +6,12 @@
 | 1.1 | 2025.10.04 | added all contents |
 | 1.2 | 2025.10.18 | added explanation of recommendation feature |
 | 1.3 | 2025.11.02 | updated Figma Wireframe to Ver 2 |
-| 1.4 | 2025.11.16 | updated Figma Wireframe to Ver 2.2 |
+| 1.4 | 2025.11.16 | updated Figma Wireframe to Ver 2.2,  |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
 
-This project aims to address that challenge by leveraging Large Language Model (LLM) technology. By automatically analyzing massive datasets, we will build a recommendation system that delivers clear, AI-driven insights every morning before the market opens. This system will save users significant time and effort while enabling them to make more informed judgments based on objective, systematically analyzed data.
+This project aims to address that challenge by leveraging Large Language Model (LLM) technology. By automatically analyzing massive datasets, we will build a summarization system that delivers clear, AI-driven insights every morning before the market opens. This system will save users significant time and effort while enabling them to make more informed judgments based on objective, systematically analyzed data.
 
 The importance of this project lies in lowering the entry barrier to the complex stock market. By providing reliable and easy-to-understand AI analysis, it empowers a broader range of people to engage in thoughtful and responsible investing.
 
@@ -33,58 +33,37 @@ Daily Insight mitigates these issues by combining simplicity with breadth: it co
 ## 5.1 User Stories
 ### 5.1.1 Beginner Guidance
 * User Story  
-As a beginner investor, I want to receive light recommendations for entry-level stocks, so that I can lower the barrier to start investing.
+As a beginner investor, I want to receive light summarizations for entry-level stocks, so that I can lower the barrier to start investing.
 * Acceptance Criteria  
-**Given** that the user is new and has not set preferences, **when** the user opens the app in the morning, **then** the system should display a small set of basic recommendations with short guidance messages.
+**Given** that the user is new and has not set preferences, **when** the user opens the app in the morning, **then** the system should display a small set of basic summarizations with short guidance messages.
+
 ### 5.1.2 Market Research Assistance
 * User Story  
-As a market researcher, I want to receive stock recommendations based on summarized daily issues, so that I can save significant time compared to reading countless articles myself.
+As a market researcher, I want to receive stock info summarization based on daily issues, so that I can save significant time compared to reading countless articles myself.
 * Acceptance Criteria  
-**Given** that the system has collected daily market news and financial data, **when** the user opens the app in the morning, **then** the app should display recommendations that reflect the analyzed issues.
-### 5.1.3 Recommendation History
+**Given** that the system has collected daily market news and financial data, **when** the user opens the app in the morning, **then** the app should display summarizations that reflect the analyzed issues.
+
+### 5.1.3 Detailed Explanations
 * User Story  
-As a user, I want to review past stock recommendations in an organized list, so that I can track the flow and performance of previous suggestions.
-* Acceptance Criteria  
-**Given** that the user is logged in, **when** the user opens the history tab, **then** the system should show past recommendations with dates.
-**Given** that the user has no past records, **when** the user opens the history tab, **then** the app should display a message “No recommendation history available.”
-### 5.1.4 Market Condition Alerts
-* User Story  
-As a cautious investor, I want to receive a clear recommendation to hold off when the market is unfavorable, so that I can avoid unnecessary risks.
-* Acceptance Criteria  
-**Given** that overall market conditions are negative, **when** the user opens the app in the morning, **then** the system should show a message such as “Today, we recommend holding off from new investments due to unfavorable market conditions” and display no stock recommendations.
-### 5.1.5 Detailed Explanations
-* User Story  
-As a proactive investor, I want to understand the detailed reasoning behind each recommendation, so that I can trust the AI’s decision and evaluate it myself.
+As a proactive investor, I want to understand the detailed reasoning behind each summarization, so that I can trust the AI’s decision and evaluate it myself.
 * Acceptance Criteria  
 **Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
 **Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
-### 5.1.6 Interest Update
+
+### 5.1.4 Interest Update
 * User Story  
-As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized recommendations that match my current focus.
+As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized summarizations that match my current focus.
 * Acceptance Criteria  
 **Given** that the user is logged in and has already set initial interests, **when** the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
+
 ### 5.1.7 Guest Access
 * User Story  
-As a casual user who does not want to create an account, I want to access general stock recommendations without logging in, so that I can conveniently check today’s insights without sharing personal information.
+As a casual user who does not want to create an account, I want to access general stock summarizations without logging in, so that I can conveniently check today’s insights without sharing personal information.
 * Acceptance Criteria  
 **Given** that the user is not logged in, **when** the user opens the app in the morning, **then** the system should display general stock recommendations based on daily market analysis without requiring any sign-up or login process.
-### 5.1.8 Personalized Recommendation
-* User Story  
-As a registered user, I want to receive personalized stock recommendations based on my interests and risk appetite, so that I can make better investment decisions.
-* Acceptance Criteria  
-**Given** that the system has collected daily market data and user preferences, **when** the user opens the app in the morning, **then** the app should show a personalized list of 5–10 stock recommendations
-with clear reasoning and news references.
 
-## 5.2 Good Recommendation Criteria (Revised for Tag-Based Personalization)
-To define what makes a “good” recommendation in Daily Insight (tag-based):
-* Precision@K: ratio of top-K recommended stocks that outperform KOSPI/KOSDAQ next-day returns.
-* Tag Relevance: All personalized recommendations must match the user’s selected interest tags.
-* Exposure Control: No duplication of the same issuer/share class within a day’s list.
-* Explainability: each pick must include reasoning tied to relevant news and/or key financial metrics.
-* Risk Control: when RSI/volatility (and similar regime signals) breach thresholds, switch to “Hold” mode instead of issuing new buy suggestions; show the reason.
-
-
-These criteria ensure recommendations are accurate, strictly aligned with user-selected tags, and controlled against over-concentration, while remaining transparent and risk-aware.
+## 5.2 Good Summarization Criteria (Revised for Tag-Based Personalization)
+To define what makes a “good” summarization in Daily Insight (tag-based):
 
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
