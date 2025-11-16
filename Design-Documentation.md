@@ -596,7 +596,7 @@ KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
 }
 ```
 
-# 3. Testing Requirements
+# 3. Testing
 
 ## 3.1 Testing Plan
 
@@ -624,7 +624,7 @@ KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
 - Critical modules (authentication, S3, API) require 95%+
 - Backend-first approach: Achieve backend coverage before frontend implementation
 
-## 3.2 Backend Testing Results (Current Status - Iteration 3)
+## 3.2 Backend Testing Results
 
 Overall Coverage: **96%** (Backend Only)
 
@@ -739,3 +739,4 @@ Overall Coverage: **96%** (Backend Only)
 
 ## 3.3 Android Testing Results
 
+<img width="720" height="243" alt="screenshot_frontend" src="https://github.com/user-attachments/assets/ca95d3e3-896d-4ac9-8c1b-d723a6c300ff" />
