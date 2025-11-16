@@ -108,7 +108,7 @@ RecyclerView adapters
 Common utilities and formatters
 ServiceLocator for dependency injection
 
-### 2.2.2
+### 2.2.2 Backend
 
 #### 2.2.2.1 Backend Class Diagram
 
@@ -154,11 +154,39 @@ Market Index Crawler - KOSPI/KOSDAQ data
 Articles Crawler - news scraping
 Price-Financial Crawler - historical data
 
+#### 2.2.2.2 Database Model Diagram (ERD)
+![database_model_diagram (1)](https://github.com/user-attachments/assets/4a69163e-64b7-4407-a928-cbd597c37874)
+This diagram shows the MySQL database schema with 4 main tables:
+
+**user_user:**
+
+id (PK), password, name (unique), portfolio (JSON), refresh_token
+Main authentication table with JWT support
+
+**user_style:**
+
+id (PK), user_id (FK), interests (JSON), strategy (JSON), create_at
+One-to-many relationship with User
+Stores user preferences and investment approach
+
+**recommendation_batches:**
+
+Batch container with market_date, risk_profile, level, audience, regime
+Metadata: source, model_id, inputs_hash, prompt_version
+notes (JSON) for market overview
+Unique constraint on (date, profile, level, industry, audience)
+
+**recommendation_items:**
+
+Individual recommendations with batch_id (FK), rank, ticker, name
+news (JSON array), reason (JSON), expected_direction
+conviction (0.0-1.0), score, score_breakdown (JSON)
+Cascade delete when batch is removed
+Unique constraints on (batch, rank) and (batch, ticker)
+
 # 2.3 Implementation Details
 
 This section describes the backend implementation details, including key API endpoints, data formats, and crawling schedules.
-
----
 
 ### 2.3.1 Market Index
 
@@ -277,8 +305,6 @@ Data is stored in **Amazon S3** each day and served to frontend via REST API.
     }
     ```
 
----
-
 ### 2.3.2 Article Crawler
 
 **Purpose:** Collect and store daily financial news articles for use in LLM-based recommendation reasoning.  
@@ -318,8 +344,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
   - URL normalization removes tracking parameters (`utm_*`, `gclid`, `fbclid`).  
   - Only valid articles with ≥100 characters of content are stored.  
 
----
-
 ## 2.3.3 Price Financial Crawler
 
 **Purpose:** Fetch daily closing prices and financial ratios for all listed stocks (KOSPI/KOSDAQ).
@@ -355,8 +379,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
   ]
   ```
 
----
-
 ## 2.3.4 Company Profile Crawler
 
 **Purpose:** Update corporate profiles and descriptions monthly.
@@ -379,8 +401,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
   ]
   ```
 
----
-
 ## 2.3.5 Summary of Crawling Schedule
 
 | Crawler | Schedule (KST) | Frequency | Target | S3 Path |
@@ -388,8 +408,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 | **Article Crawler** | 06:00 | Daily | Financial news articles | `articles/{YYYYMMDD}.json` |
 | **Price/Financial Crawler** | 19:00 | Trading days | Price & financial ratios | `price-financial-info/...` |
 | **Company Profile Crawler** | 19:00 | First trading day each month | Corporate info | `company-profile/...` |
-
----
 
 ## 2.3.6 Integration with Recommendation System
 
@@ -407,8 +425,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 3. **Frontend request**
    - When user opens app → backend fetches latest results from S3 → returns through `/recommendation/*` or `/marketindex/*` endpoints.
 
----
-
 ## 2.3.7 Security & Logging
 
 - **Secret Handling:**  
@@ -419,8 +435,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
     - `>> /home/ec2-user/crawler.log 2>&1`  
     - `>> /home/ec2-user/marketindex.log 2>&1`  
   - Logs rotated weekly; sensitive data redacted.
-
----
 
 ## 2.3.8 Data Storage & S3 Configuration
 
@@ -581,8 +595,6 @@ KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
     ]
 }
 ```
-
----
 
 # 3. Testing Requirements
 
