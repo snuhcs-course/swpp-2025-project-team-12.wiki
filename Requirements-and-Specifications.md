@@ -56,7 +56,7 @@ As a flexible investor, I want to modify my investment interests frequently, so 
 * Acceptance Criteria  
 **Given** that the user is logged in and has already set initial interests, **when** the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
 
-### 5.1.7 Guest Access
+### 5.1.5 Guest Access
 * User Story  
 As a casual user who does not want to create an account, I want to access general stock summarizations without logging in, so that I can conveniently check today’s insights without sharing personal information.
 * Acceptance Criteria  
@@ -95,7 +95,7 @@ Ver 1 (Concept: Ocean Blue)
 * Background: #EEF2F3 <br>
 * Text: Black #000000, Red #F40000, Blue #0019F4 <br>
 
-Ver 2
+Ver 2.2 (latest)
 <img width="5156" alt="Slice 1" src="https://github.com/user-attachments/assets/14a5a67d-5f48-4172-8614-3f254b7fe1b2" />
 
 
