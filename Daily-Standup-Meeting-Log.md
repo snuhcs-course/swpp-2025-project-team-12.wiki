@@ -37,6 +37,11 @@
 - 🔧 Today: None
 - ⚠️ Blockers: None
 
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
+
 
 # Date: 2025-11-13
 ## Chanwoo Kim
@@ -51,6 +56,10 @@
 - ✅ Yesterday: feat market index screen and make graph Load efficiently
 - 🔧 Today: feat stock detail with screen with new content and connect market index screen's summaries with BE
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Weekly Meeting
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-12
