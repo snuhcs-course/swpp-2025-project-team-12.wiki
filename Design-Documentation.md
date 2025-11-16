@@ -739,4 +739,5 @@ Overall Coverage: **96%** (Backend Only)
 
 ## 3.3 Android Testing Results
 
-<img width="720" height="243" alt="screenshot_frontend" src="https://github.com/user-attachments/assets/ca95d3e3-896d-4ac9-8c1b-d723a6c300ff" />
+<img width="1512" height="709" alt="image" src="https://github.com/user-attachments/assets/3d745867-da73-49fa-934c-40219f798a1a" />
+
