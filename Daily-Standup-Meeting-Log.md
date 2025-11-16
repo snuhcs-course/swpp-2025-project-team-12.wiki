@@ -1,13 +1,15 @@
-
 # Date: 2025-11-16
 ## Chanwoo Kim
 - ✅ Yesterday: Work on Android Testing Code
 - 🔧 Today: Work on Android Testing Code, Update Design Document, Update Requirements & Specifications, Submission for Iteration 4
 - ⚠️ Blockers: None
-
 ## Hyeongseo Youn
 - ✅ Yesterday: feat stock detail with screen with new content and connect with BE
 - 🔧 Today: feat stock briefing screen with new content and connect with BE
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: fix keyboard usage (apply collapse, target)
 - ⚠️ Blockers: None
 
 # Date: 2025-11-15
@@ -15,32 +17,36 @@
 - ✅ Yesterday: Fix Android Scrolling, Bottom navbar, and top navbar
 - 🔧 Today: Work on Android Testing Code
 - ⚠️ Blockers: None
-
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: feat stock detail with screen with new content and connect with BE
 - ⚠️ Blockers: None
-
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: django cache -> store / s3 refactor (list_v2) / Client -> Bucket
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: fix keyboard usage (apply collapse, target)
+- ⚠️ Blockers: None
 
 # Date: 2025-11-14
 ## Chanwoo Kim
 - ✅ Yesterday: Fix Android Scrolling, Bottom navbar, and top navbar
 - 🔧 Today: None
 - ⚠️ Blockers: None
-
 ## Hyeongseo Youn
 - ✅ Yesterday: feat stock detail with screen with new content and connect market index screen's summaries with BE
 - 🔧 Today: None
 - ⚠️ Blockers: None
-
 ## Donghun Lee
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: fix keyboard usage (apply collapse, target)
+- ⚠️ Blockers: None
 
 
 # Date: 2025-11-13
