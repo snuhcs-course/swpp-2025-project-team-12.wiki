@@ -44,7 +44,7 @@
 
 # Date: 2025-11-13
 ## Chanwoo Kim
-- ✅ Yesterday: None
+- ✅ Yesterday: Work on Android Testing Code
 - 🔧 Today: Fix Android Scrolling, Bottom navbar, and top navbar
 - ⚠️ Blockers: None
 ## Seunghyun Lee
@@ -59,8 +59,8 @@
 
 # Date: 2025-11-12
 ## Chanwoo Kim
-- ✅ Yesterday: None
-- 🔧 Today: None
+- ✅ Yesterday: Work on Android Testing Code
+- 🔧 Today: Work on Android Testing Code
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: implement profile fragment (without log in)
@@ -73,8 +73,8 @@
 
 # Date: 2025-11-11
 ## Chanwoo Kim
-- ✅ Yesterday: None
-- 🔧 Today: None
+- ✅ Yesterday: Work on Android Testing Code
+- 🔧 Today: Work on Android Testing Code
 - ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: draw fragment of profile
@@ -88,7 +88,7 @@
 # Date: 2025-11-10
 ## Chanwoo Kim
 - ✅ Yesterday: Product Management for Iteration 4
-- 🔧 Today: None
+- 🔧 Today: Work on Android Testing Code
 - ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: Implement and Upload Improved llm caller per every stock to ec2
@@ -114,7 +114,7 @@
 
 # Date: 2025-11-09
 ## Chanwoo Kim
-- ✅ Yesterday: None
+- ✅ Yesterday: Work on Android Testing Code
 - 🔧 Today: Product Management for Iteration 4
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
@@ -141,7 +141,7 @@
 # Date: 2025-11-08
 ## Chanwoo Kim
 - ✅ Yesterday: None
-- 🔧 Today: None
+- 🔧 Today: Work on Android Testing Code
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
