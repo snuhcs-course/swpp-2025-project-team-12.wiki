@@ -6,6 +6,7 @@
 | 1.1 | 2025.10.04 | added all contents |
 | 1.2 | 2025.10.18 | added explanation of recommendation feature |
 | 1.3 | 2025.11.02 | updated Figma Wireframe to Ver 2 |
+| 1.4 | 2025.11.16 | updated Figma Wireframe to Ver 2.2 |
 
 # 2. Project Abstract
 Recently, public interest in stock investing has surged, creating an environment where anyone can easily participate in the market. However, individual investors face a major challenge: it is extremely difficult to filter and interpret the overwhelming flow of information—from countless news articles and complex financial statements to volatile stock price data. This information asymmetry and the high barrier to analysis often prevent individuals from making sound investment decisions.
@@ -97,7 +98,8 @@ These criteria ensure recommendations are accurate, strictly aligned with user-s
 
 # 7. User Interface Requirements
 ## 7.1 Wireframe & UI Concept
-* Wireframe (Figma, ver2, 2025-10-6)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
+* Wireframe (Figma, ver2.2, 2025-11-16)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=449-1284&p=f&t=X87UXicYqUlbLjOD-0
+* Wireframe (Figma, ver2.1, 2025-10-6)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
 * Wireframe (Figma, ver1, 2025-09-30)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
 ### 7.1.1 Color Palette 
 Ver 2 (Concept: Modern Black & White)
@@ -115,7 +117,7 @@ Ver 1 (Concept: Ocean Blue)
 * Text: Black #000000, Red #F40000, Blue #0019F4 <br>
 
 Ver 2
-<img width="4275" alt="Slice 1" src="https://github.com/user-attachments/assets/d2dbecc7-6643-4b71-beb8-9509063b51d5" />
+<img width="5156" alt="Slice 1" src="https://github.com/user-attachments/assets/14a5a67d-5f48-4172-8614-3f254b7fe1b2" />
 
 
 ## 7.1.2 workflow (Screen Transitions)
