@@ -22,7 +22,7 @@ Our primary customers are individual investors who are interested in stock tradi
 - Investors who value having objective, structured analysis delivered before the market opens to guide their daily decision-making
 
 # 4. Competitive Landscape
-<img alt="Image" src="https://github.com/user-attachments/assets/fb09524e-86b0-4030-b286-5d7cd0f9bbfe" />
+<img width="3872" height="1210" alt="그림1" src="https://github.com/user-attachments/assets/c1a436e6-dc8f-4844-a1c0-75ddbfbfb919" />
 
 Compared to other financial analysis services, Daily Insight offers a uniquely integrated and LLM–based approach that simplifies how users understand the market. While platforms like Seeking Alpha provide strong insights, they require high effort and financial knowledge, and Toss Securities or Moneytoring often deliver useful data but with limited depth or moderate difficulty. This leaves many investors jumping between tools to gather fundamentals, technical indicators, news updates, and broader market context.
 
