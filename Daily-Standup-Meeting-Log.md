@@ -1,4 +1,11 @@
 # Date: 2025-11-15
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: django cache -> store / s3 refactor (list_v2)
+- ⚠️ Blockers:
+
+
+# Date: 2025-11-15
 ## Hyeongseo Youn
 - ✅ Yesterday: feat stock detail with screen with new content and connect with BE
 - 🔧 Today: feat stock briefing screen with new content and connect with BE
