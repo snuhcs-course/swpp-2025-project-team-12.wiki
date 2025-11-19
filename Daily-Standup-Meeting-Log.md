@@ -1,3 +1,21 @@
+# Date: 2025-11-19
+## Jaemin Shim
+- ✅ Yesterday: Resolve newly occurring compilation error of FE unit tests
+- 🔧 Today: 
+- ⚠️ Blockers: None
+
+# Date: 2025-11-18
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Resolve newly occurring compilation error of FE unit tests
+- ⚠️ Blockers: None
+
+# Date: 2025-11-17
+## Jaemin Shim
+- ✅ Yesterday: Add more FE unit tests
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
 # Date: 2025-11-16
 ## Chanwoo Kim
 - ✅ Yesterday: Work on Android Testing Code
@@ -10,6 +28,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: fix keyboard usage (apply collapse, target)
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Add more FE unit tests
 - ⚠️ Blockers: None
 
 # Date: 2025-11-15
@@ -29,6 +51,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: fix keyboard usage (apply collapse, target)
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-11-14
 ## Chanwoo Kim
@@ -46,6 +72,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: fix keyboard usage (apply collapse, target)
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 
@@ -66,6 +96,14 @@
 - ✅ Yesterday: None
 - 🔧 Today: Weekly Meeting
 - ⚠️ Blockers:
+## Jaemin Shim
+- ✅ Yesterday: Edit previous FE test code
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Edit APIs bu reloading instant data
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 
 # Date: 2025-11-12
@@ -81,6 +119,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: feat market index screen and make graph Load efficiently
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Edit APIs bu reloading instant data
+- ⚠️ Blockers: None
 
 # Date: 2025-11-11
 ## Chanwoo Kim
@@ -93,6 +135,10 @@
 - ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Edit previous FE test code
 - 🔧 Today: None
 - ⚠️ Blockers: None
 
