@@ -712,19 +712,26 @@ Overall Coverage: **99%** (Backend Only)
 - **Test Execution Time**: ~70 seconds
 - **Test Files**: 25+ files
 
-### 3.2.4 Coverage by Test Type
+### 3.2.4 Test Organization
 
-**Unit Tests (Primary Focus)**
-- Coverage: 99%+
-- Tests: ~450 tests
-- Status: Complete
-- Execution: Fast (~30 seconds)
+- **Total Tests**: 589 tests (100% passing)
+- **Test Structure**: 
+  - Unit tests: 457 tests (individual component testing)
+  - Integration tests: 132 tests (end-to-end API and service testing)
+- **Execution Time**: ~70 seconds (Unit: ~33s, Integration: ~37s)
+- **Test Files**: 31 test modules
 
-**Integration Tests**
-- Coverage: 99%+
-- Tests: ~139 tests
-- Status: Complete
-- Execution: ~40 seconds
+**Unit Tests (457 tests)**
+- S3, Utils, Decorators, User, MarketIndex, Articles, API unit tests
+- Focus: Individual components, methods, and functions
+- Execution: ~33 seconds
+- Status: All passing
+
+**Integration Tests (132 tests)**
+- Location: `apps/api/tests/integration/`, `projecttests/integration/`
+- Focus: End-to-end workflows, API endpoints, service integration
+- Execution: ~37 seconds
+- Status: All passing
 
 ### 3.2.5 Test Coverage Details
 
