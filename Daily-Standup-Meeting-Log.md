@@ -3,41 +3,75 @@
 - ✅ Yesterday: Improve BE coverage to 98%
 - 🔧 Today: Update documents of BE test in wiki
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: fix for HE (error message on edittext, not toast), set id/pw formats
+- 🔧 Today: Update system architecture figure
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-22
 ## Jaemin Shim
 - ✅ Yesterday: Expand the number of articles crawled to 1000
 - 🔧 Today: Improve BE coverage to 98%
 - ⚠️ Blockers: Many errors and failures occurred
+## Seunghyun Lee
+- ✅ Yesterday: refactor string usage
+- 🔧 Today: fix for HE
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-21
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Expand the number of articles crawled to 1000
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: none
+- 🔧 Today: refactor string usage
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-20
 ## Jaemin Shim
 - ✅ Yesterday: Try to convert source of article crawling from google to naver
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: apply proxy pattern for the cookies
+- 🔧 Today: refactor string usage
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-19
 ## Jaemin Shim
 - ✅ Yesterday: Resolve newly occurring compilation error of FE unit tests
 - 🔧 Today: Convert source of article crawling from google to naver
 - ⚠️ Blockers: Infinite scrolling doesn't work well
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: refactor string usage
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-18
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Resolve newly occurring compilation error of FE unit tests
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: refactor string usage
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-17
 ## Jaemin Shim
 - ✅ Yesterday: Add more FE unit tests
 - 🔧 Today: None
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: fix keyboard usage (apply collapse, target)
+- 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
 
 # Date: 2025-11-16
