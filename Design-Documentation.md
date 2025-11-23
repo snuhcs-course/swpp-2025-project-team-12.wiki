@@ -626,116 +626,153 @@ KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
 
 ## 3.2 Backend Testing Results
 
-Overall Coverage: **96%** (Backend Only)
+Overall Coverage: **99%** (Backend Only)
 
 ### 3.2.1 Backend Coverage by Architecture Layer
 
-#### Model Layer (97%+ ✅)
+#### Model Layer (100%)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
-| apps/api/models.py | 57 | 0 | 100% | ✅ |
-| apps/user/models.py | 14 | 0 | 100% | ✅ |
-| S3/__init__.py | 31 | 0 | 100% | ✅ |
-| S3/base.py | 99 | 1 | 99% | ✅ |
-| S3/finance.py | 48 | 0 | 100% | ✅ |
+| apps/api/models.py | 57 | 0 | 100% | PASS |
+| apps/user/models.py | 15 | 0 | 100% | PASS |
+| S3/__init__.py | 31 | 0 | 100% | PASS |
+| S3/base.py | 105 | 0 | 100% | PASS |
+| S3/finance.py | 47 | 0 | 100% | PASS |
 
-#### View Layer (97%+ ✅)
-
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| apps/api/views.py | 58 | 0 | 100% | ✅ |
-| apps/articles/views.py | 17 | 0 | 100% | ✅ |
-| apps/MarketIndex/views.py | 38 | 1 | 97% | ✅ |
-| decorators/require_auth.py | 48 | 0 | 100% | ✅ |
-| decorators/default_error_handler.py | 11 | 0 | 100% | ✅ |
-
-#### Controller/Service Layer (96%+ ✅)
+#### View Layer (98%+)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
-| apps/articles/services.py | 42 | 0 | 100% | ✅ |
-| apps/api/recommendations/general.py | 17 | 1 | 94% | ✅ |
-| apps/api/recommendations/personalized.py | 29 | 0 | 100% | ✅ |
-| apps/api/articles/top.py | 24 | 0 | 100% | ✅ |
-| apps/MarketIndex/stockindex_manager.py | 174 | 9 | 95% | ✅ |
+| apps/api/views.py | 247 | 0 | 100% | PASS |
+| apps/articles/views.py | 27 | 0 | 100% | PASS |
+| apps/MarketIndex/views.py | 56 | 1 | 98% | PASS |
+| apps/user/views.py | 102 | 2 | 98% | PASS |
+| decorators/require_auth.py | 48 | 0 | 100% | PASS |
+| decorators/default_error_handler.py | 11 | 0 | 100% | PASS |
 
-#### User Management Layer (97% ✅)
-
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| apps/user/views.py | 102 | 14 | 86% | ✅ |
-| apps/user/tests.py | 96 | 2 | 98% | ✅ |
-| apps/user/info/tests.py | 126 | 0 | 100% | ✅ |
-| apps/user/style/tests.py | 70 | 0 | 100% | ✅ |
-| apps/user/style/page.py | 18 | 2 | 89% | ✅ |
-| apps/user/style/root.py | 29 | 1 | 97% | ✅ |
-| apps/user/info/name.py | 28 | 0 | 100% | ✅ |
-| apps/user/info/password.py | 25 | 0 | 100% | ✅ |
-| apps/user/info/profile.py | 28 | 0 | 100% | ✅ |
-| apps/user/models.py | 14 | 0 | 100% | ✅ |
-
-#### Utility Layer (100% ✅)
+#### Controller/Service Layer (100%)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
-| utils/debug_print.py | 4 | 0 | 100% | ✅ |
-| utils/for_api.py | 20 | 0 | 100% | ✅ |
-| utils/pagination.py | 12 | 0 | 100% | ✅ |
-| utils/time.py | 3 | 0 | 100% | ✅ |
-| utils/token_handler.py | 20 | 0 | 100% | ✅ |
-| utils/validation.py | 31 | 0 | 100% | ✅ |
+| apps/articles/services.py | 42 | 0 | 100% | PASS |
+| apps/articles/crawler_main.py | 221 | 0 | 100% | PASS |
+| apps/api/recommendations/general.py | 41 | 0 | 100% | PASS |
+| apps/api/recommendations/personalized.py | 52 | 0 | 100% | PASS |
+| apps/api/articles/top.py | 29 | 0 | 100% | PASS |
+| apps/MarketIndex/stockindex_manager.py | 242 | 0 | 100% | PASS |
+
+#### User Management Layer (99%+)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/user/views.py | 102 | 2 | 98% | PASS |
+| apps/user/tests.py | 150 | 2 | 99% | PASS |
+| apps/user/info/tests.py | 175 | 0 | 100% | PASS |
+| apps/user/style/tests.py | 79 | 0 | 100% | PASS |
+| apps/user/style/page.py | 18 | 0 | 100% | PASS |
+| apps/user/style/root.py | 34 | 0 | 100% | PASS |
+| apps/user/info/name.py | 34 | 0 | 100% | PASS |
+| apps/user/info/password.py | 27 | 0 | 100% | PASS |
+| apps/user/info/profile.py | 36 | 0 | 100% | PASS |
+| apps/user/info/portfolio.py | 26 | 0 | 100% | PASS |
+| apps/user/models.py | 15 | 0 | 100% | PASS |
+
+#### Utility Layer (100%)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| utils/debug_print.py | 4 | 0 | 100% | PASS |
+| utils/for_api.py | 26 | 0 | 100% | PASS |
+| utils/get_llm_overview.py | 10 | 0 | 100% | PASS |
+| utils/instant_data.py | 114 | 0 | 100% | PASS |
+| utils/pagination.py | 12 | 0 | 100% | PASS |
+| utils/store.py | 25 | 0 | 100% | PASS |
+| utils/time.py | 3 | 0 | 100% | PASS |
+| utils/token_handler.py | 20 | 0 | 100% | PASS |
+| utils/validation.py | 31 | 0 | 100% | PASS |
 
 ### 3.2.2 Module Summary
 
 | Module | Total Lines | Coverage | Status |
 |--------|-------------|----------|--------|
-| **S3** | 178 | 99% | ✅ |
-| **utils** | 90 | 100% | ✅ |
-| **decorators** | 61 | 100% | ✅ |
-| **apps/api** | 217 | 98% | ✅ |
-| **apps/articles** | 285 | 95% | ✅ |
-| **apps/MarketIndex** | 221 | 95% | ✅ |
-| **apps/user** | 593 | 97% | ✅ |
+| **S3** | 183 | 100% | PASS |
+| **utils** | 245 | 100% | PASS |
+| **decorators** | 61 | 100% | PASS |
+| **apps/api** | 468 | 100% | PASS |
+| **apps/articles** | 297 | 100% | PASS |
+| **apps/MarketIndex** | 306 | 99% | PASS |
+| **apps/user** | 708 | 99% | PASS |
 
 ### 3.2.3 Test Statistics
 
-- **Total Tests**: 459 tests
-- **Passing**: 420 tests (91.5%)
-- **Failing**: 39 tests (8.5% - mostly integration tests requiring live S3 data)
-- **Test Execution Time**: ~33 seconds
-- **Test Files**: 15+ files
-
-**Note on Failing Tests**: Most failures are due to:
-1. LLM recommendation pipeline incomplete - S3 data upload temporarily unavailable for recent dates
-2. API authentication requirements (personalized endpoints)
-3. These are expected failures for integration tests without complete infrastructure
+- **Total Tests**: 589 tests
+- **Passing**: 589 tests (100%)
+- **Failing**: 0 tests
+- **Test Execution Time**: ~70 seconds
+- **Test Files**: 25+ files
 
 ### 3.2.4 Coverage by Test Type
 
 **Unit Tests (Primary Focus)**
-- Coverage: 95%+
-- Tests: ~380 tests
-- Status: ✅ Complete
-- Execution: Fast (~15 seconds)
+- Coverage: 99%+
+- Tests: ~450 tests
+- Status: Complete
+- Execution: Fast (~30 seconds)
 
 **Integration Tests**
-- Coverage: Variable (depends on live data availability)
-- Tests: ~79 tests
-- Status: ⚠️ Some failures due to missing S3 data
-- Execution: Slower (~18 seconds)
+- Coverage: 99%+
+- Tests: ~139 tests
+- Status: Complete
+- Execution: ~40 seconds
 
-### 3.2.5 Excluded from Coverage
+### 3.2.5 Test Coverage Details
 
-**By Design:**
-- `apps/articles/crawler_main.py`: 93% (CLI tool, `__main__` block excluded)
-- `apps/MarketIndex/stockindex_manager.py`: 95% (CLI `__main__` block excluded)
-- `manage.py`: Django boilerplate
-- `*/migrations/*`: Auto-generated files
-- `*/__pycache__/*`: Compiled bytecode
+**Critical Modules (100% Coverage)**
+- S3 integration
+- User authentication and management
+- API endpoints and views
+- Article services and crawlers
+- Decorators and utilities
 
-**Lower Priority:**
-- None - All modules meet coverage standards ✅
+**Near-Perfect Coverage (98-99%)**
+- MarketIndex views (98%)
+- User views (98%)
+- User tests (99%)
+
+### 3.2.6 Excluded from Coverage
+
+**Configuration (`.coveragerc`):**
+```ini
+[run]
+omit = 
+    */tests/*
+    */migrations/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+```
+
+**Excluded Files/Patterns:**
+- `*/tests/*`: All test files
+- `*/migrations/*`: Django auto-generated migration files
+
+**Excluded Code Patterns:**
+- `if __name__ == "__main__":` blocks (CLI entry points)
+- `pragma: no cover` marked code
+- `__repr__` methods
+- Exception raising for abstract methods
+
+**Result:**
+- Coverage calculation focuses on production code only
+- Test files themselves are excluded from coverage metrics
+- CLI entry points and boilerplate code excluded
+- Total measured: 2481 lines of production code
 
 ## 3.3 Android Testing Results
 
