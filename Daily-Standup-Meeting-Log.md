@@ -1,8 +1,32 @@
+# Date: 2025-11-23
+## Jaemin Shim
+- ✅ Yesterday: Improve BE coverage to 98%
+- 🔧 Today: Update documents of BE test in wiki
+- ⚠️ Blockers: None
+
+# Date: 2025-11-22
+## Jaemin Shim
+- ✅ Yesterday: Expand the number of articles crawled to 1000
+- 🔧 Today: Improve BE coverage to 98%
+- ⚠️ Blockers: Many errors and failures occurred
+
+# Date: 2025-11-21
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Expand the number of articles crawled to 1000
+- ⚠️ Blockers: None
+
+# Date: 2025-11-20
+## Jaemin Shim
+- ✅ Yesterday: Try to convert source of article crawling from google to naver
+- 🔧 Today: None
+- ⚠️ Blockers: None
+
 # Date: 2025-11-19
 ## Jaemin Shim
 - ✅ Yesterday: Resolve newly occurring compilation error of FE unit tests
-- 🔧 Today: 
-- ⚠️ Blockers: None
+- 🔧 Today: Convert source of article crawling from google to naver
+- ⚠️ Blockers: Infinite scrolling doesn't work well
 
 # Date: 2025-11-18
 ## Jaemin Shim
