@@ -32,6 +32,9 @@
 
 
 # Date: 2025-11-20
+- ✅ Yesterday: Work on Android Class Diagrams
+- 🔧 Today: Work on Android Class Diagrams
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Try to convert source of article crawling from google to naver
 - 🔧 Today: None
@@ -43,6 +46,10 @@
 
 
 # Date: 2025-11-19
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on Android Class Diagrams
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Resolve newly occurring compilation error of FE unit tests
 - 🔧 Today: Convert source of article crawling from google to naver
@@ -54,6 +61,10 @@
 
 
 # Date: 2025-11-18
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Resolve newly occurring compilation error of FE unit tests
@@ -65,6 +76,10 @@
 
 
 # Date: 2025-11-17
+## Chanwoo Kim
+- ✅ Yesterday: Work on Android Testing Code, Update Design Document, Update Requirements & Specifications, Submission for Iteration 4
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Add more FE unit tests
 - 🔧 Today: None
