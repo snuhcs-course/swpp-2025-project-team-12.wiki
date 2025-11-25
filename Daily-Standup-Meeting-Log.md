@@ -5,7 +5,7 @@
 - ⚠️ Blockers:
 ## Minkyun Seo
 - ✅ Yesterday: Implement Hype to llm_caller.py & Enhance prompt
-- 🔧 Today: deploy new llm_caller to ec2 & write wiki & refactor with Design pattern (Factory of S3 Client)
+- 🔧 Today: deploy new llm_caller to ec2 / refactor with Design pattern (Factory of S3 Client) / write wiki
 - ⚠️ Blockers: None
 
 # Date: 2025-11-24
