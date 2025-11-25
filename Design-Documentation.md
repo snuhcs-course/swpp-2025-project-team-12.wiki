@@ -15,15 +15,17 @@
 ### 2.1.2 Components & Data Flow
 
 - **Frontend (Android)**
-  - Renders Home/Recommendations, Stock Detail, Market Index, History, Profile/Settings
+  - Renders Home/Overview of Analysis, Stock Detail, Market Index, Profile/Settings
   - Communicates with Backend (Django REST) over **HTTPS** (JWT in HttpOnly cookie)
 
 - **Backend (Django REST Framework)**
-  - Reads precomputed datasets from **AWS S3** (articles, price/financial, company profile, market index)
+  - Reads precomputed datasets from **AWS S3** (analyses, company profiles/details including price&financial, articles, market index)
   - Exposes endpoints:
-    - `/marketindex/*`, `/articles/*` (current)
-    - `/recommendation/*`, `/auth/*`, `/users/*` (planned/ongoing)
-  - Invokes **LLM** to generate daily recommendations & reasoning (with news citations)
+    - `/marketindex/*`
+    - `/articles/*`
+    - `/recommendation/*`
+    - `/users/*`
+  - Invokes **LLM** to generate daily analyses (with news citations)
 
 - **Crawlers / Schedulers (cron)**
   - **06:00 KST daily**: prepare today’s recommendation set (articles digest, sentiment, index summary)
@@ -31,7 +33,7 @@
   - **19:00 KST on the first trading day of each month**: update **company profiles** to S3 (`company-profile`)
 
 - **Storage**
-  - **AWS S3** as primary data lake (parquet/JSON); optional RDB for users, preferences, recommendation history
+  - **AWS S3** as primary data lake (parquet/JSON); optional RDB for users, preferences
   - Data paths:
     - `s3://.../price-financial-info/year={y}/month={m}/market={market}/{date}.parquet`
     - `s3://.../company-profile/year={y}/month={m}/market={market}/{date}.parquet`
