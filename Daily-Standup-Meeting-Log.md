@@ -1,3 +1,15 @@
+# Date: 2025-11-25
+## Donghun Lee
+- ✅ Yesterday: check schedule sheet
+- 🔧 Today: adapt black formatter MnA_BE/apps
+- ⚠️ Blockers:
+
+# Date: 2025-11-24
+## Donghun Lee
+- ✅ Yesterday: provide industry query for  company-list/ endpoint
+- 🔧 Today: check schedule sheet 
+- ⚠️ Blockers:
+
 # Date: 2025-11-23
 ## Jaemin Shim
 - ✅ Yesterday: Improve BE coverage to 98%
@@ -7,6 +19,10 @@
 - ✅ Yesterday: fix for HE (error message on edittext, not toast), set id/pw formats
 - 🔧 Today: Update system architecture figure
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: provide industry query for  company-list/ endpoint
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-22
@@ -18,6 +34,10 @@
 - ✅ Yesterday: refactor string usage
 - 🔧 Today: fix for HE
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-21
@@ -29,6 +49,10 @@
 - ✅ Yesterday: none
 - 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: Prepare TA meeting, set up android phone
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-20
@@ -44,6 +68,10 @@
 - ✅ Yesterday: apply proxy pattern for the cookies
 - 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Prepare TA meeting, set up android phone
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-19
@@ -59,6 +87,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-18
@@ -74,6 +106,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 
 # Date: 2025-11-17
@@ -89,6 +125,10 @@
 - ✅ Yesterday: fix keyboard usage (apply collapse, target)
 - 🔧 Today: refactor string usage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-11-16
 ## Chanwoo Kim
@@ -107,6 +147,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Add more FE unit tests
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: django cache -> store / s3 refactor (list_v2) / Client -> Bucket
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-11-15
 ## Chanwoo Kim
