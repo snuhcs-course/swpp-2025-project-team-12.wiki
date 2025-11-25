@@ -3,12 +3,20 @@
 - ✅ Yesterday: check schedule sheet
 - 🔧 Today: adapt black formatter MnA_BE/apps
 - ⚠️ Blockers:
+## Minkyun Seo
+- ✅ Yesterday: Implement Hype to llm_caller.py & Enhance prompt
+- 🔧 Today: deploy new llm_caller to ec2 & write wiki
+- ⚠️ Blockers: None
 
 # Date: 2025-11-24
 ## Donghun Lee
 - ✅ Yesterday: provide industry query for  company-list/ endpoint
 - 🔧 Today: check schedule sheet 
 - ⚠️ Blockers:
+## Minkyun Seo
+- ✅ Yesterday: Implement RAG to llm_caller.py
+- 🔧 Today: Implement Hype to llm_caller.py & Enhance prompt
+- ⚠️ Blockers: None
 
 # Date: 2025-11-23
 ## Jaemin Shim
@@ -23,6 +31,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: provide industry query for  company-list/ endpoint
 - ⚠️ Blockers:
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Implement RAG to llm_caller.py
+- ⚠️ Blockers: None
 
 
 # Date: 2025-11-22
