@@ -844,12 +844,11 @@ exclude_lines =
 
 ## 3.3 Android Testing Results
 
+### 3.3.1 Unit Test Coverage (Kover)
+
 Overall Coverage: **9.9%** (Line), **12.2%** (Instruction)
-- Coverage measured from Unit Tests (Kover)
 
-### 3.3.1 Android Coverage by Architecture Layer
-
-#### Data Layer (DTO/Model) - 93%+
+#### Data Layer (DTO/Model) - 89%+
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
@@ -858,7 +857,7 @@ Overall Coverage: **9.9%** (Line), **12.2%** (Instruction)
 | model | 57 | 4 | 93% | PASS |
 | utils | 1 | 0 | 100% | PASS |
 
-#### Data Layer (Repository/Database) - 6~17%
+#### Data Layer (Repository/Database) - 0~17%
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
@@ -882,73 +881,82 @@ Overall Coverage: **9.9%** (Line), **12.2%** (Instruction)
 | ui.stock | 153 | 128 | 16.3% | LOW |
 | ui.userinfo | 160 | 159 | 0.6% | LOW |
 
-### 3.3.2 Module Summary
+### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
-| Module | Total Lines | Coverage | Status |
-|--------|-------------|----------|--------|
-| **data.dto** | 162 | 88.9% | PASS |
-| **model** | 57 | 93% | PASS |
-| **data.model** | 1 | 100% | PASS |
-| **utils** | 1 | 100% | PASS |
-| **data** | 83 | 16.9% | LOW |
-| **ui.stock** | 153 | 16.3% | LOW |
-| **ui.sign** | 347 | 14.7% | LOW |
-| **ui.detail** | 509 | 8.3% | LOW |
-| **data.database** | 331 | 6% | LOW |
-| **ui.common.chart** | 186 | 1.1% | LOW |
+Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
-### 3.3.3 Test Statistics
+#### High Coverage Modules
 
-- **Total Tests**: 444 tests
-- **Passing**: 444 tests (100%)
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| di | 10 | 0 | 100% | PASS |
+| data.repository | 13 | 1 | 92% | PASS |
+| ui.common | 15 | 4 | 75% | PASS |
+| ui.stock | 89 | 38 | 69% | PASS |
+| data.datastore | 7 | 2 | 59% | PARTIAL |
+| ui.common (root) | 16 | 3 | 71% | PASS |
+
+#### Medium Coverage Modules
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| data.network | 35 | 12 | 46% | PARTIAL |
+| data.database | 118 | 52 | 44% | PARTIAL |
+| data | 31 | 4 | 37% | PARTIAL |
+| ui.marketindex | 123 | 20 | 34% | PARTIAL |
+| ui.start | 11 | 4 | 34% | PARTIAL |
+
+### 3.3.3 Module Summary
+
+| Module | Unit Test (Line) | Instrumented (Line) | Status |
+|--------|------------------|---------------------|--------|
+| **data.dto** | 88.9% | 8% | PASS |
+| **model** | 93% | 0% | PASS |
+| **data.model** | 100% | 0% | PASS |
+| **utils** | 100% | 0% | PASS |
+| **di** | 0% | 100% | PASS |
+| **data.repository** | 0% | 92% | PASS |
+| **ui.stock** | 16.3% | 69% | PARTIAL |
+| **ui.marketindex** | 0.4% | 34% | PARTIAL |
+| **data.network** | 0% | 46% | PARTIAL |
+| **data.database** | 6% | 44% | PARTIAL |
+
+### 3.3.4 Test Statistics
+
+- **Total Tests**: 452 tests (Unit: 444, Instrumented: 8)
+- **Passing**: 452 tests (100%)
 - **Failing**: 0 tests
-- **Test Execution Time**: 3.867 seconds
+- **Test Execution Time**: Unit ~3.9s, Instrumented ~31s
 - **Test Files**: 32 files (Unit: 28, Instrumented: 4)
 
-### 3.3.4 Test Organization
+### 3.3.5 Test Organization
 
-- **Total Tests**: 444 tests (100% passing)
+- **Total Tests**: 452 tests (100% passing)
 - **Test Structure**:
-  - Unit tests: 28 files (ViewModel, Repository, DTO, Model testing)
-  - Instrumented tests: 4 files (UI integration testing)
-- **Execution**: `./gradlew testDebugUnitTest`
-- **Coverage Report**: `./gradlew koverHtmlReportDebug`
+  - Unit tests: 28 files (444 tests)
+  - Instrumented tests: 4 files (8 tests)
+- **Execution**: 
+  - Unit: `./gradlew testDebugUnitTest`
+  - Instrumented: `./gradlew connectedDebugAndroidTest`
+- **Coverage Report**: 
+  - Unit: `./gradlew koverHtmlReportDebug`
+  - Instrumented: `./gradlew createDebugAndroidTestCoverageReport`
 
-**Instrumented Tests (4 files)**
+### 3.3.6 Test Coverage Details
 
-| Module | Test File |
-|--------|-----------|
-| ui/marketindex | MarketIndexFragmentTest |
-| ui/start | StartTest |
-| ui/sign | SignInTest |
-| (root) | ExampleInstrumentedTest |
-
-### 3.3.5 Test Coverage Details
-
-**Well-Tested Modules (90%+ Line Coverage)**
+**Well-Tested by Unit Tests (90%+ Coverage)**
 - data.dto: DTO serialization/deserialization
-- model: Business logic models (Tag, Stock, Style, etc.)
+- model: Business logic models
 - data.model: Domain model classes
 - utils: Utility extension functions
 
+**Well-Tested by Instrumented Tests (50%+ Coverage)**
+- di: Dependency injection (ServiceLocator)
+- data.repository: Repository pattern implementation
+- ui.common: Shared UI utilities
+- ui.stock: Stock list UI components
+
 **Low Coverage Modules (Reason)**
-- ui.*: Android framework dependencies (Activity, Fragment, View)
-- data.network: Retrofit interface (no implementation logic)
-- data.database: Room DAO (auto-generated queries)
+- ui.detail, ui.profile: Complex UI requiring more test scenarios
+- data.network: Retrofit interface (mostly auto-generated)
 - ui.common.chart: MPAndroidChart library dependency
-
-### 3.3.6 Excluded from Coverage
-
-**Excluded Files/Patterns:**
-- `databinding.*`: View binding auto-generated classes
-- `di`: Dependency injection (ServiceLocator)
-
-**Excluded Code Rationale:**
-- Android framework classes cannot be unit tested without Robolectric/instrumented tests
-- Auto-generated code (databinding, Room) excluded from metrics
-- Chart library (MPAndroidChart) requires Android graphics context
-
-**Result:**
-- Coverage calculation focuses on testable business logic
-- Total measured: 3,642 lines of production code
-- Well-tested layers: DTO (89%), Model (93%), Utils (100%)
