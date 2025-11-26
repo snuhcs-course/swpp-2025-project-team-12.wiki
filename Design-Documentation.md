@@ -705,38 +705,38 @@ Overall Coverage: **99%** (Backend Only)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
-| apps/api/views.py | 247 | 0 | 100% | PASS |
-| apps/articles/views.py | 27 | 0 | 100% | PASS |
-| apps/MarketIndex/views.py | 56 | 1 | 98% | PASS |
-| apps/user/views.py | 102 | 2 | 98% | PASS |
+| apps/api/views.py | 370 | 1 | 99% | PASS |
+| apps/articles/views.py | 57 | 0 | 100% | PASS |
+| apps/MarketIndex/views.py | 116 | 1 | 99% | PASS |
+| apps/user/views.py | 124 | 2 | 98% | PASS |
 | decorators/require_auth.py | 48 | 0 | 100% | PASS |
 | decorators/default_error_handler.py | 11 | 0 | 100% | PASS |
 
-#### Controller/Service Layer (100%)
+#### Controller/Service Layer (99%+)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
 | apps/articles/services.py | 42 | 0 | 100% | PASS |
-| apps/articles/crawler_main.py | 221 | 0 | 100% | PASS |
+| apps/articles/crawler_main.py | 271 | 3 | 99% | PASS |
 | apps/api/recommendations/general.py | 41 | 0 | 100% | PASS |
 | apps/api/recommendations/personalized.py | 52 | 0 | 100% | PASS |
-| apps/api/articles/top.py | 29 | 0 | 100% | PASS |
+| apps/api/articles/top.py | 46 | 0 | 100% | PASS |
 | apps/MarketIndex/stockindex_manager.py | 242 | 0 | 100% | PASS |
 
 #### User Management Layer (99%+)
 
 | Module | Lines | Miss | Coverage | Status |
 |--------|-------|------|----------|--------|
-| apps/user/views.py | 102 | 2 | 98% | PASS |
+| apps/user/views.py | 124 | 2 | 98% | PASS |
 | apps/user/tests.py | 150 | 2 | 99% | PASS |
-| apps/user/info/tests.py | 175 | 0 | 100% | PASS |
-| apps/user/style/tests.py | 79 | 0 | 100% | PASS |
-| apps/user/style/page.py | 18 | 0 | 100% | PASS |
-| apps/user/style/root.py | 34 | 0 | 100% | PASS |
-| apps/user/info/name.py | 34 | 0 | 100% | PASS |
-| apps/user/info/password.py | 27 | 0 | 100% | PASS |
-| apps/user/info/profile.py | 36 | 0 | 100% | PASS |
-| apps/user/info/portfolio.py | 26 | 0 | 100% | PASS |
+| apps/user/info/tests.py | 178 | 0 | 100% | PASS |
+| apps/user/style/tests.py | 80 | 0 | 100% | PASS |
+| apps/user/style/page.py | 27 | 0 | 100% | PASS |
+| apps/user/style/root.py | 49 | 0 | 100% | PASS |
+| apps/user/info/name.py | 43 | 0 | 100% | PASS |
+| apps/user/info/password.py | 34 | 0 | 100% | PASS |
+| apps/user/info/profile.py | 47 | 0 | 100% | PASS |
+| apps/user/info/portfolio.py | 35 | 0 | 100% | PASS |
 | apps/user/models.py | 15 | 0 | 100% | PASS |
 
 #### Utility Layer (100%)
@@ -760,32 +760,40 @@ Overall Coverage: **99%** (Backend Only)
 | **S3** | 183 | 100% | PASS |
 | **utils** | 245 | 100% | PASS |
 | **decorators** | 61 | 100% | PASS |
-| **apps/api** | 468 | 100% | PASS |
-| **apps/articles** | 297 | 100% | PASS |
-| **apps/MarketIndex** | 306 | 99% | PASS |
-| **apps/user** | 708 | 99% | PASS |
+| **apps/api** | 607 | 99% | PASS |
+| **apps/articles** | 379 | 99% | PASS |
+| **apps/MarketIndex** | 367 | 99% | PASS |
+| **apps/user** | 804 | 99% | PASS |
+| **TOTAL** | 2646 | 99% | PASS |
+<img width="200" height="120" alt="image" src="https://github.com/user-attachments/assets/a3195f50-04f2-446e-91b6-11047e779d8c" />
+<img width="274" height="120" alt="image" src="https://github.com/user-attachments/assets/1a8c8a0e-92c7-4863-855f-66febcc92509" />
+<img width="334" height="120" alt="image" src="https://github.com/user-attachments/assets/1cccda17-cd6e-4397-84a1-80ca5f112db5" />
+<img width="126" height="120" alt="image" src="https://github.com/user-attachments/assets/86f8b2be-3ca2-4a00-aef4-9d21531b208d" />
+<img width="270" height="120" alt="image" src="https://github.com/user-attachments/assets/d49dc282-f278-45e7-a416-92afe07f5203" />
+<img width="202" height="120" alt="image" src="https://github.com/user-attachments/assets/df03c501-8ebc-4dcc-b89a-0ddffd650c00" />
+<img width="429" height="120" alt="image" src="https://github.com/user-attachments/assets/2af8718e-6076-429b-ba95-65b34a1f8eb6" />
 
 ### 3.2.3 Test Statistics
 
-- **Total Tests**: 589 tests
-- **Passing**: 589 tests (100%)
+- **Total Tests**: 584 tests
+- **Passing**: 584 tests (100%)
 - **Failing**: 0 tests
-- **Test Execution Time**: ~70 seconds
+- **Test Execution Time**: ~67 seconds
 - **Test Files**: 25+ files
 
 ### 3.2.4 Test Organization
 
-- **Total Tests**: 589 tests (100% passing)
+- **Total Tests**: 584 tests (100% passing)
 - **Test Structure**: 
-  - Unit tests: 457 tests (individual component testing)
+  - Unit tests: 452 tests (individual component testing)
   - Integration tests: 132 tests (end-to-end API and service testing)
-- **Execution Time**: ~70 seconds (Unit: ~33s, Integration: ~37s)
+- **Execution Time**: ~67 seconds (Unit: ~30s, Integration: ~37s)
 - **Test Files**: 31 test modules
 
-**Unit Tests (457 tests)**
+**Unit Tests (452 tests)**
 - S3, Utils, Decorators, User, MarketIndex, Articles, API unit tests
 - Focus: Individual components, methods, and functions
-- Execution: ~33 seconds
+- Execution: ~30 seconds
 - Status: All passing
 
 **Integration Tests (132 tests)**
@@ -800,13 +808,14 @@ Overall Coverage: **99%** (Backend Only)
 - S3 integration
 - User authentication and management
 - API endpoints and views
-- Article services and crawlers
+- Article services
 - Decorators and utilities
 
 **Near-Perfect Coverage (98-99%)**
-- MarketIndex views (98%)
+- Article crawler (99% - boto3 import at module load time)
+- MarketIndex views (99%)
 - User views (98%)
-- User tests (99%)
+- API views (99%)
 
 ### 3.2.6 Excluded from Coverage
 
@@ -840,7 +849,7 @@ exclude_lines =
 - Coverage calculation focuses on production code only
 - Test files themselves are excluded from coverage metrics
 - CLI entry points and boilerplate code excluded
-- Total measured: 2481 lines of production code
+- Total measured: 2646 lines of production code
 
 ## 3.3 Android Testing Results
 
@@ -920,6 +929,8 @@ Overall Coverage: **18%** (Instruction), **9%** (Branch)
 | **ui.marketindex** | 0.4% | 34% | PARTIAL |
 | **data.network** | 0% | 46% | PARTIAL |
 | **data.database** | 6% | 44% | PARTIAL |
+<img width="1512" height="661" alt="image" src="https://github.com/user-attachments/assets/56b153df-c9b9-4308-a1c5-2fffac8a7987" />
+<img width="1135" height="471" alt="image" src="https://github.com/user-attachments/assets/14505bdb-e74b-48b2-8c25-d5a0d9c0bbca" />
 
 ### 3.3.4 Test Statistics
 
