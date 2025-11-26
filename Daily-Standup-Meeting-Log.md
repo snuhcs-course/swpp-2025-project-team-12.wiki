@@ -1,5 +1,11 @@
 # Date: 2025-11-25
 ## Donghun Lee
+- ✅ Yesterday: adapt black formatter MnA_BE/apps
+- 🔧 Today: repair BE schema diagram
+- ⚠️ Blockers:
+
+# Date: 2025-11-25
+## Donghun Lee
 - ✅ Yesterday: check schedule sheet
 - 🔧 Today: adapt black formatter MnA_BE/apps
 - ⚠️ Blockers:
