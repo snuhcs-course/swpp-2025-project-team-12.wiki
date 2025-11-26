@@ -211,7 +211,7 @@ swpp-12-bucket/
 ├── price-financial-info-instant/
 │   └── year=2025/
 │       └── month={MM}/
-│           └── {date}.json                        # D. Instant Price & Financial Info (corrected)
+│           └── {date}.json                        # D. Instant Price & Financial Info
 │
 ├── news-articles/
 │   └── year={YYYY}/
@@ -231,7 +231,7 @@ swpp-12-bucket/
 │               └── {date}.json                    # G. LLM Company Overview
 ```
 
-### A: Company Profile
+### 2.2.3.1 Company Profile
 **S3 Path**  
 `s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
@@ -247,7 +247,7 @@ KOSPI, KOSDAQ의 기업 개요 정보
 | **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
 | **005380** | 동사는 1967년 설립됐으며, 자동차 및 부품 제조·판매, 금융, 철도차량 제작을 ... |
 
-### B: Stock Indices
+### 2.2.3.2 Stock Indices
 **S3 Path**  
 `s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{KOSPI|KOSDAQ}.json`
 
@@ -272,7 +272,7 @@ KOSPI / KOSDAQ 지수 일별 요약 데이터
 }
 ```
 
-### C: Price & Financial Info
+### 2.2.3.3 Price & Financial Info
 **S3 Path**  
 `s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
 
@@ -288,7 +288,7 @@ KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 | **005930** | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.3 | 1446.0 | 0.0854 |
 | **005380** | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.7 | 47615.0 | 4.12 | 12000.0 | 0.1151 |
 
-### D: Price & Financial Info Instant
+### 2.2.3.4 Price & Financial Info Instant
 **S3 Path**  
 `s3://swpp-12-bucket/price-financial-info-instant/year={YYYY}/month={MM}/{date}.parquet`
 
@@ -306,7 +306,7 @@ KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
 | 2025-11-03 | 381 | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.30 | 1446.0 | 0.0854 | 005930 | 2025-11-03 |
 | 2025-11-03 | 783 | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.70 | 47615.0 | 4.12 | 12000.0 | 0.1151 | 005380 | 2025-11-03 |
 
-### E: News Articles
+### 2.2.3.5 News Articles
 **S3 Path:**  
 `s3://swpp-12-bucket/news-articles/year={YYYY}/month={MM}/day={DD}/multi_section_top100.json`
 
@@ -330,7 +330,7 @@ Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 ]
 ```
 
-### F: LLM Output | Market & Index Overview
+### 2.2.3.6 LLM Output | Market & Index Overview
 **S3 Path:**  
 `s3://swpp-12-bucket/llm-output/market-index-overview/year={YYYY}/month={MM}/{date}.json`
 
@@ -361,7 +361,7 @@ Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
 }
 ```
 
-### G: LLM Output | Company Overview
+### 2.2.3.7 LLM Output | Company Overview
 **S3 Path:**  
 `s3://swpp-12-bucket/llm-output/company-overview/year={YYYY}/month={MM}/{date}.json`
 
