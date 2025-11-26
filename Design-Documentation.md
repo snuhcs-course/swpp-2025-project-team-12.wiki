@@ -178,31 +178,29 @@ Price-Financial Crawler - historical data
 
 This diagram shows the MySQL database schema with 4 main tables:
 
-**user_user:**
+**User:**
 
 id (PK), password, name (unique), portfolio (JSON), refresh_token
-Main authentication table with JWT support
 
-**user_style:**
+**Style (deprecated):**
 
 id (PK), user_id (FK), interests (JSON), strategy (JSON), create_at
 One-to-many relationship with User
 Stores user preferences and investment approach
 
-**recommendation_batches:**
+**RecommendationBatches (deprecated):**
 
 Batch container with market_date, risk_profile, level, audience, regime
-Metadata: source, model_id, inputs_hash, prompt_version
-notes (JSON) for market overview
-Unique constraint on (date, profile, level, industry, audience)
+Metadata: source, model_id, inputs_hash, prompt_version, notes (JSON)
+Unique constraint: (date, profile, level, industry, audience)
 
-**recommendation_items:**
+**RecommendationItems (deprecated):**
 
 Individual recommendations with batch_id (FK), rank, ticker, name
-news (JSON array), reason (JSON), expected_direction
-conviction (0.0-1.0), score, score_breakdown (JSON)
+news (JSON), reason (JSON), expected_direction
+conviction, score, score_breakdown (JSON)
 Cascade delete when batch is removed
-Unique constraints on (batch, rank) and (batch, ticker)
+Unique constraints: (batch, rank) and (batch, ticker)
 
 ### 2.2.3 S3
 
