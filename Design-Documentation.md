@@ -17,13 +17,14 @@
 - **Frontend (Android)**
   - Renders Home/Overview of Analysis, Stock Detail, Market Index, Profile/Settings
   - Communicates with Backend (Django REST) over **HTTPS** (JWT in HttpOnly cookie)
+  - Automatic Login supported with cookies in data store
 
 - **Backend (Django REST Framework)**
   - Reads precomputed datasets from **AWS S3** (analyses, company profiles/details including price&financial, articles, market index)
   - Exposes endpoints:
     - `/marketindex/*`
+    - `/api/*`
     - `/articles/*`
-    - `/recommendation/*`
     - `/users/*`
   - Invokes **LLM** to generate daily analyses (with news citations)
 
@@ -32,21 +33,37 @@
   - **19:00 KST on trading days**: fetch & store latest **price/financial snapshots** to S3 (`price-financial-info`) after market close (KST 15:30)
   - **19:00 KST on the first trading day of each month**: update **company profiles** to S3 (`company-profile`)
 
-- **Storage**
-  - **AWS S3** as primary data lake (parquet/JSON); optional RDB for users, preferences
+- **LLM Caller**
+  - Use GPT-5 and GPT-5-nano models to generate stock analyses
+  - Applying RAG with OpenAI Embeddings
+
+- **User Database**
+  - **AWS RDS** with **MySQL** as user information database
+  - user information: username, password, tokens, 
+
+- **Data Storage**
+  - **AWS S3** as primary data lake (parquet/JSON)
+  - Contains financial data, market snapshots, and articles from crawlers
   - Data paths:
     - `s3://.../price-financial-info/year={y}/month={m}/market={market}/{date}.parquet`
     - `s3://.../company-profile/year={y}/month={m}/market={market}/{date}.parquet`
+
+- **Analyses Storage**
+  - **AWS S3** having stock analyses from LLM call
 
 - **Security / Ops**
   - HTTPS enforced; JWT access/refresh with rotation
   - Secrets via **IAM Role** or `.env` sourced by cron (**no secrets in crontab**)
   - Logs: stdout/stderr redirected to rotating logs; PII redaction where applicable
 
-- **End-to-end Flow (Daily)**
-  1) (19:00 KST, trading days) price/financial snapshot → S3  
-  2) (06:00 KST, daily) backend aggregates articles + index summary + prior snapshots → LLM → recommendation set  
-  3) Frontend fetches `/marketindex/*`, `/articles/*`, `/recommendation/*` → renders Home/Detail/Index/History
+- **End-to-end Flow**
+  1) (19:00 KST, trading days) **Crawlers** -- price/financial snapshot -→ **Data Storage**
+  2) (06:00 KST, daily) **Crawlers** -- articles -→ **Data Storage**
+  3) **Data Storage** -- articles + index summary + prior snapshots -→ **LLM Caller**
+  4) **LLM Caller** request generation for stock analyses
+  5) **LLM Caller** -- generated daily stock analyses -→ **Analyses Storage**
+  6) **Django REST API Server** fetches from **Data Storage** and **Analyses Storage**
+  7) Android **Client** fetches `/marketindex/*`, `/articles/*`, `/recommendation/*` → renders Home/Detail/Index/History
 
 ## 2.2 Data Model & Class Diagram
 The diagram below summarizes core domain models and relations.
