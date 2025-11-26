@@ -99,7 +99,7 @@ Ver 2.2 (latest)
 
 ## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
-<img style="width: 100px; height: auto;" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (3)" src="https://github.com/user-attachments/assets/c9ede07d-53f9-4d15-9da6-f9e887a209df" />
+<img style="width: 100px; height: auto;" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (4)" src="https://github.com/user-attachments/assets/632cf2c7-99df-48ee-bd68-7f9c51895b2a" />
 
 
 1. **Start App**  
