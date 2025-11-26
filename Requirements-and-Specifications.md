@@ -178,13 +178,10 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.4 Sign up → Set Interests → Set Investment Style
+### 7.2.4 Sign up
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/78d9d3d1-9a5a-45ac-a168-d124b3632300" />
 
-- Multi-step registration:  
-  1. Create account (ID + password)  
-  2. Choose interest tags (e.g., semiconductor, bio, finance)  
-  3. Select investment style (aggressive, balanced, conservative)  
+- Create account (ID + password)  
 - On completion → move to **Home**.
 
 **Failure Case Handling**
@@ -194,41 +191,42 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.5 Home (List of Stock Recommendations)
+### 7.2.5 Home
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/01e0a443-1f67-4375-a4df-d12a615f6e7d" />
 
 - Default landing page after login.  
-- Displays daily personalized recommendations based on user’s tags and risk style.  
-- Navigation bar links to: **History**, **Index Info**, **My Profile**.  
+- Displays daily stock analysis.  
+- Navigation bar links to: **Index Info**, **My Profile**.  
 - Pull down to refresh data.  
-- Tap stock item → **Stock Recommendation Detail**.
+- Tap stock item → **Stock Detail**.
 
 **Failure Case Handling**
-- Empty recommendation list → show “No recommendation today.”  
+- Empty list → show "No analysis available today."  
 - Offline mode → Show offline banner and, if available, last cached list.  
-- Outdated snapshot → Show “Last updated: YYYY-MM-DD HH:mm” timestamp banner.
+- Outdated snapshot → Show "Last updated: YYYY-MM-DD HH:mm" timestamp banner.
 
 ---
 
-### 7.2.6 Stock Recommendation (Detail)
+### 7.2.6 Stock Detail
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/2aa3e3ce-863f-4ceb-9709-9d0279cef941" />
 
 - Displays detailed information for a selected stock.  
 - The view contains multiple sections:  
   - **Stock header**: stock name, current price, and daily change (%)  
-  - **Price chart**: line graph with selectable periods (1W / 3M / 6M / 1Y)  
+  - **Price chart**: line graph with selectable periods (1W / 1M / 3M / 6M / 1Y)  
   - **Market summary**: shows recent quarterly and annual performance data  
   - **Valuation metrics**: PE Ratio, Price to Book Value, Price to Cashflow, etc.  
   - **Dividend information**: payout ratio, yield, and latest ex-dividend date  
 
 **User Interaction**
 - Selecting a stock from the Home screen opens this view.  
-- The period selector (1W / 3M / 6M / 1Y) dynamically updates the chart.  
+- The period selector (1W / 1M / 3M / 6M / 1Y) dynamically updates the chart.  
 - Scrolling reveals more financial details below the chart.  
 - The back arrow button returns to the Home screen.
+
 **Failure Case Handling**
-- Missing news data (NEWS_EMPTY) → Hide news section and display “News data unavailable.”  
-- Metrics load failure (METRIC_TIMEOUT) → Show metric skeleton view and message “Try again later.”  
+- Missing news data (NEWS_EMPTY) → Hide news section and display "News data unavailable."  
+- Metrics load failure (METRIC_TIMEOUT) → Show metric skeleton view and message "Try again later."  
 - Incomplete chart data → Restrict selectable periods to available data range.
 
 ---
@@ -237,12 +235,12 @@ The screen flow of Daily Insight proceeds as follows:
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/738672d5-56ab-4dc9-b8d2-a802af6a3912" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/b5126d11-2a11-44db-a043-fd27edde899d" />
 
-- Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
-- Each index shows:
-  - Current index value  
-  - Daily change (absolute and percentage)  
-  - Short textual summary  
-- Tapping each index area opens a **detailed chart view** for that market.  
+- Displays user information.  
+- Allows:  
+  - **Change Name**  
+  - **Change Password**    
+  - **Logout**  
+  - **Withdraw** (account deletion)  
 
 **Failure Case Handling**
 - Delayed data (INDEX_DELAY) → Display badge “Data may not be real-time.”  
