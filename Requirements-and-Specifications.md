@@ -148,7 +148,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.1 Splash / Start App
-![image](https://github.com/user-attachments/assets/ff933ea3-2438-41e5-9dfd-b7ef5259daae)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/ff933ea3-2438-41e5-9dfd-b7ef5259daae" />
 
 * Automatically checks refresh token validity.  
 * If valid → moves to **Home**.  
@@ -161,7 +161,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.2 Sign in / up Menu
-![image](https://github.com/user-attachments/assets/9b22ead3-3b09-44b3-a07b-13ff8113b8c0)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/e764132c-aaee-4651-aa03-dd111fe5bb97" />
 
 * User selects **Sign in** or **Sign up**.  
 * Provides quick access for guest mode in future extension.
@@ -173,7 +173,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.3 Sign in
-![image](https://github.com/user-attachments/assets/1b4021b4-e83d-48b0-a16b-76c302fd5116)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/5b9b9127-db5d-4020-a4fe-29ed1bd43893" />
 
 - Input ID and password to log in.  
 - On success → move to **Home**.
@@ -186,9 +186,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.4 Sign up → Set Interests → Set Investment Style
-![image](https://github.com/user-attachments/assets/eb03e76e-8814-4c77-b865-e9fe225a5484)
-![image](https://github.com/user-attachments/assets/3093947c-1686-4862-b757-43206d587705)
-![image](https://github.com/user-attachments/assets/2c36f947-6fda-40bd-9245-b7357e3077b9)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/78d9d3d1-9a5a-45ac-a168-d124b3632300" />
 
 - Multi-step registration:  
   1. Create account (ID + password)  
@@ -204,7 +202,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.5 Home (List of Stock Recommendations)
-![image](https://github.com/user-attachments/assets/9033befb-1e68-4e65-96ae-aa14139ddb66)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/01e0a443-1f67-4375-a4df-d12a615f6e7d" />
 
 - Default landing page after login.  
 - Displays daily personalized recommendations based on user’s tags and risk style.  
@@ -220,7 +218,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.6 Stock Recommendation (Detail)
-![image](https://github.com/user-attachments/assets/846bfb69-cdbb-4e23-b3e9-7ec7c614662b)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/2aa3e3ce-863f-4ceb-9709-9d0279cef941" />
 
 - Displays detailed information for a selected stock.  
 - The view contains multiple sections:  
@@ -242,22 +240,9 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.7 Recommendation History
-![image](https://github.com/user-attachments/assets/ca4e0e2b-1288-4e7a-af31-a640d0413df2)
-
-- Lists past recommendations chronologically.  
-- Each item shows summary and recommendation date.  
-- Tap item → detail view.
-
-**Failure Case Handling**
-- No history data → Display text “No recommendation history available.”  
-- Missing snapshot for specific date (SNAPSHOT_MISSING) → Disable item and show tooltip explaining missing data.
-
----
-
-### 7.2.8 Index Information (KOSPI / KOSDAQ)
-![image](https://github.com/user-attachments/assets/543e0092-7b01-402d-842f-ad4a4b7c827b)
-![image](https://github.com/user-attachments/assets/4f496136-7f85-4732-be18-ccde482c1d5b)
+### 7.2.7 Index Information (KOSPI / KOSDAQ)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/738672d5-56ab-4dc9-b8d2-a802af6a3912" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/b5126d11-2a11-44db-a043-fd27edde899d" />
 
 - Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
 - Each index shows:
@@ -272,11 +257,11 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.9 My Profile & Settings (Not Implemented yet)
-<img width="206" alt="Android Compact - 11" src="https://github.com/user-attachments/assets/c940d111-fb47-46dc-a239-ce7e8bbe4d33" />
-<img width="206" alt="Android Compact - 13" src="https://github.com/user-attachments/assets/0483eb3c-f4aa-48af-b489-3f65e5b2ecc5" />
-<img width="206" alt="Android Compact - 12" src="https://github.com/user-attachments/assets/79c8c056-dead-4b2a-a62d-b3fe4a811bc0" />
-
+### 7.2.8 My Profile & Settings (Not Implemented yet)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/3ad6de38-0c83-434b-bb2f-149368e57aa4" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/a3646823-a85f-488f-b63f-0772608840df" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/9bb61ae5-01bb-45fc-8a1a-3c59313340e8" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/462f9079-48ad-4e33-8f53-c3fb1b472a42" />
 
 - Displays user information and preferences.  
 - Allows:  
