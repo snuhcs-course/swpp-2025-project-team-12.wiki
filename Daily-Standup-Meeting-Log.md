@@ -1,8 +1,12 @@
-# Date: 2025-11-25
+# Date: 2025-11-26
 ## Donghun Lee
 - ✅ Yesterday: adapt black formatter MnA_BE/apps
 - 🔧 Today: repair BE schema diagram
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: Update system architecture diagram
+- 🔧 Today: Update design document (system architecture)
+- ⚠️ Blockers: None
 
 # Date: 2025-11-25
 ## Donghun Lee
@@ -13,6 +17,10 @@
 - ✅ Yesterday: Implement Hype to llm_caller.py & Enhance prompt
 - 🔧 Today: deploy new llm_caller to ec2 / refactor with Design pattern (Factory of S3 Client) / write wiki
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Update system architecture figure
+- ⚠️ Blockers: None
 
 # Date: 2025-11-24
 ## Donghun Lee
@@ -22,6 +30,10 @@
 ## Minkyun Seo
 - ✅ Yesterday: Implement RAG to llm_caller.py
 - 🔧 Today: Implement Hype to llm_caller.py & Enhance prompt
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Update system architecture figure
 - ⚠️ Blockers: None
 
 # Date: 2025-11-23
