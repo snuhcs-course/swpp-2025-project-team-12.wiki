@@ -157,7 +157,8 @@ Articles Crawler - news scraping
 Price-Financial Crawler - historical data
 
 #### 2.2.2.2 Database Model Diagram (ERD)
-<img width="2393" height="1113" alt="스크린샷 2025-11-26 144806" src="https://github.com/user-attachments/assets/cbfef22e-ccec-431d-80bf-5bc6811326d5" />
+![MnA_MySQL](https://github.com/user-attachments/assets/f596cd8e-6bbf-46ab-b84e-a28e32714368)
+
 This diagram shows the MySQL database schema with 4 main tables:
 
 **user_user:**
