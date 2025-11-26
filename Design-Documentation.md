@@ -194,40 +194,199 @@ swpp-12-bucket/
 │   └── year={YYYY}/
 │       └── month={MM}/
 │           └── market={kospi|kosdaq}/
-│               └── {date}.parquet          # A. Company Profile
+│               └── {date}.parquet                 # A. Company Profile
 │
 ├── stock-indices/
 │   └── year={YYYY}/
 │       └── month={MM}/
 │           └── day={DD}/
-│               └── {KOSPI|KOSDAQ}.json     # B. Stock Indices
+│               └── {KOSPI|KOSDAQ}.json            # B. Stock Indices
 │
 ├── price-financial-info/
 │   └── year={YYYY}/
 │       └── month={MM}/
 │           └── market={kospi|kosdaq}/
-│               └── {date}.parquet          # C. Price & Financial Info
+│               └── {date}.parquet                 # C. Price & Financial Info
 │
 ├── price-financial-info-instant/
-│   └── instant_since_2020.parquet          # D. Instant Price & Financial Info
+│   └── year=2025/
+│       └── month={MM}/
+│           └── {date}.json                        # D. Instant Price & Financial Info (corrected)
 │
 ├── news-articles/
 │   └── year={YYYY}/
 │       └── month={MM}/
 │           └── day={DD}/
-│               └── multi_section_top100.json   # E. News Articles
+│               └── multi_section_top100.json      # E. News Articles
 │
 ├── llm-output/
 │   ├── market-index-overview/
 │   │   └── year={YYYY}/
 │   │       └── month={MM}/
-│   │           └── {date}.json             # F. LLM Market/Index Overview
+│   │           └── {date}.json                    # F. LLM Market/Index Overview
 │   │
 │   └── company-overview/
 │       └── year={YYYY}/
 │           └── month={MM}/
-│               └── {date}.json             # G. LLM Company Overview
+│               └── {date}.json                    # G. LLM Company Overview
+```
 
+### A: Company Profile
+**S3 Path**  
+`s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
+
+**Description**  
+KOSPI, KOSDAQ의 기업 개요 정보
+
+**Schedule**  
+매월 첫 거래일 장 종류 후 오후 8시 30분 이전 보장
+
+**Example (DataFrame)**
+| index(ticker) | explanation |
+|-------|-------------|
+| **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
+| **005380** | 동사는 1967년 설립됐으며, 자동차 및 부품 제조·판매, 금융, 철도차량 제작을 ... |
+
+### B: Stock Indices
+**S3 Path**  
+`s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{KOSPI|KOSDAQ}.json`
+
+**Description**  
+KOSPI / KOSDAQ 지수 일별 요약 데이터
+
+**Schedule**  
+매 거래일 장 종류 후 오후 8시 이전 보장
+
+**Example (json)**
+```json
+{
+  "index"          : "KOSPI",
+  "date"           : "2025-11-04",
+  "open"           : 4219.24,
+  "high"           : 4226.75,
+  "low"            : 4117.91,
+  "close"          : 4121.74,
+  "change_amount"  : -100.13,
+  "change_percent" : -2.37,
+  "volume"         : 423500
+}
+```
+
+### C: Price & Financial Info
+**S3 Path**  
+`s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
+
+**Description**  
+KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
+
+**Schedule**  
+매 거래일 장 종료 후 오후 8시 이전 보장
+
+**Example (DataFrame)**
+| index(ticker) | name | market | industry | close | change | change_rate | market_cap | BPS | PER | PBR | EPS | DIV | DPS | ROE |
+|---------|------|---------|-----------|--------|---------|--------------|-------------|------|------|------|------|------|------|------|
+| **005930** | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.3 | 1446.0 | 0.0854 |
+| **005380** | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.7 | 47615.0 | 4.12 | 12000.0 | 0.1151 |
+
+### D: Price & Financial Info Instant
+**S3 Path**  
+`s3://swpp-12-bucket/price-financial-info-instant/year={YYYY}/month={MM}/{date}.parquet`
+
+**Description**  
+빠른 데이터 접근을 위해 2020년부터의 price-financial-info 데이터를 멀티인덱스 형태로 한 파일에 저장
+
+**Schedule**
+매 거래일 장 종류 후 오후 8시 30분 이전 보장
+
+**Example (MultiIndex DataFrame)**
+| index1(date) | index2(count) | name     | market | industry     |  close | change | change_rate |    market_cap     |    BPS  |  PER  | PBR |   EPS  | DIV |   DPS  |       ROE        | ticker | date |
+|:--------------|--------------:|:----------|:--------|:--------------|-------:|-------:|------------:|------------------:|--------:|------:|----:|-------:|----:|-------:|------------------:|:------:|:------:|
+| 2025-10-31 | 381 | 삼성전자 | KOSPI | 전기·전자 | 107500 | 3400 | 3.27 | 636361076615000 | 57951.0 | 21.72 | 1.86 | 4950.0 | 1.35 | 1446.0 | 0.0854 | 005930 | 2025-10-31 |
+| 2025-10-31 | 783 | 현대차 | KOSPI | 운송장비·부품 | 290000 | 25000 | 9.43 | 59379752140000 | 413568.0 | 6.09 | 0.70 | 47615.0 | 4.14 | 12000.0 | 0.1151 | 005380 | 2025-10-31 |
+| 2025-11-03 | 381 | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.30 | 1446.0 | 0.0854 | 005930 | 2025-11-03 |
+| 2025-11-03 | 783 | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.70 | 47615.0 | 4.12 | 12000.0 | 0.1151 | 005380 | 2025-11-03 |
+
+### E: News Articles
+**S3 Path:**  
+`s3://swpp-12-bucket/news-articles/year={YYYY}/month={MM}/day={DD}/multi_section_top100.json`
+
+**Description:**  
+Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
+
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 6시 이전 보장
+
+**Example (json)**
+```json
+[
+  {"title"          : "李, 재계 총수들과 10일 간담회 추진 - 조선일보",
+   "url"            : "https://www.chosun.com/politics/politics_general/2025/11/07/K2NYTHYBOFEJBFDI6VDCFFECQQ/",
+   "source"         : "chosun",
+   "section"        : "BUSINESS",
+   "published_at"   : "Thu, 06 Nov 2025 15:47:00 GMT",
+   "fetched_at"     : "2025-11-07T06:01:28.585923+09:00",
+   "content"        : "마스가 등 대미 투자 후속 논의 이재명 대통령이 오는 10일 이재용 삼성전자 회장, 최태원 ...",
+   "content_length" : 1423},
+]
+```
+
+### F: LLM Output | Market & Index Overview
+**S3 Path:**  
+`s3://swpp-12-bucket/llm-output/market-index-overview/year={YYYY}/month={MM}/{date}.json`
+
+**Description:**  
+시장전반, KOSPI 지수, KOSDAQ 지수에 대한 LLM의 설명
+
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+
+**Example (json)**
+```json
+{
+    "asof_date": "2025-11-06",
+    "kospi": {
+        "market": "KOSPI",
+        "label": "상승",
+        "confidence": 0.78,
+        "summary": "RSI가 상승권에 머물고 강한 상승 모멘텀이 유지되며 추세 우위가 이어지고 있습니다. 다만 최근 급등 이후 당일 변동폭이 커지고 ..."
+    },
+    "kosdaq": {
+        "market": "KOSDAQ",
+        "label": "상승",
+        "confidence": 0.72,
+        "summary": "RSI가 상승권을 유지하고 모멘텀이 플러스를 유지하며 완만한 상방 흐름이 이어지고 있습니다. 코스피 대비 탄력은 약하지만 추세 훼손 ..."
+    },
+    "basic_overview": "코스피와 코스닥 모두 RSI가 상승권에 있고 모멘텀이 플러스로 전환되며 위험선호가 회복되는 국면입니다. 다만 양 시장 모두 단기 변동성이 확대 ...",
+    "news_overview": "언론에서는 외국인 매도와 대형주 약세로 상승폭이 제한되고 장중 약세 전환 가능성이 언급되는 등 수급 불확실성을 지적하고 있습니다. 동시에 미국 기술주 ..."
+}
+```
+
+### G: LLM Output | Company Overview
+**S3 Path:**  
+`s3://swpp-12-bucket/llm-output/company-overview/year={YYYY}/month={MM}/{date}.json`
+
+**Description:**  
+KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
+
+**Schedule**  
+매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
+
+**Example (dict | key: ticker(str), value: json)**
+```json
+{
+    "asof_date": "2025-11-06",
+    "fundamental_analysis": "현재 PER은 약 20배, PBR은 약 1.7배로 2021 고점 대비 부담은 낮지만 역사 평균 대비로는 중립~약간 높은 ...",
+    "technical_analysis": "장기적으로 2025년 7~10월 상승 추세가 뚜렷해지며 고점 갱신 이후 추세 우위를 유지했습니다. 단기적으로 ...",
+    "label": "중립",
+    "confidence": 0.68,
+    "summary": "코스피는 상승 추세를 유지하나 변동성 확대 국면으로 신중한 낙관이 요구됩니다. 삼성전자는 외국인 매도와 ...",
+    "news": [
+        "코스피, 외국인 매도에 상승폭 제한…삼성전자 10만원선 무너져 - industrynews.co.kr",
+        "국민연금, 국내주식 매수 한도 꽉 찼다…증시 '초긴장' - 한국경제",
+        "엔비디아가 공급하는 GPU 26만장, AI 데이터센터 5개 규모 - 조선일보",
+        "뉴욕증시 'AI거품' 우려 떨치고 반등…나스닥 0.7%↑(종합) - 연합뉴스"
+    ]
+}
 ```
 
 # 2.3 Implementation Details
@@ -481,166 +640,6 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
     - `>> /home/ec2-user/crawler.log 2>&1`  
     - `>> /home/ec2-user/marketindex.log 2>&1`  
   - Logs rotated weekly; sensitive data redacted.
-
-## 2.3.8 Data Storage & S3 Configuration
-
-### A: Company Profile
-**S3 Path**  
-`s3://swpp-12-bucket/company-profile/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
-
-**Description**  
-KOSPI, KOSDAQ의 기업 개요 정보
-
-**Schedule**  
-매월 첫 거래일 장 종류 후 오후 8시 30분 이전 보장
-
-**Example (DataFrame)**
-| index(ticker) | explanation |
-|-------|-------------|
-| **005930** | 동사는 1969년 설립된 글로벌 전자 기업이며, DX 부문 9개, DS 부문 5개 ... |
-| **005380** | 동사는 1967년 설립됐으며, 자동차 및 부품 제조·판매, 금융, 철도차량 제작을 ... |
-
-### B: Stock Indices
-**S3 Path**  
-`s3://swpp-12-bucket/stock-indices/year={YYYY}/month={MM}/day={DD}/{KOSPI|KOSDAQ}.json`
-
-**Description**  
-KOSPI / KOSDAQ 지수 일별 요약 데이터
-
-**Schedule**  
-매 거래일 장 종류 후 오후 8시 이전 보장
-
-**Example (json)**
-```json
-{
-  "index"          : "KOSPI",
-  "date"           : "2025-11-04",
-  "open"           : 4219.24,
-  "high"           : 4226.75,
-  "low"            : 4117.91,
-  "close"          : 4121.74,
-  "change_amount"  : -100.13,
-  "change_percent" : -2.37,
-  "volume"         : 423500
-}
-```
-
-### C: Price & Financial Info
-**S3 Path**  
-`s3://swpp-12-bucket/price-financial-info/year={YYYY}/month={MM}/market={kospi|kosdaq}/{date}.parquet`
-
-**Description**  
-KOSPI KOSDAQ 상장사의 주가 및 재무 스냅샷
-
-**Schedule**  
-매 거래일 장 종료 후 오후 8시 이전 보장
-
-**Example (DataFrame)**
-| index(ticker) | name | market | industry | close | change | change_rate | market_cap | BPS | PER | PBR | EPS | DIV | DPS | ROE |
-|---------|------|---------|-----------|--------|---------|--------------|-------------|------|------|------|------|------|------|------|
-| **005930** | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.3 | 1446.0 | 0.0854 |
-| **005380** | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.7 | 47615.0 | 4.12 | 12000.0 | 0.1151 |
-
-### D: Price & Financial Info Instant
-**S3 Path**  
-`s3://swpp-12-bucket/price-financial-info-instant/instant_since_2020.parquet`
-
-**Description**  
-빠른 데이터 접근을 위해 2020년부터의 price-financial-info 데이터를 멀티인덱스 형태로 한 파일에 저장
-
-**Schedule**
-매 거래일 장 종류 후 오후 8시 30분 이전 보장
-
-**Example (MultiIndex DataFrame)**
-| index1(date) | index2(count) | name     | market | industry     |  close | change | change_rate |    market_cap     |    BPS  |  PER  | PBR |   EPS  | DIV |   DPS  |       ROE        | ticker | date |
-|:--------------|--------------:|:----------|:--------|:--------------|-------:|-------:|------------:|------------------:|--------:|------:|----:|-------:|----:|-------:|------------------:|:------:|:------:|
-| 2025-10-31 | 381 | 삼성전자 | KOSPI | 전기·전자 | 107500 | 3400 | 3.27 | 636361076615000 | 57951.0 | 21.72 | 1.86 | 4950.0 | 1.35 | 1446.0 | 0.0854 | 005930 | 2025-10-31 |
-| 2025-10-31 | 783 | 현대차 | KOSPI | 운송장비·부품 | 290000 | 25000 | 9.43 | 59379752140000 | 413568.0 | 6.09 | 0.70 | 47615.0 | 4.14 | 12000.0 | 0.1151 | 005380 | 2025-10-31 |
-| 2025-11-03 | 381 | 삼성전자 | KOSPI | 전기·전자 | 111100 | 3600 | 3.35 | 657671773134200 | 57951.0 | 22.44 | 1.92 | 4950.0 | 1.30 | 1446.0 | 0.0854 | 005930 | 2025-11-03 |
-| 2025-11-03 | 783 | 현대차 | KOSPI | 운송장비·부품 | 291500 | 1500 | 0.52 | 59686888789000 | 413568.0 | 6.12 | 0.70 | 47615.0 | 4.12 | 12000.0 | 0.1151 | 005380 | 2025-11-03 |
-
-### E: News Articles
-**S3 Path:**  
-`s3://swpp-12-bucket/news-articles/year={YYYY}/month={MM}/day={DD}/multi_section_top100.json`
-
-**Description:**  
-Google News에서 수집한 다중 섹션 상위 100개 뉴스 기사
-
-**Schedule**  
-매 첫 거래일 아침 장 시작 전 오전 6시 이전 보장
-
-**Example (json)**
-```json
-[
-  {"title"          : "李, 재계 총수들과 10일 간담회 추진 - 조선일보",
-   "url"            : "https://www.chosun.com/politics/politics_general/2025/11/07/K2NYTHYBOFEJBFDI6VDCFFECQQ/",
-   "source"         : "chosun",
-   "section"        : "BUSINESS",
-   "published_at"   : "Thu, 06 Nov 2025 15:47:00 GMT",
-   "fetched_at"     : "2025-11-07T06:01:28.585923+09:00",
-   "content"        : "마스가 등 대미 투자 후속 논의 이재명 대통령이 오는 10일 이재용 삼성전자 회장, 최태원 ...",
-   "content_length" : 1423},
-]
-```
-
-### F: LLM Output | Market & Index Overview
-**S3 Path:**  
-`s3://swpp-12-bucket/llm-output/market-index-overview/year={YYYY}/month={MM}/{date}.json`
-
-**Description:**  
-시장전반, KOSPI 지수, KOSDAQ 지수에 대한 LLM의 설명
-
-**Schedule**  
-매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
-
-**Example (json)**
-```json
-{
-    "asof_date": "2025-11-06",
-    "kospi": {
-        "market": "KOSPI",
-        "label": "상승",
-        "confidence": 0.78,
-        "summary": "RSI가 상승권에 머물고 강한 상승 모멘텀이 유지되며 추세 우위가 이어지고 있습니다. 다만 최근 급등 이후 당일 변동폭이 커지고 ..."
-    },
-    "kosdaq": {
-        "market": "KOSDAQ",
-        "label": "상승",
-        "confidence": 0.72,
-        "summary": "RSI가 상승권을 유지하고 모멘텀이 플러스를 유지하며 완만한 상방 흐름이 이어지고 있습니다. 코스피 대비 탄력은 약하지만 추세 훼손 ..."
-    },
-    "basic_overview": "코스피와 코스닥 모두 RSI가 상승권에 있고 모멘텀이 플러스로 전환되며 위험선호가 회복되는 국면입니다. 다만 양 시장 모두 단기 변동성이 확대 ...",
-    "news_overview": "언론에서는 외국인 매도와 대형주 약세로 상승폭이 제한되고 장중 약세 전환 가능성이 언급되는 등 수급 불확실성을 지적하고 있습니다. 동시에 미국 기술주 ..."
-}
-```
-
-### G: LLM Output | Company Overview
-**S3 Path:**  
-`s3://swpp-12-bucket/llm-output/company-overview/year={YYYY}/month={MM}/{date}.json`
-
-**Description:**  
-KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
-
-**Schedule**  
-매 첫 거래일 아침 장 시작 전 오전 8시 이전 보장
-
-**Example (dict | key: ticker(str), value: json)**
-```json
-{
-    "asof_date": "2025-11-06",
-    "fundamental_analysis": "현재 PER은 약 20배, PBR은 약 1.7배로 2021 고점 대비 부담은 낮지만 역사 평균 대비로는 중립~약간 높은 ...",
-    "technical_analysis": "장기적으로 2025년 7~10월 상승 추세가 뚜렷해지며 고점 갱신 이후 추세 우위를 유지했습니다. 단기적으로 ...",
-    "label": "중립",
-    "confidence": 0.68,
-    "summary": "코스피는 상승 추세를 유지하나 변동성 확대 국면으로 신중한 낙관이 요구됩니다. 삼성전자는 외국인 매도와 ...",
-    "news": [
-        "코스피, 외국인 매도에 상승폭 제한…삼성전자 10만원선 무너져 - industrynews.co.kr",
-        "국민연금, 국내주식 매수 한도 꽉 찼다…증시 '초긴장' - 한국경제",
-        "엔비디아가 공급하는 GPU 26만장, AI 데이터센터 5개 규모 - 조선일보",
-        "뉴욕증시 'AI거품' 우려 떨치고 반등…나스닥 0.7%↑(종합) - 연합뉴스"
-    ]
-}
-```
 
 # 3. Testing
 
