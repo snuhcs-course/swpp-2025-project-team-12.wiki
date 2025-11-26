@@ -100,47 +100,38 @@ Ver 2.2 (latest)
 
 ## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
-<img width="1280" height="720" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (2)" src="https://github.com/user-attachments/assets/3a829152-9ce7-4518-96d4-d99ea021d4cd" />
+<img style="width: 100px; height: auto;" alt="Data Flow Diagram Whiteboard in Dark Yellow Light Yellow Black Monochromatic Style (3)" src="https://github.com/user-attachments/assets/c9ede07d-53f9-4d15-9da6-f9e887a209df" />
+
 
 1. **Start App**  
-   - If a **valid refresh token** exists → move directly to **Home (List of Stock Recommendations)**.  
+   - If a **valid refresh token** exists → move directly to **Home (List of Stock Analysis)**.  
    - If the token is **invalid or absent** → go to **Sign in / up menu**.
 
 2. **Sign in / up menu**  
    - User can choose either **Sign in** or **Sign up**.  
-   - After successful login → move to **Home**.  
-   - After successful sign-up → proceed to **Set Interests** → **Set Investment Style**, then move to **Home**.
+   - After successful login/sign-up → move to **Home**.
 
 3. **Home (List of Stock Recommendations)**  
-   - Displays daily personalized recommendations.  
-   - Navigation bar allows transitions to:  
-     - **Recommendation History**  
+   - Displays daily stock analyses
+   - Navigation bar allows transitions to:
      - **Index Information (KOSPI / KOSDAQ)**  
      - **My Profile**  
-   - Selecting a stock item → opens **Stock Recommendation (Detail)** page.  
-   - “No data” → triggers fallback screen (“No recommendation today”).
+   - Selecting a stock item → opens **Stock Detail** page.
 
 4. **Stock Recommendation (Detail)**  
    - Shows reasoning, related news, and financial information.  
    - **Return button** → back to **Home**.
 
-5. **Recommendation History**  
-   - Displays previous recommendation lists with corresponding dates.  
-   - Selecting a past item → opens its detail page.  
-   - **Return button** → back to **Home**.
-
 6. **My Profile**  
    - Allows access to:  
-     - **Edit Profile** (→ **Change Password**)  
-     - **Re-select Interests**  
-     - **Select Investment Style**  
-     - **Settings** (→ **Set Notifications**)  
+     - **Change Username**
+     - **Change Password**
+     - **withdraw**
    - **Logout** → return to **Sign in / up menu**.
 
 7. **Failure and Exceptional Cases**  
    - **Invalid token** → redirected to **Sign in / up menu**.  
-   - **Network timeout or API failure** → show error popup with “Retry” option.  
-   - **Empty data** → show “No recommendation today” fallback screen.  
+   - **Network timeout or API failure** → show error toast with “Retry” option.
    - **LLM reasoning unavailable** → display cached data with a “Partial Analysis” notice.
 
 ## 7.2 views
