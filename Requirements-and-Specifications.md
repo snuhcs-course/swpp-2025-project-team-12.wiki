@@ -94,9 +94,8 @@ Ver 1 (Concept: Ocean Blue)
 * Background: #EEF2F3 <br>
 * Text: Black #000000, Red #F40000, Blue #0019F4 <br>
 
-Ver 2.2 (latest)
-<img width="5156" alt="Slice 1" src="https://github.com/user-attachments/assets/14a5a67d-5f48-4172-8614-3f254b7fe1b2" />
-
+Ver 2.2 (latest)  
+<img width="549" height="817" alt="image" src="https://github.com/user-attachments/assets/473f55d7-03c3-4e83-af81-f08d3d87c111" />
 
 ## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
