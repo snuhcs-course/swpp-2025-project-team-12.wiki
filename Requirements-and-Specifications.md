@@ -254,18 +254,14 @@ The screen flow of Daily Insight proceeds as follows:
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/9bb61ae5-01bb-45fc-8a1a-3c59313340e8" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/462f9079-48ad-4e33-8f53-c3fb1b472a42" />
 
-- Displays user information and preferences.  
+- Displays user information.  
 - Allows:  
-  - **Edit Profile → Change Password**  
-  - **Re-select Interests**  
-  - **Select Investment Style**  
-  - **Settings → Set Notifications**  
+  - **Change Name**  
+  - **Change Password**  
+  - **Withdraw** (account deletion)  
   - **Logout**
-  - Manage daily notification options and account preferences.  
-  - Delete account → confirmation popup before execution.
 
 **Failure Case Handling**
 - Save failure (PROFILE_SAVE_FAIL) → Roll back unsaved changes and show error banner.  
 - Permission or session error → Prompt user to re-login via toast message and link.
-- Notification permission denied → Show system settings link for enabling notifications.  
-- Account deletion failure → Display “Deletion failed, please try again later” message and offer Retry or Contact Support options.
+- Account deletion failure → Display "Deletion failed, please try again later" message and offer Retry or Contact Support options.
