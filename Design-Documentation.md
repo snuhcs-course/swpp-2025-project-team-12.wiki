@@ -844,5 +844,89 @@ exclude_lines =
 
 ## 3.3 Android Testing Results
 
+Overall Coverage: **9.9%** (Line), **12.7%** (Instruction)
+- Coverage measured from Unit Tests only (JaCoCo)
+
+### 3.3.1 Test Statistics
+
+- **Total Test Files**: 36 files
+  - Unit Tests: 32 files
+  - Instrumented Tests: 4 files
+- **Test Execution**: Gradle `testDebugUnitTest`
+- **Coverage Tool**: JaCoCo
+- **Generated**: 2025-11-19
+
+### 3.3.2 Test File Organization
+
+#### Unit Tests (32 files)
+
+| Layer | Module | Test Files |
+|-------|--------|------------|
+| **ViewModel** | ui/marketindex | MarketIndexViewModelTest, StockIndexDetailViewModelTest |
+| | ui/detail | StockDetailViewModelTest |
+| | ui/stock | StockViewModelTest |
+| | ui/sign | SignInTest, PortfolioViewModelTest |
+| | ui/profile | StockViewModelTest |
+| | ui/userinfo | FavoriteListViewModelTest |
+| **UI Common** | ui/common | LoadResultTest |
+| | ui/common/chart | ChartHelperTest |
+| | ui/stock | StockRowsTest |
+| **Model** | model | TagTest, StockTest, TagEnumTest, StyleTest, ApiModelsTest, StyleEnumTest, PricePointTest |
+| **Data/DTO** | data/dto | StockItemDtoTest, AuthDtoTest, StockDetailDtoTest, ApiResponseTest, RemainingDtoTest, RecommendationDtoTest, UserProfileDtoTest, HealthResponseTest |
+| **Data** | data | RemoteRepositoryTest, DefaultRepositoryTest |
+| | data/database | CachedHistory |
+| | data/mapper | PriceMapperTest |
+| **Utils** | utils | DimensionExtensionsTest |
+
+#### Instrumented Tests (4 files)
+
+| Module | Test File |
+|--------|-----------|
+| ui/marketindex | MarketIndexFragmentTest |
+| ui/start | StartTest |
+| ui/sign | SignInTest |
+| (root) | ExampleInstrumentedTest |
+
+### 3.3.3 Coverage by Package
+
+| Package | Class % | Method % | Line % | Instruction % | Status |
+|---------|---------|----------|--------|---------------|--------|
+| data.model | 100% | 100% | 100% | 100% | PASS |
+| model | 100% | 81.8% | 96.4% | 100% | PASS |
+| utils | 100% | 100% | 100% | 100% | PASS |
+| data.dto | 97.2% | 92.1% | 98% | 90.8% | PASS |
+| ui.common | 71.4% | 55.6% | 21.7% | 14.9% | PARTIAL |
+| ui.stock | 28.6% | 23.1% | 33.1% | 40.1% | PARTIAL |
+| ui.sign | 9.1% | 11.5% | 13.3% | 11.6% | LOW |
+| ui.detail | 16% | 7.2% | 8.6% | 9.2% | LOW |
+| data | 6.7% | 16.1% | 8.6% | 11.9% | LOW |
+| data.network | 0% | 0% | 0% | 0% | NONE |
+| data.repository | 0% | 0% | 0% | 0% | NONE |
+| databinding | 0% | 0% | 0% | 0% | EXCLUDED |
+| di | 0% | 0% | 0% | 0% | EXCLUDED |
+
+### 3.3.4 Coverage Analysis
+
+**Well-Tested Modules (90%+ Line Coverage)**
+- `data.dto`: DTO classes with serialization/deserialization tests
+- `data.model`: Domain model classes
+- `model`: Business logic models
+- `utils`: Utility functions
+
+**Partially Tested Modules (10-50%)**
+- `ui.stock`: Stock list UI components
+- `ui.common`: Shared UI utilities
+- `ui.sign`: Sign in/up screens
+
+**Excluded from Coverage**
+- `databinding`: Auto-generated binding classes
+- `di`: Dependency injection modules (Hilt/Dagger generated code)
+
+### 3.3.5 Notes
+
+- Instrumented tests (4 files) are not included in JaCoCo coverage report
+- Model/DTO layers meet 90%+ coverage target
+- UI/Network layers coverage is lower due to difficulty in mocking Android framework dependencies
+
 <img width="1512" height="709" alt="image" src="https://github.com/user-attachments/assets/3d745867-da73-49fa-934c-40219f798a1a" />
 
