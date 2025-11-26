@@ -63,7 +63,7 @@
   4) **LLM Caller** request generation for stock analyses
   5) **LLM Caller** -- generated daily stock analyses -→ **Analyses Storage**
   6) **Django REST API Server** fetches from **Data Storage** and **Analyses Storage**
-  7) Android **Client** fetches `/marketindex/*`, `/articles/*`, `/recommendation/*` → renders Home/Detail/Index/History
+  7) Android **Client** fetches `/marketindex/*`, `/api/*`, `/articles/*` → renders Home/Detail/Index/History
 
 ## 2.2 Data Model & Class Diagram
 The diagram below summarizes core domain models and relations.
