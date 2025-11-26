@@ -111,16 +111,19 @@ The screen flow of Daily Insight proceeds as follows:
    - User can choose either **Sign in** or **Sign up**.  
    - After successful login/sign-up → move to **Home**.
 
-3. **Home (List of Stock Recommendations)**  
+3. **Home (List of Stock Analysis)**  
    - Displays daily stock analyses
    - Navigation bar allows transitions to:
      - **Index Information (KOSPI / KOSDAQ)**  
      - **My Profile**  
    - Selecting a stock item → opens **Stock Detail** page.
 
-4. **Stock Recommendation (Detail)**  
+4. **Stock Detail**  
    - Shows reasoning, related news, and financial information.  
    - **Return button** → back to **Home**.
+
+5. **Index Information**
+   - Shows the market index of KOSPI/KOSDAQ and analyses of those
 
 6. **My Profile**  
    - Allows access to:  
