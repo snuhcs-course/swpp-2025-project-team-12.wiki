@@ -80,19 +80,19 @@ To define what makes a “good” summarization in Daily Insight (tag-based):
 * Wireframe (Figma, ver2.1, 2025-10-6)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=362-1957&p=f&t=mFJqcjNtjxRn3osW-0
 * Wireframe (Figma, ver1, 2025-09-30)<br>https://www.figma.com/design/qR5HAbPgTrb86ZF6VRYrDv/Daily-Insight?node-id=0-1&t=lYIyDc2YpFwKbLIk-1
 ### 7.1.1 Color Palette 
-Ver 2 (Concept: Modern Black & White)
-* Primary: #2C2C2C Light Black <br>
-* Secondary: #000000 Black <br>
-* Tertiary: #F5F5F5 Grey <br>
-* Background: #FFFFFF White <br>
-* Text: Black #000000, Red #E0144C, Blue #2563EB <br>
-
 Ver 1 (Concept: Ocean Blue)
 * Primary: #50CAFF <br>
 * Secondary: #5DE7FF <br>
 * Tertiary: #93FFFF <br>
 * Background: #EEF2F3 <br>
 * Text: Black #000000, Red #F40000, Blue #0019F4 <br>
+
+Ver 2 (Concept: Modern Black & White)
+* Primary: #2C2C2C Light Black <br>
+* Secondary: #000000 Black <br>
+* Tertiary: #F5F5F5 Grey <br>
+* Background: #FFFFFF White <br>
+* Text: Black #000000, Red #E0144C, Blue #2563EB <br>
 
 Ver 2.2 (latest)  
 <img width="549" height="817" alt="image" src="https://github.com/user-attachments/assets/473f55d7-03c3-4e83-af81-f08d3d87c111" />
@@ -126,7 +126,7 @@ The screen flow of Daily Insight proceeds as follows:
 
 6. **My Profile**  
    - Allows access to:  
-     - **Change Username**
+     - **Change Name**
      - **Change Password**
      - **withdraw**
    - **Logout** → return to **Sign in / up menu**.
