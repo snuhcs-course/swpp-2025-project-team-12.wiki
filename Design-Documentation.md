@@ -10,7 +10,7 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 Overview (2025-11-16 ver)
-![system_architecture_diagram](https://github.com/user-attachments/assets/d6e29c11-8645-4472-9243-d66cc923008e)
+<img width="1247" height="1001" alt="Client (1)" src="https://github.com/user-attachments/assets/f6d98510-b8b0-4d8f-9bf9-1237cbef0241" />
 
 ### 2.1.2 Components & Data Flow
 
