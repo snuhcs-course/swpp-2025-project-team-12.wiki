@@ -235,12 +235,12 @@ The screen flow of Daily Insight proceeds as follows:
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/738672d5-56ab-4dc9-b8d2-a802af6a3912" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/b5126d11-2a11-44db-a043-fd27edde899d" />
 
-- Displays user information.  
-- Allows:  
-  - **Change Name**  
-  - **Change Password**    
-  - **Logout**  
-  - **Withdraw** (account deletion)  
+- Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
+- Each index shows:
+  - Current index value  
+  - Daily change (absolute and percentage)  
+  - Short textual summary  
+- Tapping each index area opens a **detailed chart view** for that market.  
 
 **Failure Case Handling**
 - Delayed data (INDEX_DELAY) → Display badge “Data may not be real-time.”  
@@ -248,7 +248,7 @@ The screen flow of Daily Insight proceeds as follows:
 
 ---
 
-### 7.2.8 My Profile & Settings (Not Implemented yet)
+### 7.2.8 My Profile
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/3ad6de38-0c83-434b-bb2f-149368e57aa4" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/a3646823-a85f-488f-b63f-0772608840df" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/9bb61ae5-01bb-45fc-8a1a-3c59313340e8" />
@@ -269,4 +269,3 @@ The screen flow of Daily Insight proceeds as follows:
 - Permission or session error → Prompt user to re-login via toast message and link.
 - Notification permission denied → Show system settings link for enabling notifications.  
 - Account deletion failure → Display “Deletion failed, please try again later” message and offer Retry or Contact Support options.
-
