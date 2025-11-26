@@ -186,6 +186,50 @@ conviction (0.0-1.0), score, score_breakdown (JSON)
 Cascade delete when batch is removed
 Unique constraints on (batch, rank) and (batch, ticker)
 
+### 2.2.3 S3
+
+```
+swpp-12-bucket/
+├── company-profile/
+│   └── year={YYYY}/
+│       └── month={MM}/
+│           └── market={kospi|kosdaq}/
+│               └── {date}.parquet          # A. Company Profile
+│
+├── stock-indices/
+│   └── year={YYYY}/
+│       └── month={MM}/
+│           └── day={DD}/
+│               └── {KOSPI|KOSDAQ}.json     # B. Stock Indices
+│
+├── price-financial-info/
+│   └── year={YYYY}/
+│       └── month={MM}/
+│           └── market={kospi|kosdaq}/
+│               └── {date}.parquet          # C. Price & Financial Info
+│
+├── price-financial-info-instant/
+│   └── instant_since_2020.parquet          # D. Instant Price & Financial Info
+│
+├── news-articles/
+│   └── year={YYYY}/
+│       └── month={MM}/
+│           └── day={DD}/
+│               └── multi_section_top100.json   # E. News Articles
+│
+├── llm-output/
+│   ├── market-index-overview/
+│   │   └── year={YYYY}/
+│   │       └── month={MM}/
+│   │           └── {date}.json             # F. LLM Market/Index Overview
+│   │
+│   └── company-overview/
+│       └── year={YYYY}/
+│           └── month={MM}/
+│               └── {date}.json             # G. LLM Company Overview
+
+```
+
 # 2.3 Implementation Details
 
 This section describes the backend implementation details, including key API endpoints, data formats, and crawling schedules.
