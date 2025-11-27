@@ -1,4 +1,8 @@
 # Date: 2025-11-26
+## Chanwoo Kim
+- ✅ Yesterday: Work on Android Class Diagrams
+- 🔧 Today: Work on User Stories
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: adapt black formatter MnA_BE/apps
 - 🔧 Today: repair BE schema diagram
