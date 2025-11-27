@@ -49,9 +49,9 @@ As an investor, I want to read fundamental, technical, and news-based analysis e
 **Given** the user is interested in a particular stock, **When** the user selects that stock from the summaries list **Then** the app should display fundamental analysis, technical analysis, and related news of that stock.
 
 ### 5.1.4 Detailed Stock Information
-* User Story
+* User Story  
 As an investor, I want to view stock information and corporate information, so that it can aid in my understanding of the state of the stock while reading the analysis of that stock.
-* Acceptance Criteria
+* Acceptance Criteria  
 **Given** the user is interested in a particular stock, **When** the user selects a particular stock, **Then** the app displays the stock's ticker, current price, price change amount/percent, graph of price change, corporate overview, size, value, profitability, and dividends.
 
 ### 5.1.5 Stocks Watchlist
@@ -64,7 +64,7 @@ As an investor, I want to modify my stock interests, so that I can filter the su
 ### 5.1.6 Filtering the Stock Analysis Summaries List
 * User Story  
 As an investor, I want to filter the stock analysis summaries list, so that I can view only the stocks that match my current focus
-* Acceptance Criteria
+* Acceptance Criteria  
 **When** the user filters by the "industry" filter or the "size" filter, **Then** the app filters the summaries list appropriately.
 
 ### 5.1.7 Guest Access
