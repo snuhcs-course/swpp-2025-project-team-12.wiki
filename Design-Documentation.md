@@ -71,29 +71,57 @@
 
 ![514875415-486af545-65e7-4b15-98bc-bd00389683e2](https://github.com/user-attachments/assets/7a45613d-b808-451b-9b7f-faea488bdf62)
 
-Layer 1: UI Layer  
-├── Activities (MainActivity, SplashActivity, SignInActivity, SignUpActivity, etc.)  
-├── Fragments (StockFragment, StockDetailFragment, MarketIndexFragment, etc.)  
-├── Adapters (StockAdapter, etc.)  
-└── Chart Components (ChartViewController, ChartHelper)  
+Layer 1: Model Layer
 
-Layer 2: ViewModel Layer (Presentation Logic)  
-├── ViewModels (StockViewModel, StockDetailViewModel, MarketIndexViewModel, etc.)  
-├── ViewModelFactories  
-└── LoadResult<T> sealed class  
+* Enums: Tag (stock sectors), Style (investment style), PasswordState (validation states)
 
-Layer 3: Repository Layer (Data Coordination)  
-├── Repository interface  
-├── RemoteRepository, RemoteStockRepository  
-└── MarketIndexRepository  
+Layer 2: Data Transfer Objects (DTO)
 
-Layer 4: Data Sources  
-├── Network: ApiService, RetrofitInstance, ProxyCookieJar, MyCookieJar  
-└── Local: AppDatabase, DAOs, Entities, DataStore  
+* RecommendationDto - stock recommendation data
+* StockDetailDto - detailed stock information
+* StockIndexData - market index data
 
-Layer 5: Model Layer  
-├── DTOs (RecommendationDto, StockDetailDto, StockIndexData, etc.)  
-└── Domain Models (Tag enum, Style enum, PasswordState enum)  
+Layer 3: Database Layer (Room)
+
+* AppDatabase - Room database with DAO accessors
+* BriefingDao - data access for briefing cards
+* Entities: BriefingCardCache, CachedHistory
+
+Layer 4: Network Layer
+
+* ApiService - REST API interface (getBriefingList, getStockOverview, getStockReport, etc.)
+* RetrofitInstance - HTTP client singleton with cookie management
+* ProxyCookieJar - session/cookie persistence
+
+Layer 5: Repository Layer
+
+* Repository interface - data operation contracts
+* RemoteRepository - coordinates ApiService and DAOs
+* MarketIndexRepository - market index data operations
+
+Layer 6: ViewModel Layer
+
+* StockViewModel, StockDetailViewModel - stock-related presentation logic
+* MarketIndexViewModel, StockIndexDetailViewModel - index-related presentation logic
+* PortfolioViewModel, ProfileViewModel - user portfolio and profile logic
+* LoadResult - sealed class for async state (Loading, Success, Empty, Error)
+* ViewModelFactories - factory classes for ViewModel instantiation
+
+Layer 7: UI Layer - Fragments
+
+* StockFragment - stock recommendations display
+* StockDetailFragment - individual stock details with charts
+* MarketIndexFragment - KOSPI/KOSDAQ indices
+* StockIndexDetailFragment - historical index analysis
+* ProfileFragment - user profile and settings
+* ChartViewController - MPAndroidChart integration
+
+Layer 8: UI Layer - Activities
+
+* MainActivity - primary navigation coordinator
+* SplashActivity - app launch and cookie validation
+* SignInActivity, SignUpActivity - authentication
+* SetPortfolioActivity - portfolio configuration
 
 ### 2.2.2 Backend
 
