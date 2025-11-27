@@ -71,29 +71,29 @@
 
 ![514875415-486af545-65e7-4b15-98bc-bd00389683e2](https://github.com/user-attachments/assets/7a45613d-b808-451b-9b7f-faea488bdf62)
 
-Layer 1: UI Layer
-├── Activities (MainActivity, SplashActivity, SignInActivity, SignUpActivity, etc.)
-├── Fragments (StockFragment, StockDetailFragment, MarketIndexFragment, etc.)
-├── Adapters (StockAdapter, etc.)
-└── Chart Components (ChartViewController, ChartHelper)
+Layer 1: UI Layer  
+├── Activities (MainActivity, SplashActivity, SignInActivity, SignUpActivity, etc.)  
+├── Fragments (StockFragment, StockDetailFragment, MarketIndexFragment, etc.)  
+├── Adapters (StockAdapter, etc.)  
+└── Chart Components (ChartViewController, ChartHelper)  
 
-Layer 2: ViewModel Layer (Presentation Logic)
-├── ViewModels (StockViewModel, StockDetailViewModel, MarketIndexViewModel, etc.)
-├── ViewModelFactories
-└── LoadResult<T> sealed class
+Layer 2: ViewModel Layer (Presentation Logic)  
+├── ViewModels (StockViewModel, StockDetailViewModel, MarketIndexViewModel, etc.)  
+├── ViewModelFactories  
+└── LoadResult<T> sealed class  
 
-Layer 3: Repository Layer (Data Coordination)
-├── Repository interface
-├── RemoteRepository, RemoteStockRepository
-└── MarketIndexRepository
+Layer 3: Repository Layer (Data Coordination)  
+├── Repository interface  
+├── RemoteRepository, RemoteStockRepository  
+└── MarketIndexRepository  
 
-Layer 4: Data Sources
-├── Network: ApiService, RetrofitInstance, ProxyCookieJar, MyCookieJar
-└── Local: AppDatabase, DAOs, Entities, DataStore
+Layer 4: Data Sources  
+├── Network: ApiService, RetrofitInstance, ProxyCookieJar, MyCookieJar  
+└── Local: AppDatabase, DAOs, Entities, DataStore  
 
-Layer 5: Model Layer
-├── DTOs (RecommendationDto, StockDetailDto, StockIndexData, etc.)
-└── Domain Models (Tag enum, Style enum, PasswordState enum)
+Layer 5: Model Layer  
+├── DTOs (RecommendationDto, StockDetailDto, StockIndexData, etc.)  
+└── Domain Models (Tag enum, Style enum, PasswordState enum)  
 
 ### 2.2.2 Backend
 
