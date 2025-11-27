@@ -155,6 +155,7 @@ The screen flow of Daily Insight proceeds as follows:
 
 ### 7.2.2 Sign in / up Menu
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/e764132c-aaee-4651-aa03-dd111fe5bb97" />
+![image](https://github.com/user-attachments/assets/6743bcc0-b167-44af-a67e-3954cb59a8d2)
 
 * User selects **Sign in** or **Sign up**.  
 * Provides quick access for guest mode in future extension.
