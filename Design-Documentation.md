@@ -66,66 +66,34 @@
   7) Android **Client** fetches `/marketindex/*`, `/api/*`, `/articles/*` → renders Home/Detail/Index/History
 
 ## 2.2 Data Model & Class Diagram
-The diagram below summarizes core domain models and relations.
 
 ### 2.2.1 Android
 
 ![514875415-486af545-65e7-4b15-98bc-bd00389683e2](https://github.com/user-attachments/assets/7a45613d-b808-451b-9b7f-faea488bdf62)
 
-**Layer 1: Activities (Application Entry Points)**
+Layer 1: UI Layer
+├── Activities (MainActivity, SplashActivity, SignInActivity, SignUpActivity, etc.)
+├── Fragments (StockFragment, StockDetailFragment, MarketIndexFragment, etc.)
+├── Adapters (StockAdapter, etc.)
+└── Chart Components (ChartViewController, ChartHelper)
 
-Main Activity - primary navigation coordinator
-Authentication activities (SignIn, SignUp)
-Profile setup activities (SetInterest, SetStyle, SetPortfolio)
-User management activities (FavoriteList, ChangeName, ChangePassword, Withdraw)
-Start flow activities (Splash, Start)
+Layer 2: ViewModel Layer (Presentation Logic)
+├── ViewModels (StockViewModel, StockDetailViewModel, MarketIndexViewModel, etc.)
+├── ViewModelFactories
+└── LoadResult<T> sealed class
 
-**Layer 2: Fragments (UI Layer)**
+Layer 3: Repository Layer (Data Coordination)
+├── Repository interface
+├── RemoteRepository, RemoteStockRepository
+└── MarketIndexRepository
 
-StockFragment - stock recommendations display
-StockDetailFragment - individual stock details with charts
-MarketIndexFragment - KOSPI/KOSDAQ indices
-StockIndexDetailFragment - historical index analysis
-ProfileFragment - user profile and settings
+Layer 4: Data Sources
+├── Network: ApiService, RetrofitInstance, ProxyCookieJar, MyCookieJar
+└── Local: AppDatabase, DAOs, Entities, DataStore
 
-**Layer 3: ViewModels (Presentation Logic)**
-
-StockViewModel, StockDetailViewModel
-MarketIndexViewModel, StockIndexDetailViewModel
-ProfileViewModel, PortfolioViewModel, FavoriteListViewModel
-
-**Layer 4: Data Layer (Repositories)**
-
-Repository interfaces and implementations
-RemoteRepository, RemoteStockRepository
-MarketIndexRepository, MockRepository
-
-**Layer 5: Network Layer**
-
-RetrofitInstance - HTTP client configuration
-ApiService - REST API endpoints
-MyCookieJar - session management
-
-**Layer 6: Database and Cache**
-
-AppDatabase (Room)
-Cache entities and DAOs
-Type converters
-DataStore for preferences
-
-**Layer 7: Data Models**
-
-Authentication DTOs
-Stock and Market DTOs
-Response wrappers
-Domain models
-
-**Layer 8: UI Components and Utilities**
-
-Chart components (MPAndroidChart integration)
-RecyclerView adapters
-Common utilities and formatters
-ServiceLocator for dependency injection
+Layer 5: Model Layer
+├── DTOs (RecommendationDto, StockDetailDto, StockIndexData, etc.)
+└── Domain Models (Tag enum, Style enum, PasswordState enum)
 
 ### 2.2.2 Backend
 
