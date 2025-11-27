@@ -1,3 +1,22 @@
+# 2025.11.27
+
+## Find Bugs 
+- name change update
+- login / logout flow issue
+- is instant data reloaded?
+
+## about UAT
+- need to fix date for test
+- and have to be able to test change of date
+
+# 2025.11.20
+
+## result of TA meeting
+- we need challenge and solution
+- update documents (bad readability...)
+- repair User story
+- fill UAT table
+
 # 2025.11.13
 
 ## latency Discussion
