@@ -141,7 +141,8 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.1 Splash / Start App
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/ff933ea3-2438-41e5-9dfd-b7ef5259daae" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/b5d9162d-82fb-4b63-b772-6b15f3cc7973" />
+
 
 * Automatically checks refresh token validity.  
 * If valid → moves to **Home**.  
@@ -154,9 +155,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.2 Sign in / up Menu
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/e764132c-aaee-4651-aa03-dd111fe5bb97" />
-
-![image](https://github.com/user-attachments/assets/c55f06fe-6eb8-4236-aeee-b76decc99e80)
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/c2281237-1c6d-4fcb-a184-c5cc32a53765" />
 
 * User selects **Sign in** or **Sign up**.  
 * Provides quick access for guest mode in future extension.
@@ -168,7 +167,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.3 Sign in
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/5b9b9127-db5d-4020-a4fe-29ed1bd43893" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/e58901a3-9d8d-49f8-bce8-0b43eb28b703" />
 
 - Input ID and password to log in.  
 - On success → move to **Home**.
@@ -181,7 +180,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.4 Sign up
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/78d9d3d1-9a5a-45ac-a168-d124b3632300" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/7d138e56-d6d8-48c1-8b5e-0e0c5cb2c09b" />
 
 - Create account (ID + password)  
 - On completion → move to **Home**.
@@ -194,7 +193,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.5 Home
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/01e0a443-1f67-4375-a4df-d12a615f6e7d" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/fbea60df-f219-4133-ae0e-1e78c9e76f4e" />
 
 - Default landing page after login.  
 - Displays daily stock analysis.  
@@ -210,7 +209,7 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.6 Stock Detail
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/2aa3e3ce-863f-4ceb-9709-9d0279cef941" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/e0397f4f-1e10-4971-8de7-5c251f21b86f" />
 
 - Displays detailed information for a selected stock.  
 - The view contains multiple sections:  
@@ -234,8 +233,8 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.7 Index Information (KOSPI / KOSDAQ)
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/738672d5-56ab-4dc9-b8d2-a802af6a3912" />
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/b5126d11-2a11-44db-a043-fd27edde899d" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/84196ae2-a0db-4c4e-b998-9934096c0ef9" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/ea8b8a2e-b096-4d9c-be4b-bee18a7a419b" />
 
 - Displays **KOSPI** and **KOSDAQ** indices together on a single screen.  
 - Each index shows:
@@ -251,10 +250,10 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.8 My Profile
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/3ad6de38-0c83-434b-bb2f-149368e57aa4" />
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/a3646823-a85f-488f-b63f-0772608840df" />
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/9bb61ae5-01bb-45fc-8a1a-3c59313340e8" />
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/462f9079-48ad-4e33-8f53-c3fb1b472a42" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/15c11f98-9ddf-4aaa-8d77-d097ec68eb2e" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/bddbaedd-4a7a-40e1-be16-c4784d83046b" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/ad41c435-23cc-4581-b31f-6572aa03d354" />
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/36c22429-b3b4-4be0-88ca-c9437e55d86c" />
 
 - Displays user information.  
 - Allows:  
