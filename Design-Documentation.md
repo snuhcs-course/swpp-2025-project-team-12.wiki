@@ -70,7 +70,7 @@ The diagram below summarizes core domain models and relations.
 
 ### 2.2.1 Android
 
-![android_class_diagram](https://github.com/user-attachments/assets/486af545-65e7-4b15-98bc-bd00389683e2)
+![svgviewer-output (1)](https://github.com/user-attachments/assets/7c774339-9f9e-4b59-b746-f64be483747f)
 
 **Layer 1: Activities (Application Entry Points)**
 
