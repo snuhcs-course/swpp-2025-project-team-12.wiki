@@ -30,39 +30,48 @@ Daily Insight resolves these issues by unifying comprehensive daily stock report
 
 # 5. Functional Requirements
 ## 5.1 User Stories
-### 5.1.1 Beginner Guidance
+### 5.1.1 Summaries of Stock Analysis
 * User Story  
-As a beginner investor, I want to receive light summarizations for entry-level stocks, so that I can lower the barrier to start investing.
+As an investor, I want to read summaries for the analysis of all stocks enlisted in the Korean Stock Market, with the analysis consisting of fundamental, technical, and news-based analysis, so that I can choose which stock I want to read the analysis of, in depth.
 * Acceptance Criteria  
-**Given** that the user is new and has not set preferences, **when** the user opens the app in the morning, **then** the system should display a small set of basic summarizations with short guidance messages.
+**Given** The user did not apply any list filters, **When** the user opens the first tab, **Then** the app should display a list of summaries, ordered by market cap size.
 
-### 5.1.2 Market Research Assistance
+### 5.1.2 Summaries of Market Analysis
 * User Story  
-As a market researcher, I want to receive stock info summarization based on daily issues, so that I can save significant time compared to reading countless articles myself.
+As an investor, I want to read summaries for the analysis of the whole Korean Stock Market, so that I can minimize the effort of searching for the info myself.
 * Acceptance Criteria  
-**Given** that the system has collected daily market news and financial data, **when** the user opens the app in the morning, **then** the app should display summarizations that reflect the analyzed issues.
+**When** the user opens the second tab, **Then** the system should display 3 types of korean market analysis summaries, ordered as: General, KOSPI, KOSDAQ.
 
-### 5.1.3 Detailed Explanations
+### 5.1.3 Detailed Stock Analysis
 * User Story  
-As a proactive investor, I want to understand the detailed reasoning behind each summarization, so that I can trust the AI’s decision and evaluate it myself.
+As an investor, I want to read fundamental, technical, and news-based analysis each stock, so that I can get a deeper understanding of the state of the stock.
 * Acceptance Criteria  
-**Given** that the user selects a stock from the recommendation list, **when** the user navigates to the detail page, **then** the app should display financial information and AI reasoning citing news and data sources.
-**Given** that reasoning is unavailable, **when** the user navigates to the detail page, **then** the system should display a fallback message such as “Detailed analysis is not available today.”
+**Given** the user is interested in a particular stock, **When** the user selects that stock from the summaries list **Then** the app should display fundamental analysis, technical analysis, and related news of that stock.
 
-### 5.1.4 Interest Update
+### 5.1.4 Detailed Stock Information
+* User Story
+As an investor, I want to view stock information and corporate information, so that it can aid in my understanding of the state of the stock while reading the analysis of that stock.
+* Acceptance Criteria
+**Given** the user is interested in a particular stock, **When** the user selects a particular stock, **Then** the app displays the stock's ticker, current price, price change amount/percent, graph of price change, corporate overview, size, value, profitability, and dividends.
+
+### 5.1.5 Stocks Watchlist
 * User Story  
-As a flexible investor, I want to modify my investment interests frequently, so that I can receive updated personalized summarizations that match my current focus.
+As an investor, I want to modify my stock interests, so that I can filter the summaries list to show only the stocks that match my current focus.
 * Acceptance Criteria  
-**Given** that the user is logged in and has already set initial interests, **when** the user updates their interests during the day, **then** the system should save the new preferences immediately but apply them to personalized recommendations starting from the next day’s update.
+**Given** that the user is logged in and has already set interests, **When** the user updates their interests, **Then** the system should save the new preferences immediately.  
+**Given** that the user is logged in and has already set interests, **When** the user clicks the "watchlist" filter in the first tab, **Then** the app filters the summaries list to only show the stocks in the user's watchlist immediately.
 
-### 5.1.5 Guest Access
+### 5.1.6 Filtering the Stock Analysis Summaries List
 * User Story  
-As a casual user who does not want to create an account, I want to access general stock summarizations without logging in, so that I can conveniently check today’s insights without sharing personal information.
-* Acceptance Criteria  
-**Given** that the user is not logged in, **when** the user opens the app in the morning, **then** the system should display general stock recommendations based on daily market analysis without requiring any sign-up or login process.
+As an investor, I want to filter the stock analysis summaries list, so that I can view only the stocks that match my current focus
+* Acceptance Criteria
+**When** the user filters by the "industry" filter or the "size" filter, **Then** the app filters the summaries list appropriately.
 
-## 5.2 Good Summarization Criteria (Revised for Tag-Based Personalization)
-To define what makes a “good” summarization in Daily Insight (tag-based):
+### 5.1.7 Guest Access
+* User Story  
+As a casual user who does not want to create an account, I want to access the app without logging in, so that I can conveniently check today’s insights without sharing personal information.
+* Acceptance Criteria  
+**Given** that the user is not logged in, **When** the user opens the app, **Then** the app should allow the user to opt in to a no-login process.
 
 # 6. Non-functional Requirements:
 | | Requirement    | Description |
