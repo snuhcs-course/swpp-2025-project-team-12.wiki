@@ -1,3 +1,11 @@
+# Date: 2025-11-28
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: LLM Bug fix
+- ⚠️ Blockers: None
+
+# Date: 2025-11-27
+
 # Date: 2025-11-26
 ## Chanwoo Kim
 - ✅ Yesterday: Work on Android Class Diagrams
