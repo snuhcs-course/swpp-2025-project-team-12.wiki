@@ -1,10 +1,24 @@
+# Date: 2025-11-29
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: fix change name
+- ⚠️ Blockers: None
+
 # Date: 2025-11-28
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: LLM Bug fix
 - ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: fix FE thread conflict between datastore and toast
+- 🔧 Today: fix change name
+- ⚠️ Blockers: None
 
 # Date: 2025-11-27
+## Seunghyun Lee
+- ✅ Yesterday: Update design document (system architecture)
+- 🔧 Today: fix FE thread conflict between datastore and toast
+- ⚠️ Blockers: None
 
 # Date: 2025-11-26
 ## Chanwoo Kim
