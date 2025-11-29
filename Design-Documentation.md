@@ -127,8 +127,8 @@ Layer 8: UI Layer - Activities
 
 #### 2.2.2.1 Backend Class Diagram
 
-You can check informations of Viewset and Serializer classes in ~~~:8000/redoc page.
-We didn't add methods of models.
+* You can check informations of Viewset and Serializer classes in ~~~:8000/redoc page.
+* We didn't add methods of models.
 
 ![backend_class_diagram](https://github.com/user-attachments/assets/a3087caf-d357-438f-ab27-9a35805ba68b)
 
@@ -138,7 +138,7 @@ We didn't add methods of models.
 User - authentication and profile management
 
 **Views Layer (API Endpoints):**
-APIView - core operations (health, data reload, stock overview/reports, company list)
+APIView - core operations (health, data reload, stock overview/reports, company list) \\
 User API - authentication (CSRF, login, signup, preferences, portfolio)
 MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
 Articles API - top news articles
