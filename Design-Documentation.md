@@ -127,43 +127,26 @@ Layer 8: UI Layer - Activities
 
 #### 2.2.2.1 Backend Class Diagram
 
+You can check informations of Viewset and Serializer classes in ~~~:8000/redoc page.
+We didn't add methods of models.
+
 ![backend_class_diagram](https://github.com/user-attachments/assets/a3087caf-d357-438f-ab27-9a35805ba68b)
 
-This diagram shows the Django REST Framework backend architecture organized into layers:
 
-**Models Layer (Data/Database):**
+**Models**
 
 User - authentication and profile management
-Style - user preferences and investment strategy
-RecommendationBatch - container for daily stock recommendations
-RecommendationItem - individual stock recommendations
-Enums (TextChoices) for batch levels, audience, regime, and direction
 
 **Views Layer (API Endpoints):**
-
 APIView - core operations (health, data reload, stock overview/reports, company list)
-Recommendations API - today's and historical recommendations
 User API - authentication (CSRF, login, signup, preferences, portfolio)
 MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
 Articles API - top news articles
 
-**Services Layer:**
-
+**Services**
 S3 Services (S3BaseClient, FinanceBucket) - AWS S3 data retrieval
-ArticleService - news article management
-MarketIndexManager - stock index operations
-LLM Services - AI-generated summaries
-InstantDataService - cache management
 
-**Utilities Layer:**
-
-Decorators (@default_error_handler, @require_auth)
-Utility functions (pagination, validation, API helpers)
-Authentication utils (JWT token handling, store)
-Data processing (type conversion, logging, timestamps)
-
-**Crawlers Layer:**
-
+**Crawlers**
 Finance Crawler - stock prices and financial data
 Market Index Crawler - KOSPI/KOSDAQ data
 Articles Crawler - news scraping
