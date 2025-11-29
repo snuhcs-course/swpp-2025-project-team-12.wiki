@@ -134,23 +134,23 @@ Layer 8: UI Layer - Activities
 
 
 **Models**
+* User - authentication and profile management
 
-User - authentication and profile management
-
-**Views Layer (API Endpoints):**
-APIView - core operations (health, data reload, stock overview/reports, company list) \\
-User API - authentication (CSRF, login, signup, preferences, portfolio)
-MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
-Articles API - top news articles
+**Views Layer (API Endpoints)**
+* APIView - core operations (health, data reload, stock overview/reports, company list) \\
+* User API - authentication (CSRF, login, signup, preferences, portfolio)
+* MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
+* Articles API - top news articles
 
 **Services**
-S3 Services (S3BaseClient, FinanceBucket) - AWS S3 data retrieval
+* S3 Services (S3BaseClient, FinanceBucket) - AWS S3 data retrieval
+* Store
 
 **Crawlers**
-Finance Crawler - stock prices and financial data
-Market Index Crawler - KOSPI/KOSDAQ data
-Articles Crawler - news scraping
-Price-Financial Crawler - historical data
+* Finance Crawler - stock prices and financial data
+* Market Index Crawler - KOSPI/KOSDAQ data
+* Articles Crawler - news scraping
+* Price-Financial Crawler - historical data
 
 #### 2.2.2.2 Database Model Diagram (ERD)
 ![MnA_MySQL](https://github.com/user-attachments/assets/f596cd8e-6bbf-46ab-b84e-a28e32714368)
