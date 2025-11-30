@@ -1,8 +1,18 @@
 # Date: 2025-11-29
+## Donghun Lee
+- ✅ Yesterday:  check design documents
+- 🔧 Today: draw Backend Class diagram
+- ⚠️ Blockers:
+
+# Date: 2025-11-29
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: fix change name
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday:  improve api/company-list endpoint
+- 🔧 Today: check design documents
+- ⚠️ Blockers:
 
 # Date: 2025-11-28
 ## Minkyun Seo
@@ -13,12 +23,20 @@
 - ✅ Yesterday: fix FE thread conflict between datastore and toast
 - 🔧 Today: fix change name
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: fill UAT table
+- 🔧 Today: improve api/company-list endpoint
+- ⚠️ Blockers:
 
 # Date: 2025-11-27
 ## Seunghyun Lee
 - ✅ Yesterday: Update design document (system architecture)
 - 🔧 Today: fix FE thread conflict between datastore and toast
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: repair BE schema diagram
+- 🔧 Today: fill UAT table
+- ⚠️ Blockers:
 
 # Date: 2025-11-26
 ## Chanwoo Kim
