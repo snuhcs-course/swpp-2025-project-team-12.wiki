@@ -385,7 +385,7 @@ KOSPI, KOSDAQ 에 상장된 대체로 모든 종목에 대한 LLM의 설명
 
 This section describes the backend implementation details, including key API endpoints, data formats, and crawling schedules.
 
-### 2.3.1 Market Index
+## 2.3.1 Market Index
 
 **Purpose:** Provide KOSPI/KOSDAQ index data for current status, historical view, and summary statistics.  
 Data is stored in **Amazon S3** each day and served to frontend via REST API.
@@ -502,7 +502,7 @@ Data is stored in **Amazon S3** each day and served to frontend via REST API.
     }
     ```
 
-### 2.3.2 Article Crawler
+## 2.3.2 Article Crawler
 
 **Purpose:** Collect and store daily financial news articles for use in LLM-based recommendation reasoning.  
 Articles are fetched from Google News RSS feeds, resolved to their original domains, and saved to **Amazon S3** in partitioned format.
@@ -646,6 +646,8 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 - Backend's shared memory caching and reloader
 
 - RAG with Hypothetical Document Embeddings
+
+## LLM Implementation Details
 
 # 3. Testing
 
