@@ -642,12 +642,11 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
     - `>> /home/ec2-user/marketindex.log 2>&1`  
   - Logs rotated weekly; sensitive data redacted.
 
-## 2.3.8 Techniques
+## 2.3.8 RAG & HyDE Enhanced LLM Implementations
+
+## 2.3.9 Techniques
 - Backend's shared memory caching and reloader
-
 - RAG with Hypothetical Document Embeddings
-
-## LLM Implementation Details
 
 # 3. Testing
 
