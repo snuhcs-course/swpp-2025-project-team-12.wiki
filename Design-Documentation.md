@@ -893,96 +893,77 @@ exclude_lines =
 
 ### 3.3.1 Unit Test Coverage (Kover)
 
-Overall Coverage: **9.9%** (Line), **12.2%** (Instruction)
+Overall Coverage: **16.5%** (Line), **20%** (Instruction)
 
-#### Data Layer (DTO/Model) - 89%+
+#### Data Layer (DTO/Model) - 93%+
 
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| data.dto | 162 | 18 | 88.9% | PASS |
-| data.model | 1 | 0 | 100% | PASS |
-| model | 57 | 4 | 93% | PASS |
-| utils | 1 | 0 | 100% | PASS |
+| Module | Lines | Coverage | Status |
+|--------|-------|----------|--------|
+| data.dto | 160/165 | 97% | PASS |
+| data.model | 1/1 | 100% | PASS |
+| model | 53/57 | 93% | PASS |
+| utils | 1/1 | 100% | PASS |
 
-#### Data Layer (Repository/Database) - 0~17%
+#### Data Layer (Repository/Database/Network) - 9~100%
 
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| data | 83 | 69 | 16.9% | LOW |
-| data.database | 331 | 311 | 6% | LOW |
-| data.datastore | 5 | 5 | 0% | NONE |
-| data.network | 84 | 84 | 0% | NONE |
-| data.repository | 25 | 25 | 0% | NONE |
+| Module | Lines | Coverage | Status |
+|--------|-------|----------|--------|
+| data | 86/92 | 93.5% | PASS |
+| data.repository | 25/25 | 100% | PASS |
+| data.network | 48/84 | 57.1% | PASS |
+| data.database | 38/421 | 9% | LOW |
+| data.datastore | 0/5 | 0% | NONE |
 
 #### UI/ViewModel Layer - 0~22%
 
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| ui.common | 23 | 18 | 21.7% | LOW |
-| ui.common.chart | 186 | 184 | 1.1% | LOW |
-| ui.detail | 509 | 467 | 8.3% | LOW |
-| ui.marketindex | 273 | 272 | 0.4% | LOW |
-| ui.profile | 78 | 78 | 0% | NONE |
-| ui.sign | 347 | 296 | 14.7% | LOW |
-| ui.start | 31 | 31 | 0% | NONE |
-| ui.stock | 153 | 128 | 16.3% | LOW |
-| ui.userinfo | 160 | 159 | 0.6% | LOW |
+| Module | Lines | Coverage | Status |
+|--------|-------|----------|--------|
+| ui.common | 5/23 | 21.7% | LOW |
+| ui.common.chart | 2/186 | 1.1% | LOW |
+| ui.detail | 61/516 | 11.8% | LOW |
+| ui.marketindex | 47/273 | 17.2% | LOW |
+| ui.profile | 0/80 | 0% | NONE |
+| ui.sign | 78/350 | 22.3% | LOW |
+| ui.start | 0/31 | 0% | NONE |
+| ui.stock | 38/266 | 14.3% | LOW |
+| ui.userinfo | 1/172 | 0.6% | LOW |
 
 ### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
 Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
-#### High Coverage Modules
-
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| di | 10 | 0 | 100% | PASS |
-| data.repository | 13 | 1 | 92% | PASS |
-| ui.common | 15 | 4 | 75% | PASS |
-| ui.stock | 89 | 38 | 69% | PASS |
-| data.datastore | 7 | 2 | 59% | PARTIAL |
-| ui.common (root) | 16 | 3 | 71% | PASS |
-
-#### Medium Coverage Modules
-
-| Module | Lines | Miss | Coverage | Status |
-|--------|-------|------|----------|--------|
-| data.network | 35 | 12 | 46% | PARTIAL |
-| data.database | 118 | 52 | 44% | PARTIAL |
-| data | 31 | 4 | 37% | PARTIAL |
-| ui.marketindex | 123 | 20 | 34% | PARTIAL |
-| ui.start | 11 | 4 | 34% | PARTIAL |
+*(No changes - same as before)*
 
 ### 3.3.3 Module Summary
 
 | Module | Unit Test (Line) | Instrumented (Line) | Status |
 |--------|------------------|---------------------|--------|
-| **data.dto** | 88.9% | 8% | PASS |
-| **model** | 93% | 0% | PASS |
+| **data.dto** | 97% | 8% | PASS |
 | **data.model** | 100% | 0% | PASS |
+| **data.repository** | 100% | 92% | PASS |
+| **data.network** | 57.1% | 46% | PASS |
+| **model** | 93% | 0% | PASS |
 | **utils** | 100% | 0% | PASS |
 | **di** | 0% | 100% | PASS |
-| **data.repository** | 0% | 92% | PASS |
-| **ui.stock** | 16.3% | 69% | PARTIAL |
-| **ui.marketindex** | 0.4% | 34% | PARTIAL |
-| **data.network** | 0% | 46% | PARTIAL |
-| **data.database** | 6% | 44% | PARTIAL |
-<img width="1512" height="661" alt="image" src="https://github.com/user-attachments/assets/56b153df-c9b9-4308-a1c5-2fffac8a7987" />
-<img width="1135" height="471" alt="image" src="https://github.com/user-attachments/assets/14505bdb-e74b-48b2-8c25-d5a0d9c0bbca" />
+| **ui.sign** | 22.3% | - | PARTIAL |
+| **ui.marketindex** | 17.2% | 34% | PARTIAL |
+| **ui.stock** | 14.3% | 69% | PARTIAL |
+| **ui.detail** | 11.8% | - | PARTIAL |
+| **data.database** | 9% | 44% | LOW |
 
 ### 3.3.4 Test Statistics
 
-- **Total Tests**: 452 tests (Unit: 444, Instrumented: 8)
-- **Passing**: 452 tests (100%)
+- **Total Tests**: 555 tests (Unit: 547, Instrumented: 8)
+- **Passing**: 555 tests (100%)
 - **Failing**: 0 tests
-- **Test Execution Time**: Unit ~3.9s, Instrumented ~31s
-- **Test Files**: 32 files (Unit: 28, Instrumented: 4)
+- **Test Execution Time**: Unit ~5s, Instrumented ~31s
+- **Test Files**: 40 files (Unit: 36, Instrumented: 4)
 
 ### 3.3.5 Test Organization
 
-- **Total Tests**: 452 tests (100% passing)
+- **Total Tests**: 555 tests (100% passing)
 - **Test Structure**:
-  - Unit tests: 28 files (444 tests)
+  - Unit tests: 36 files (547 tests)
   - Instrumented tests: 4 files (8 tests)
 - **Execution**: 
   - Unit: `./gradlew testDebugUnitTest`
@@ -995,8 +976,9 @@ Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
 **Well-Tested by Unit Tests (90%+ Coverage)**
 - data.dto: DTO serialization/deserialization
-- model: Business logic models
+- data.repository: Repository pattern with constructor injection
 - data.model: Domain model classes
+- model: Business logic models
 - utils: Utility extension functions
 
 **Well-Tested by Instrumented Tests (50%+ Coverage)**
@@ -1005,7 +987,15 @@ Overall Coverage: **18%** (Instruction), **9%** (Branch)
 - ui.common: Shared UI utilities
 - ui.stock: Stock list UI components
 
+**Medium Coverage (15%+ Combined)**
+- ui.sign: Sign-in/up ViewModels (PortfolioViewModel 100%)
+- ui.marketindex: Market index ViewModels
+- ui.detail: Stock detail ViewModel (95% ViewModel coverage)
+- ui.stock: Stock list ViewModel (82.6% ViewModel coverage)
+- data.network: Network layer with cookie handling
+
 **Low Coverage Modules (Reason)**
-- ui.detail, ui.profile: Complex UI requiring more test scenarios
-- data.network: Retrofit interface (mostly auto-generated)
+- data.database: Room auto-generated `_Impl` classes (not testable via JVM)
+- ui.profile, ui.start: Activity/Fragment code (requires instrumented tests)
 - ui.common.chart: MPAndroidChart library dependency
+- data.datastore: Context-dependent (requires instrumented tests)
