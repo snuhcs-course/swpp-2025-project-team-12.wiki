@@ -130,6 +130,8 @@ Layer 8: UI Layer - Activities
 * You can check informations of Viewset and Serializer classes in ~~~:8000/redoc page.
 * We didn't add methods of models.
 
+![Daily Insight Diagrams-BE_class drawio](https://github.com/user-attachments/assets/3117c693-dd3c-4643-a5ed-90b1bfd10a71)
+
 **Models**
 * User - authentication and profile management
 
@@ -140,14 +142,14 @@ Layer 8: UI Layer - Activities
 * Articles API - top news articles
 
 **Services**
-* S3 Services (S3BaseClient, FinanceBucket) - AWS S3 data retrieval
+* S3 Services (S3ClientFactory, BaseBucekt, FinanceBucket) - AWS S3 data retrieval
 * Store
 
 **Crawlers**
 * Finance Crawler - stock prices and financial data
 * Market Index Crawler - KOSPI/KOSDAQ data
 * Articles Crawler - news scraping
-* Price-Financial Crawler - historical data
+* LLM Caller
 
 #### 2.2.2.2 Database Model Diagram (ERD)
 ![MnA_MySQL](https://github.com/user-attachments/assets/f596cd8e-6bbf-46ab-b84e-a28e32714368)
