@@ -652,34 +652,42 @@ This module implements a domain-specific Retrieval-Augmented Generation (RAG) pi
 
 ### 2.3.8.1 Domain-Specific RAG Architecture
 The pipeline uses market-specific inputs rather than generic text retrieval:
-  - KOSPI/KOSDAQ technical indicators (RSI, momentum, volatility, drawdown)
-  - Company fundamentals and valuation metrics (PER, PBR, ROE, EPS, etc.)
-  - Short- and long-term price structures
-  - Company profile information from S3
-  - Vectorized investment-book excerpts (Bogle, Minervini, Lynch, O’Shaughnessy)
+
+- KOSPI/KOSDAQ technical indicators (RSI, momentum, volatility, drawdown)  
+- Company fundamentals and valuation metrics (PER, PBR, ROE, EPS, etc.)  
+- Short- and long-term price structures  
+- Company profile information from S3  
+- Vectorized investment-book excerpts (Bogle, Minervini, Lynch, O’Shaughnessy)  
+
 This domain-aligned context ensures that the LLM’s reasoning reflects actual market structure, established investment principles, and quant frameworks.
 
 ### 2.3.8.2 HyDE-Optimized Retrieval
 To improve retrieval precision, the system uses HyDE (Hypothetical Document Embeddings):
-  1. The LLM generates a hypothetical market or stock analysis document.
-  2. This synthetic text is embedded and used to query the vector database.
-  3. Retrieved passages closely match the analytical intent rather than surface keywords.
+
+1. The LLM generates a hypothetical market or stock analysis document.  
+2. This synthetic text is embedded and used to query the vector database.  
+3. Retrieved passages closely match the analytical intent rather than surface keywords.  
+
 HyDE enables high-quality semantic retrieval, producing outputs that naturally reflect investment discipline such as trend interpretation, factor logic, and risk framing.
 
 ### 2.3.8.3 Two-Stage RAG Pipeline
 
-1) LLM Call 1 — Market Analysis RAG
+#### 1) LLM Call 1 — Market Analysis RAG
 Combines market indicators, daily news, and book-based context to produce:
-Market regime assessment (risk-on / neutral / risk-off)
-Sentiment summaries for KOSPI and KOSDAQ
-A structured JSON market overview
-2) LLM Call 2 — Stock Analysis RAG
-Executed in parallel for hundreds of tickers.
+
+- Market regime assessment (risk-on / neutral / risk-off)  
+- Sentiment summaries for KOSPI and KOSDAQ  
+- A structured JSON market overview  
+
+#### 2) LLM Call 2 — Stock Analysis RAG
+Executed in parallel for hundreds of tickers.  
 Inputs include:
-Market-regime JSON
-Company fundamentals and technical structures
-News headlines
-HyDE-retrieved investment-book context
+
+- Market-regime JSON  
+- Company fundamentals and technical structures  
+- News headlines  
+- HyDE-retrieved investment-book context  
+
 Outputs follow a unified schema containing fundamental analysis, technical analysis, a directional label, and a consolidated diagnostic.
 
 ## 2.3.9 Techniques
