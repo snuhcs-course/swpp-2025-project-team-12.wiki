@@ -1,4 +1,10 @@
 # Date: 2025-11-29
+## Minkyun Seo
+- ✅ Yesterday: None
+- 🔧 Today: Write a document on the LLM architecture and API structure on the wiki.
+- ⚠️ Blockers: None
+
+# Date: 2025-11-29
 ## Donghun Lee
 - ✅ Yesterday:  check design documents
 - 🔧 Today: draw Backend Class diagram
