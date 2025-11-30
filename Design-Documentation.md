@@ -6,6 +6,7 @@
 | 1.2 | 2025.10.18 | Complemented system design |
 | 1.3 | 2025.11.02 | Added testing plan |
 | 1.4 | 2025.11.06 | Updated System Design |
+| 1.5 | 2025.11.30 | Updated Backend design diagram |
 
 # 2. System Design
 ## 2.1 System Architecture
