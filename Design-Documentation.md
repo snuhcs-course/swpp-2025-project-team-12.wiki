@@ -615,7 +615,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
    - Crawled data stored in S3.
 
 2. **Morning aggregation**
-   - `price-financial-info` updated at 06:00 KST each trading day.
+   - `news-articles` updated at 06:00 KST each trading day.
    - `llm_caller_rag.py` aggregate:
      - Market index summary  
      - Daily news digest  
