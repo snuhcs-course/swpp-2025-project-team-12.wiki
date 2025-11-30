@@ -648,6 +648,40 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 <img alt="llm_structure" src="https://github.com/user-attachments/assets/15b6220a-368e-4ddb-aa6b-552b00bb8e49" />
 
+This module implements a domain-specific Retrieval-Augmented Generation (RAG) pipeline tailored for the Korean equity market. The system integrates structured market data, company fundamentals, daily news, and investment-book knowledge to generate consistent, analyst-grade insights.
+
+### 2.3.8.1 Domain-Specific RAG Architecture
+The pipeline uses market-specific inputs rather than generic text retrieval:
+  - KOSPI/KOSDAQ technical indicators (RSI, momentum, volatility, drawdown)
+  - Company fundamentals and valuation metrics (PER, PBR, ROE, EPS, etc.)
+  - Short- and long-term price structures
+  - Company profile information from S3
+  - Vectorized investment-book excerpts (Bogle, Minervini, Lynch, O’Shaughnessy)
+This domain-aligned context ensures that the LLM’s reasoning reflects actual market structure, established investment principles, and quant frameworks.
+
+### 2.3.8.2 HyDE-Optimized Retrieval
+To improve retrieval precision, the system uses HyDE (Hypothetical Document Embeddings):
+  1. The LLM generates a hypothetical market or stock analysis document.
+  2. This synthetic text is embedded and used to query the vector database.
+  3. Retrieved passages closely match the analytical intent rather than surface keywords.
+HyDE enables high-quality semantic retrieval, producing outputs that naturally reflect investment discipline such as trend interpretation, factor logic, and risk framing.
+
+### 2.3.8.3 Two-Stage RAG Pipeline
+
+1) LLM Call 1 — Market Analysis RAG
+Combines market indicators, daily news, and book-based context to produce:
+Market regime assessment (risk-on / neutral / risk-off)
+Sentiment summaries for KOSPI and KOSDAQ
+A structured JSON market overview
+2) LLM Call 2 — Stock Analysis RAG
+Executed in parallel for hundreds of tickers.
+Inputs include:
+Market-regime JSON
+Company fundamentals and technical structures
+News headlines
+HyDE-retrieved investment-book context
+Outputs follow a unified schema containing fundamental analysis, technical analysis, a directional label, and a consolidated diagnostic.
+
 ## 2.3.9 Techniques
 - Backend's shared memory caching and reloader
 - RAG with Hypothetical Document Embeddings
