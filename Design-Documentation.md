@@ -608,19 +608,28 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ## 2.3.6 Integration with Recommendation System
 
-1. **Nightly data preparation**
-   - `price-financial-info` and `company-profile` updated at 19:00.
+1. **Data preparation after the market ends**
+   - `price-financial-info` updated at 19:00 KST each trading day.
+   - `stock-indices` updated at 19:00 KST each trading day.
+   - `company-profile` updated at 19:00 KST first trading day of each month.
    - Crawled data stored in S3.
 
-2. **Morning aggregation (06:00 KST)**
-   - `crawler_main.py` and `stockindex_manager.daily_update()` aggregate:
+2. **Morning aggregation**
+   - `price-financial-info` updated at 06:00 KST each trading day.
+   - `llm_caller_rag.py` aggregate:
      - Market index summary  
      - Daily news digest  
      - Latest financial data  
-   - Output stored in S3 and used by **LLM Recommendation Generator**.
+   - Using RAG and HyDE, `llm_caller_rag.py` generates:
+     - Market conditions and index overview
+     - Technical, fundamental, and summary analysis for individual stocks
+   - LLM output stored in S3.
 
 3. **Frontend request**
-   - When user opens app → backend fetches latest results from S3 → returns through `/recommendation/*` or `/marketindex/*` endpoints.
+   - When the user opens the app, the frontend requests data using the following two endpoints:
+     - `api/company-list`
+     - `api/overview/{ticker}`
+   - The backend retrieves the latest processed results from S3 as needed and returns them through these two endpoints.
 
 ## 2.3.7 Security & Logging
 
@@ -636,7 +645,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 ## 2.3.8 Techniques
 - Backend's shared memory caching and reloader
 
-- RAG
+- RAG with Hypothetical Document Embeddings
 
 # 3. Testing
 
