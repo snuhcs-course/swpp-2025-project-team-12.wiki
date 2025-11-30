@@ -646,7 +646,7 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 ## 2.3.8 RAG & HyDE Enhanced LLM Implementations
 
-<img width="4294" height="2282" alt="llm_structure" src="https://github.com/user-attachments/assets/ab16273c-b348-49c6-91a9-8adf99518db5" />
+<img alt="llm_structure" src="https://github.com/user-attachments/assets/ab16273c-b348-49c6-91a9-8adf99518db5" />
 
 ## 2.3.9 Techniques
 - Backend's shared memory caching and reloader
