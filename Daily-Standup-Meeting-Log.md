@@ -8,9 +8,9 @@
 - 🔧 Today: draw Backend Class diagram
 - ⚠️ Blockers:
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Update FE unit test codes
+- 🔧 Today: Manager of latest_date for UAT
+- ⚠️ Blockers: None
 
 # Date: 2025-11-29
 ## Seunghyun Lee
@@ -22,9 +22,9 @@
 - 🔧 Today: check design documents
 - ⚠️ Blockers:
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: Fix the bug of daily reloading instant data
+- 🔧 Today: Update FE unit test codes
+- ⚠️ Blockers: None
 
 # Date: 2025-11-28
 ## Minkyun Seo
@@ -40,9 +40,9 @@
 - 🔧 Today: improve api/company-list endpoint
 - ⚠️ Blockers:
 ## Jaemin Shim
-- ✅ Yesterday: 
-- 🔧 Today: 
-- ⚠️ Blockers: 
+- ✅ Yesterday: None
+- 🔧 Today: Fix the bug of daily reloading instant data
+- ⚠️ Blockers: None
 
 # Date: 2025-11-27
 ## Seunghyun Lee
