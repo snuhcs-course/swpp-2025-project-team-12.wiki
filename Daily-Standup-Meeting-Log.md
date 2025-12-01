@@ -1,4 +1,4 @@
-# Date: 2025-11-29
+# Date: 2025-11-30
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: Write a document on the LLM architecture and API structure on the wiki.
