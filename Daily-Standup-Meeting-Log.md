@@ -3,12 +3,14 @@
 - ✅ Yesterday: None
 - 🔧 Today: Write a document on the LLM architecture and API structure on the wiki.
 - ⚠️ Blockers: None
-
-# Date: 2025-11-29
 ## Donghun Lee
 - ✅ Yesterday:  check design documents
 - 🔧 Today: draw Backend Class diagram
 - ⚠️ Blockers:
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 
 # Date: 2025-11-29
 ## Seunghyun Lee
@@ -19,6 +21,10 @@
 - ✅ Yesterday:  improve api/company-list endpoint
 - 🔧 Today: check design documents
 - ⚠️ Blockers:
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 
 # Date: 2025-11-28
 ## Minkyun Seo
@@ -33,6 +39,10 @@
 - ✅ Yesterday: fill UAT table
 - 🔧 Today: improve api/company-list endpoint
 - ⚠️ Blockers:
+## Jaemin Shim
+- ✅ Yesterday: 
+- 🔧 Today: 
+- ⚠️ Blockers: 
 
 # Date: 2025-11-27
 ## Seunghyun Lee
@@ -43,6 +53,10 @@
 - ✅ Yesterday: repair BE schema diagram
 - 🔧 Today: fill UAT table
 - ⚠️ Blockers:
+## Jaemin Shim
+- ✅ Yesterday: Update wireframe and wiki about android views
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-11-26
 ## Chanwoo Kim
@@ -56,6 +70,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: Update system architecture diagram
 - 🔧 Today: Update design document (system architecture)
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Repair bugs of BE test
+- 🔧 Today: Update wireframe and wiki about android views
 - ⚠️ Blockers: None
 
 # Date: 2025-11-25
@@ -71,6 +89,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Update system architecture figure
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: Repair bugs of BE test
+- ⚠️ Blockers: None
 
 # Date: 2025-11-24
 ## Donghun Lee
@@ -84,6 +106,10 @@
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: Update system architecture figure
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Update documents of BE test in wiki
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-23
