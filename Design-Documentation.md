@@ -928,11 +928,13 @@ Overall Coverage: **16.5%** (Line), **20%** (Instruction)
 | ui.stock | 38/266 | 14.3% | LOW |
 | ui.userinfo | 1/172 | 0.6% | LOW |
 
+<img width="1512" height="662" alt="image" src="https://github.com/user-attachments/assets/d54fe94c-c91b-47a4-9faa-d6e76a8e48f1" />
+
 ### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
 Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
-*(No changes - same as before)*
+<img width="1136" height="476" alt="image" src="https://github.com/user-attachments/assets/a46676a9-d4b3-4214-b769-812ce0a47171" />
 
 ### 3.3.3 Module Summary
 
