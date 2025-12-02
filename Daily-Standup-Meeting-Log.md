@@ -1,4 +1,8 @@
 # Date: 2025-11-30
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Update UAT
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: Write a document on the LLM architecture and API structure on the wiki.
@@ -13,6 +17,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-29
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: None
 - 🔧 Today: fix change name
@@ -27,6 +35,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-28
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Update User Stories
+- ⚠️ Blockers: None
 ## Minkyun Seo
 - ✅ Yesterday: None
 - 🔧 Today: LLM Bug fix
