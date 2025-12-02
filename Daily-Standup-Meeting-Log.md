@@ -60,8 +60,8 @@
 
 # Date: 2025-11-26
 ## Chanwoo Kim
-- ✅ Yesterday: Work on Android Class Diagrams
-- 🔧 Today: Work on User Stories
+- ✅ Yesterday: Work on Testing coverage for Market Index & Analysis
+- 🔧 Today: None
 - ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: adapt black formatter MnA_BE/apps
@@ -77,6 +77,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-25
+## Chanwoo Kim
+- ✅ Yesterday: Work on Testing coverage for Market Index & Analysis
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: check schedule sheet
 - 🔧 Today: adapt black formatter MnA_BE/apps
@@ -95,6 +99,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-24
+## Chanwoo Kim
+- ✅ Yesterday: Work on Testing coverage for Market Index & Analysis
+- 🔧 Today: Work on Testing coverage for Market Index & Analysis
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: provide industry query for  company-list/ endpoint
 - 🔧 Today: check schedule sheet 
@@ -113,6 +121,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-23
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Work on Testing coverage for Market Index & Analysis
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Improve BE coverage to 98%
 - 🔧 Today: Update documents of BE test in wiki
@@ -132,6 +144,10 @@
 
 
 # Date: 2025-11-22
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: Expand the number of articles crawled to 1000
 - 🔧 Today: Improve BE coverage to 98%
@@ -147,6 +163,10 @@
 
 
 # Date: 2025-11-21
+## Chanwoo Kim
+- ✅ Yesterday: Work on Android Class Diagrams
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Jaemin Shim
 - ✅ Yesterday: None
 - 🔧 Today: Expand the number of articles crawled to 1000
