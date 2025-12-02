@@ -45,6 +45,10 @@
 - ⚠️ Blockers: None
 
 # Date: 2025-11-27
+## Chanwoo Kim
+- ✅ Yesterday: Update User Stories
+- 🔧 Today: Work on Testing coverage for Market Index & Analysis
+- ⚠️ Blockers: None
 ## Seunghyun Lee
 - ✅ Yesterday: Update design document (system architecture)
 - 🔧 Today: fix FE thread conflict between datastore and toast
