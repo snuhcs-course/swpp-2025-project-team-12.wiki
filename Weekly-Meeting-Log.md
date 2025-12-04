@@ -8,6 +8,7 @@
 ## How to make poster
 - drop 'Project management' and 'testing' part
 - stock detail page issue
+- focus on challenge and solution
 
 # 2025.11.27
 
