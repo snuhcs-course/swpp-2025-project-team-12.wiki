@@ -1,4 +1,15 @@
 # 2025.11.27
+## Small bugs
+- '닉네임 편집' -> '아이디'
+- marketindex issue (0 size)
+- date in stock detail sync failed
+- unify graph
+
+## How to make poster
+- drop 'Project management' and 'testing' part
+- stock detail page issue
+
+# 2025.11.27
 
 ## Find Bugs 
 - name change update
