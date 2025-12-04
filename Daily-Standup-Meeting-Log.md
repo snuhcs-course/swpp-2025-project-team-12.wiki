@@ -1,3 +1,15 @@
+# Date: 2025-12-04
+## Hyeongseo Youn
+- ✅ Yesterday: fix filtering bugs when interesting setting button is on 
+- 🔧 Today: fix filtering bugs when interesting setting button is on 
+- ⚠️ Blockers: None
+
+# Date: 2025-12-03
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: fix filtering bugs when interesting setting button is on 
+- ⚠️ Blockers: None
+
 # Date: 2025-11-30
 ## Chanwoo Kim
 - ✅ Yesterday: None
@@ -14,6 +26,10 @@
 ## Jaemin Shim
 - ✅ Yesterday: Update FE unit test codes
 - 🔧 Today: Manager of latest_date for UAT
+- ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: add industry filtering logic  
+- 🔧 Today: connect industry filtering with BE 
 - ⚠️ Blockers: None
 
 # Date: 2025-11-29
@@ -33,6 +49,11 @@
 - ✅ Yesterday: Fix the bug of daily reloading instant data
 - 🔧 Today: Update FE unit test codes
 - ⚠️ Blockers: None
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: add industry filtering logic   
+- ⚠️ Blockers: None
+
 
 # Date: 2025-11-28
 ## Chanwoo Kim
