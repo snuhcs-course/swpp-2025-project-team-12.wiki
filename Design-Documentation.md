@@ -16,55 +16,55 @@
 ### 2.1.2 Components & Data Flow
 
 - **Frontend (Android)**
-  - Renders Home/Overview of Analysis, Stock Detail, Market Index, Profile/Settings
-  - Communicates with Backend (Django REST) over **HTTPS** (JWT in HttpOnly cookie)
-  - Automatic Login supported with cookies in data store
+    - Renders Home/Overview of Analysis, Stock Detail, Market Index, Profile/Settings
+    - Communicates with Backend (Django REST) over **HTTPS** (JWT in HttpOnly cookie)
+    - Automatic Login supported with cookies in data store
 
 - **Backend (Django REST Framework)**
-  - Reads precomputed datasets from **AWS S3** (analyses, company profiles/details including price&financial, articles, market index)
-  - Exposes endpoints:
-    - `/marketindex/*`
-    - `/api/*`
-    - `/articles/*`
-    - `/users/*`
-  - Invokes **LLM** to generate daily analyses (with news citations)
+    - Reads precomputed datasets from **AWS S3** (analyses, company profiles/details including price&financial, articles, market index)
+    - Exposes endpoints:
+        - `/marketindex/*`
+        - `/api/*`
+        - `/articles/*`
+        - `/users/*`
+    - Invokes **LLM** to generate daily analyses (with news citations)
 
 - **Crawlers / Schedulers (cron)**
-  - **06:00 KST daily**: prepare today’s recommendation set (articles digest, sentiment, index summary)
-  - **19:00 KST on trading days**: fetch & store latest **price/financial snapshots** to S3 (`price-financial-info`) after market close (KST 15:30)
-  - **19:00 KST on the first trading day of each month**: update **company profiles** to S3 (`company-profile`)
+    - **06:00 KST daily**: prepare today’s recommendation set (articles digest, sentiment, index summary)
+    - **19:00 KST on trading days**: fetch & store latest **price/financial snapshots** to S3 (`price-financial-info`) after market close (KST 15:30)
+    - **19:00 KST on the first trading day of each month**: update **company profiles** to S3 (`company-profile`)
 
 - **LLM Caller**
-  - Use GPT-5 and GPT-5-nano models to generate stock analyses
-  - Applying RAG with OpenAI Embeddings
+    - Use GPT-5 and GPT-5-nano models to generate stock analyses
+    - Applying RAG with OpenAI Embeddings
 
 - **User Database**
-  - **AWS RDS** with **MySQL** as user information database
-  - user information: username, password, tokens, 
+    - **AWS RDS** with **MySQL** as user information database
+    - user information: username, password, tokens,
 
 - **Data Storage**
-  - **AWS S3** as primary data lake (parquet/JSON)
-  - Contains financial data, market snapshots, and articles from crawlers
-  - Data paths:
-    - `s3://.../price-financial-info/year={y}/month={m}/market={market}/{date}.parquet`
-    - `s3://.../company-profile/year={y}/month={m}/market={market}/{date}.parquet`
+    - **AWS S3** as primary data lake (parquet/JSON)
+    - Contains financial data, market snapshots, and articles from crawlers
+    - Data paths:
+        - `s3://.../price-financial-info/year={y}/month={m}/market={market}/{date}.parquet`
+        - `s3://.../company-profile/year={y}/month={m}/market={market}/{date}.parquet`
 
 - **Analyses Storage**
-  - **AWS S3** having stock analyses from LLM call
+    - **AWS S3** having stock analyses from LLM call
 
 - **Security / Ops**
-  - HTTPS enforced; JWT access/refresh with rotation
-  - Secrets via **IAM Role** or `.env` sourced by cron (**no secrets in crontab**)
-  - Logs: stdout/stderr redirected to rotating logs; PII redaction where applicable
+    - HTTPS enforced; JWT access/refresh with rotation
+    - Secrets via **IAM Role** or `.env` sourced by cron (**no secrets in crontab**)
+    - Logs: stdout/stderr redirected to rotating logs; PII redaction where applicable
 
 - **End-to-end Flow**
-  1) (19:00 KST, trading days) **Crawlers** -- price/financial snapshot -→ **Data Storage**
-  2) (06:00 KST, daily) **Crawlers** -- articles -→ **Data Storage**
-  3) **Data Storage** -- articles + index summary + prior snapshots -→ **LLM Caller**
-  4) **LLM Caller** request generation for stock analyses
-  5) **LLM Caller** -- generated daily stock analyses -→ **Analyses Storage**
-  6) **Django REST API Server** fetches from **Data Storage** and **Analyses Storage**
-  7) Android **Client** fetches `/marketindex/*`, `/api/*`, `/articles/*` → renders Home/Detail/Index/History
+    1) (19:00 KST, trading days) **Crawlers** -- price/financial snapshot -→ **Data Storage**
+    2) (06:00 KST, daily) **Crawlers** -- articles -→ **Data Storage**
+    3) **Data Storage** -- articles + index summary + prior snapshots -→ **LLM Caller**
+    4) **LLM Caller** request generation for stock analyses
+    5) **LLM Caller** -- generated daily stock analyses -→ **Analyses Storage**
+    6) **Django REST API Server** fetches from **Data Storage** and **Analyses Storage**
+    7) Android **Client** fetches `/marketindex/*`, `/api/*`, `/articles/*` → renders Home/Detail/Index/History
 
 ## 2.2 Data Model & Class Diagram
 
@@ -137,7 +137,7 @@ Layer 8: UI Layer - Activities
 * User - authentication and profile management
 
 **Views Layer (API Endpoints)**
-* APIView - core operations (health, data reload, stock overview/reports, company list) 
+* APIView - core operations (health, data reload, stock overview/reports, company list)
 * User API - authentication (CSRF, login, signup, preferences, portfolio)
 * MarketIndex API - KOSPI/KOSDAQ data and LLM summaries
 * Articles API - top news articles
@@ -400,110 +400,110 @@ Data is stored in **Amazon S3** each day and served to frontend via REST API.
   Example:  
   `s3://swpp-12-bucket/market-index/year=2025/month=10/date=2025-10-02/index=KOSPI.json`
 
-- **Schedule:**  
-  - **06:00 KST (Daily):** The system summarizes and publishes the latest values for API use.
+- **Schedule:**
+    - **06:00 KST (Daily):** The system summarizes and publishes the latest values for API use.
 
 - **Endpoints:**
 
-  - **`/marketindex/stockindex/latest`**  
-    **Method:** GET  
-    **Description:** Fetches the most recent KOSPI/KOSDAQ index data from S3.
+    - **`/marketindex/stockindex/latest`**  
+      **Method:** GET  
+      **Description:** Fetches the most recent KOSPI/KOSDAQ index data from S3.
 
-    **Response:**
-    ```json
-    {
-      "status": "success",
-      "data": {
-        "KOSPI": {
-          "change_amount": 93.38,
-          "change_percent": 2.7,
-          "close": 3549.21,
-          "date": "2025-10-02",
-          "high": 3565.96,
-          "low": 3512.16,
-          "open": 3525.48,
-          "volume": 402100
-        },
-        "KOSDAQ": {
-          "change_amount": 8.91,
-          "change_percent": 1.05,
-          "close": 854.25,
-          "date": "2025-10-02",
-          "high": 854.87,
-          "low": 848.75,
-          "open": 853.4,
-          "volume": 800
+      **Response:**
+      ```json
+      {
+        "status": "success",
+        "data": {
+          "KOSPI": {
+            "change_amount": 93.38,
+            "change_percent": 2.7,
+            "close": 3549.21,
+            "date": "2025-10-02",
+            "high": 3565.96,
+            "low": 3512.16,
+            "open": 3525.48,
+            "volume": 402100
+          },
+          "KOSDAQ": {
+            "change_amount": 8.91,
+            "change_percent": 1.05,
+            "close": 854.25,
+            "date": "2025-10-02",
+            "high": 854.87,
+            "low": 848.75,
+            "open": 853.4,
+            "volume": 800
+          }
         }
       }
-    }
-    ```
+      ```
 
-  - **`/marketindex/history/{index_type}/?days={days}`**  
-    **Method:** GET  
-    **Description:** Fetches historical data for either KOSPI or KOSDAQ from S3 for the last *n* days.
+    - **`/marketindex/history/{index_type}/?days={days}`**  
+      **Method:** GET  
+      **Description:** Fetches historical data for either KOSPI or KOSDAQ from S3 for the last *n* days.
 
-    **Response:**
-    ```json
-    {
-      "status": "success",
-      "index": "KOSPI",
-      "days": 2,
-      "count": 2,
-      "data": [
-        {
-          "date": "2025-10-01",
-          "close": 3455.83,
-          "change_amount": 31.23,
-          "change_percent": 0.91
-        },
-        {
-          "date": "2025-10-02",
-          "close": 3549.21,
-          "change_amount": 93.38,
-          "change_percent": 2.7
-        }
-      ]
-    }
-    ```
+      **Response:**
+      ```json
+      {
+        "status": "success",
+        "index": "KOSPI",
+        "days": 2,
+        "count": 2,
+        "data": [
+          {
+            "date": "2025-10-01",
+            "close": 3455.83,
+            "change_amount": 31.23,
+            "change_percent": 0.91
+          },
+          {
+            "date": "2025-10-02",
+            "close": 3549.21,
+            "change_amount": 93.38,
+            "change_percent": 2.7
+          }
+        ]
+      }
+      ```
 
-  - **`/marketindex/summary/`**  
-    **Method:** GET  
-    **Description:** Provides 30-day and 52-week summary statistics calculated from S3 data.
+    - **`/marketindex/summary/`**  
+      **Method:** GET  
+      **Description:** Provides 30-day and 52-week summary statistics calculated from S3 data.
 
-    **Response:**
-    ```json
-    {
-      "status": "success",
-      "data": {
-        "KOSPI": {
-          "latest_close": 3549.21,
-          "latest_change_amount": 93.38,
-          "latest_change_percent": 2.7,
-          "latest_date": "2025-10-02",
-          "latest_volume": 402100,
-          "30d_high": 3549.21,
-          "30d_low": 3142.93,
-          "30d_avg": 3329.63,
-          "52w_high": 3549.21,
-          "52w_low": 2293.7,
-          "data_points": 245
-        },
-        "KOSDAQ": {
-          "latest_close": 854.25,
-          "latest_change_amount": 8.91,
-          "latest_change_percent": 1.05,
-          "latest_date": "2025-10-02",
-          "latest_volume": 800,
-          "30d_high": 874.36,
-          "30d_low": 782.51,
-          "30d_avg": 829.46,
-          "52w_high": 874.36,
-          "52w_low": 627.01,
-          "data_points": 245
+      **Response:**
+      ```json
+      {
+        "status": "success",
+        "data": {
+          "KOSPI": {
+            "latest_close": 3549.21,
+            "latest_change_amount": 93.38,
+            "latest_change_percent": 2.7,
+            "latest_date": "2025-10-02",
+            "latest_volume": 402100,
+            "30d_high": 3549.21,
+            "30d_low": 3142.93,
+            "30d_avg": 3329.63,
+            "52w_high": 3549.21,
+            "52w_low": 2293.7,
+            "data_points": 245
+          },
+          "KOSDAQ": {
+            "latest_close": 854.25,
+            "latest_change_amount": 8.91,
+            "latest_change_percent": 1.05,
+            "latest_date": "2025-10-02",
+            "latest_volume": 800,
+            "30d_high": 874.36,
+            "30d_low": 782.51,
+            "30d_avg": 829.46,
+            "52w_high": 874.36,
+            "52w_low": 627.01,
+            "data_points": 245
+          }
         }
       }
-    }
-    ```
+      ```
 
 ## 2.3.2 Article Crawler
 
@@ -517,9 +517,9 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
   Example:  
   `s3://swpp-12-bucket/articles/year=2025/month=10/day=02/topic=business/business_top50.json`
 
-- **Schedule:**  
-  - **06:00 KST (Daily):** Fetches up to 50 articles from Google News “Business” feed.  
-  - Articles are parsed with Selenium + BeautifulSoup, stripped of unnecessary tags, and stored in JSON format.
+- **Schedule:**
+    - **06:00 KST (Daily):** Fetches up to 50 articles from Google News “Business” feed.
+    - Articles are parsed with Selenium + BeautifulSoup, stripped of unnecessary tags, and stored in JSON format.
 
 - **Endpoint:** `/articles/{YYYYMMDD}/`  
   **Method:** GET  
@@ -540,22 +540,22 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
   ]
   ```
 
-- **Additional Notes:**  
-  - URL normalization removes tracking parameters (`utm_*`, `gclid`, `fbclid`).  
-  - Only valid articles with ≥100 characters of content are stored.  
+- **Additional Notes:**
+    - URL normalization removes tracking parameters (`utm_*`, `gclid`, `fbclid`).
+    - Only valid articles with ≥100 characters of content are stored.
 
 ## 2.3.3 Price Financial Crawler
 
 **Purpose:** Fetch daily closing prices and financial ratios for all listed stocks (KOSPI/KOSDAQ).
 
-- **S3 Path:**  
+- **S3 Path:**
   ```
   s3://{bucket}/price-financial-info/year={year}/month={month}/market={market}/{date}.parquet
   ```
 
-- **Format:** Parquet (Pandas DataFrame)  
-- **Schedule:** **19:00 KST on trading days (UTC+9)** — after market close (KST 15:30).  
-- **Storage:** Automatically uploaded to S3 bucket `price-financial-info`.  
+- **Format:** Parquet (Pandas DataFrame)
+- **Schedule:** **19:00 KST on trading days (UTC+9)** — after market close (KST 15:30).
+- **Storage:** Automatically uploaded to S3 bucket `price-financial-info`.
 - **JSON Conversion Example:**
   ```json
   [
@@ -583,14 +583,14 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 
 **Purpose:** Update corporate profiles and descriptions monthly.
 
-- **S3 Path:**  
+- **S3 Path:**
   ```
   s3://{bucket}/company-profile/year={year}/month={month}/market={market}/{date}.parquet
   ```
 
-- **Format:** Parquet (Pandas DataFrame)  
-- **Schedule:** **19:00 KST on the first trading day of each month.**  
-- **Storage:** Automatically uploaded to S3 bucket `company-profile`.  
+- **Format:** Parquet (Pandas DataFrame)
+- **Schedule:** **19:00 KST on the first trading day of each month.**
+- **Storage:** Automatically uploaded to S3 bucket `company-profile`.
 - **JSON Conversion Example:**
   ```json
   [
@@ -612,38 +612,38 @@ Articles are fetched from Google News RSS feeds, resolved to their original doma
 ## 2.3.6 Integration with Recommendation System
 
 1. **Data preparation after the market ends**
-   - `price-financial-info` updated at 19:00 KST each trading day.
-   - `stock-indices` updated at 19:00 KST each trading day.
-   - `company-profile` updated at 19:00 KST first trading day of each month.
-   - Crawled data stored in S3.
+    - `price-financial-info` updated at 19:00 KST each trading day.
+    - `stock-indices` updated at 19:00 KST each trading day.
+    - `company-profile` updated at 19:00 KST first trading day of each month.
+    - Crawled data stored in S3.
 
 2. **Morning aggregation**
-   - `news-articles` updated at 06:00 KST each trading day.
-   - `llm_caller_rag.py` aggregate:
-     - Market index summary  
-     - Daily news digest  
-     - Latest financial data  
-   - Using RAG and HyDE, `llm_caller_rag.py` generates:
-     - Market conditions and index overview
-     - Technical, fundamental, and summary analysis for individual stocks
-   - LLM output stored in S3.
+    - `news-articles` updated at 06:00 KST each trading day.
+    - `llm_caller_rag.py` aggregate:
+        - Market index summary
+        - Daily news digest
+        - Latest financial data
+    - Using RAG and HyDE, `llm_caller_rag.py` generates:
+        - Market conditions and index overview
+        - Technical, fundamental, and summary analysis for individual stocks
+    - LLM output stored in S3.
 
 3. **Frontend request**
-   - When the user opens the app, the frontend requests data using the following two endpoints:
-     - `api/company-list`
-     - `api/overview/{ticker}`
-   - The backend retrieves the latest processed results from S3 as needed and returns them through these two endpoints.
+    - When the user opens the app, the frontend requests data using the following two endpoints:
+        - `api/company-list`
+        - `api/overview/{ticker}`
+    - The backend retrieves the latest processed results from S3 as needed and returns them through these two endpoints.
 
 ## 2.3.7 Security & Logging
 
-- **Secret Handling:**  
-  - No plaintext AWS keys in crontab.  
-  - Use IAM Role (preferred) or `.env` loaded via `source` in cron job.  
-- **Logging:**  
-  - All cron outputs redirected:  
-    - `>> /home/ec2-user/crawler.log 2>&1`  
-    - `>> /home/ec2-user/marketindex.log 2>&1`  
-  - Logs rotated weekly; sensitive data redacted.
+- **Secret Handling:**
+    - No plaintext AWS keys in crontab.
+    - Use IAM Role (preferred) or `.env` loaded via `source` in cron job.
+- **Logging:**
+    - All cron outputs redirected:
+        - `>> /home/ec2-user/crawler.log 2>&1`
+        - `>> /home/ec2-user/marketindex.log 2>&1`
+    - Logs rotated weekly; sensitive data redacted.
 
 ## 2.3.8 RAG & HyDE Enhanced LLM Implementations
 
@@ -654,20 +654,20 @@ This module implements a domain-specific Retrieval-Augmented Generation (RAG) pi
 ### 2.3.8.1 Domain-Specific RAG Architecture
 The pipeline uses market-specific inputs rather than generic text retrieval:
 
-- KOSPI/KOSDAQ technical indicators (RSI, momentum, volatility, drawdown)  
-- Company fundamentals and valuation metrics (PER, PBR, ROE, EPS, etc.)  
-- Short- and long-term price structures  
-- Company profile information from S3  
-- Vectorized investment-book excerpts (Bogle, Minervini, Lynch, O’Shaughnessy)  
+- KOSPI/KOSDAQ technical indicators (RSI, momentum, volatility, drawdown)
+- Company fundamentals and valuation metrics (PER, PBR, ROE, EPS, etc.)
+- Short- and long-term price structures
+- Company profile information from S3
+- Vectorized investment-book excerpts (Bogle, Minervini, Lynch, O’Shaughnessy)
 
 This domain-aligned context ensures that the LLM’s reasoning reflects actual market structure, established investment principles, and quant frameworks.
 
 ### 2.3.8.2 HyDE-Optimized Retrieval
 To improve retrieval precision, the system uses HyDE (Hypothetical Document Embeddings):
 
-1. The LLM generates a hypothetical market or stock analysis document.  
-2. This synthetic text is embedded and used to query the vector database.  
-3. Retrieved passages closely match the analytical intent rather than surface keywords.  
+1. The LLM generates a hypothetical market or stock analysis document.
+2. This synthetic text is embedded and used to query the vector database.
+3. Retrieved passages closely match the analytical intent rather than surface keywords.
 
 HyDE enables high-quality semantic retrieval, producing outputs that naturally reflect investment discipline such as trend interpretation, factor logic, and risk framing.
 
@@ -676,18 +676,18 @@ HyDE enables high-quality semantic retrieval, producing outputs that naturally r
 #### 1) LLM Call 1 — Market Analysis RAG
 Combines market indicators, daily news, and book-based context to produce:
 
-- Market regime assessment (risk-on / neutral / risk-off)  
-- Sentiment summaries for KOSPI and KOSDAQ  
-- A structured JSON market overview  
+- Market regime assessment (risk-on / neutral / risk-off)
+- Sentiment summaries for KOSPI and KOSDAQ
+- A structured JSON market overview
 
 #### 2) LLM Call 2 — Stock Analysis RAG
 Executed in parallel for hundreds of tickers.  
 Inputs include:
 
-- Market-regime JSON  
-- Company fundamentals and technical structures  
-- News headlines  
-- HyDE-retrieved investment-book context  
+- Market-regime JSON
+- Company fundamentals and technical structures
+- News headlines
+- HyDE-retrieved investment-book context
 
 Outputs follow a unified schema containing fundamental analysis, technical analysis, a directional label, and a consolidated diagnostic.
 
@@ -701,26 +701,24 @@ Outputs follow a unified schema containing fundamental analysis, technical analy
 
 ### 3.1.1 Backend: Django MVC
 - **Model Layer**: Business logic, database operations, data validation
-  - Target: 95%+ coverage
-  - Focus: S3 integration, API models, authentication logic
-  
+    - Target: 95%+ coverage
+    - Focus: S3 integration, API models, authentication logic
+
 - **View Layer**: API endpoints, request/response handling
-  - Target: 95%+ coverage
-  - Focus: All REST endpoints, error handling, authentication
+    - Target: 95%+ coverage
+    - Focus: All REST endpoints, error handling, authentication
 
 - **Controller/Services**: Business logic, data processing
-  - Target: 90%+ coverage
-  - Focus: Article services, recommendation logic, market data processing
+    - Target: 90%+ coverage
+    - Focus: Article services, recommendation logic, market data processing
 
 ### 3.1.2 Frontend: Android (Kotlin)
-- **Architecture**: TBD (To Be Determined by frontend team)
-- **Testing Status**: TODO - Template ready for frontend developers
-- **Planned Coverage**: 80%+ (industry standard for mobile)
-- **Timeline**: Starting soon (frontend team will implement)
-
-**Overall Coverage Goal: 90%+**
+**Overall Coverage Goal: 80%+**
+- Seperate Unit/Integration Testing and Instrumented UI Testing
+- Our 80% goal only covers Unit/Integration Testing
+- Exclude auto-generated code from testing
+- Use `./gradlew koverHtmlReportDebug` to test, excluding Instrumented UI Testing and Auto-generated code
 - Rationale: Balance between reliability and development speed
-- Critical modules (authentication, S3, API) require 95%+
 - Backend-first approach: Achieve backend coverage before frontend implementation
 
 ## 3.2 Backend Testing Results
@@ -822,9 +820,9 @@ Overall Coverage: **99%** (Backend Only)
 ### 3.2.4 Test Organization
 
 - **Total Tests**: 584 tests (100% passing)
-- **Test Structure**: 
-  - Unit tests: 452 tests (individual component testing)
-  - Integration tests: 132 tests (end-to-end API and service testing)
+- **Test Structure**:
+    - Unit tests: 452 tests (individual component testing)
+    - Integration tests: 132 tests (end-to-end API and service testing)
 - **Execution Time**: ~67 seconds (Unit: ~30s, Integration: ~37s)
 - **Test Files**: 31 test modules
 
@@ -893,111 +891,31 @@ exclude_lines =
 
 ### 3.3.1 Unit Test Coverage (Kover)
 
-Overall Coverage: **16.5%** (Line), **20%** (Instruction)
+Line Coverage: **80.4%**
 
-#### Data Layer (DTO/Model) - 93%+
+<img width="1919" height="692" alt="image" src="https://github.com/user-attachments/assets/9e1dbca8-aad8-4a84-a873-556044d04702" />
 
-| Module | Lines | Coverage | Status |
-|--------|-------|----------|--------|
-| data.dto | 160/165 | 97% | PASS |
-| data.model | 1/1 | 100% | PASS |
-| model | 53/57 | 93% | PASS |
-| utils | 1/1 | 100% | PASS |
+Tools Used
+- Robolectric - Android framework simulation for unit tests (Application context, SQLite, DataStore)
+- Mockito / Mockito-Kotlin - Mocking dependencies (ApiService, DAOs)
+- Room In-Memory Database - Testing DAOs with real SQLite operations
+- Reflection - Resetting singletons (ServiceLocator, RetrofitInstance) and accessing private methods
+- kotlinx-coroutines-test - Testing suspend functions and Flows
 
-#### Data Layer (Repository/Database/Network) - 9~100%
+Exclusions
 
-| Module | Lines | Coverage | Status |
-|--------|-------|----------|--------|
-| data | 86/92 | 93.5% | PASS |
-| data.repository | 25/25 | 100% | PASS |
-| data.network | 48/84 | 57.1% | PASS |
-| data.database | 38/421 | 9% | LOW |
-| data.datastore | 0/5 | 0% | NONE |
+| Pattern                | Reason                                                                        |
+  |------------------------|-------------------------------------------------------------------------------|
+| *_Impl, *_Impl$*       | Room-generated Java boilerplate (cursor handling, null checks) - not our code |
+| *.databinding.*        | ViewBinding generated classes - not our code                                  |
+| *Directions, *Args     | Navigation SafeArgs generated classes - not our code                          |
+| *Fragment, *Fragment$* | Require Espresso/instrumented tests for UI lifecycle                          |
+| *Activity, *Activity$* | Require Espresso/instrumented tests for UI lifecycle                          |
+| *Adapter, *Adapter$*   | Require Espresso/instrumented tests for RecyclerView interactions             |
 
-#### UI/ViewModel Layer - 0~22%
-
-| Module | Lines | Coverage | Status |
-|--------|-------|----------|--------|
-| ui.common | 5/23 | 21.7% | LOW |
-| ui.common.chart | 2/186 | 1.1% | LOW |
-| ui.detail | 61/516 | 11.8% | LOW |
-| ui.marketindex | 47/273 | 17.2% | LOW |
-| ui.profile | 0/80 | 0% | NONE |
-| ui.sign | 78/350 | 22.3% | LOW |
-| ui.start | 0/31 | 0% | NONE |
-| ui.stock | 38/266 | 14.3% | LOW |
-| ui.userinfo | 1/172 | 0.6% | LOW |
-
-<img width="1512" height="662" alt="image" src="https://github.com/user-attachments/assets/d54fe94c-c91b-47a4-9faa-d6e76a8e48f1" />
 
 ### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
 Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
 <img width="1136" height="476" alt="image" src="https://github.com/user-attachments/assets/a46676a9-d4b3-4214-b769-812ce0a47171" />
-
-### 3.3.3 Module Summary
-
-| Module | Unit Test (Line) | Instrumented (Line) | Status |
-|--------|------------------|---------------------|--------|
-| **data.dto** | 97% | 8% | PASS |
-| **data.model** | 100% | 0% | PASS |
-| **data.repository** | 100% | 92% | PASS |
-| **data.network** | 57.1% | 46% | PASS |
-| **model** | 93% | 0% | PASS |
-| **utils** | 100% | 0% | PASS |
-| **di** | 0% | 100% | PASS |
-| **ui.sign** | 22.3% | - | PARTIAL |
-| **ui.marketindex** | 17.2% | 34% | PARTIAL |
-| **ui.stock** | 14.3% | 69% | PARTIAL |
-| **ui.detail** | 11.8% | - | PARTIAL |
-| **data.database** | 9% | 44% | LOW |
-
-### 3.3.4 Test Statistics
-
-- **Total Tests**: 555 tests (Unit: 547, Instrumented: 8)
-- **Passing**: 555 tests (100%)
-- **Failing**: 0 tests
-- **Test Execution Time**: Unit ~5s, Instrumented ~31s
-- **Test Files**: 40 files (Unit: 36, Instrumented: 4)
-
-### 3.3.5 Test Organization
-
-- **Total Tests**: 555 tests (100% passing)
-- **Test Structure**:
-  - Unit tests: 36 files (547 tests)
-  - Instrumented tests: 4 files (8 tests)
-- **Execution**: 
-  - Unit: `./gradlew testDebugUnitTest`
-  - Instrumented: `./gradlew connectedDebugAndroidTest`
-- **Coverage Report**: 
-  - Unit: `./gradlew koverHtmlReportDebug`
-  - Instrumented: `./gradlew createDebugAndroidTestCoverageReport`
-
-### 3.3.6 Test Coverage Details
-
-**Well-Tested by Unit Tests (90%+ Coverage)**
-- data.dto: DTO serialization/deserialization
-- data.repository: Repository pattern with constructor injection
-- data.model: Domain model classes
-- model: Business logic models
-- utils: Utility extension functions
-
-**Well-Tested by Instrumented Tests (50%+ Coverage)**
-- di: Dependency injection (ServiceLocator)
-- data.repository: Repository pattern implementation
-- ui.common: Shared UI utilities
-- ui.stock: Stock list UI components
-
-**Medium Coverage (15%+ Combined)**
-- ui.sign: Sign-in/up ViewModels (PortfolioViewModel 100%)
-- ui.marketindex: Market index ViewModels
-- ui.detail: Stock detail ViewModel (95% ViewModel coverage)
-- ui.stock: Stock list ViewModel (82.6% ViewModel coverage)
-- data.network: Network layer with cookie handling
-
-**Low Coverage Modules (Reason)**
-- data.database: Room auto-generated `_Impl` classes (not testable via JVM)
-- ui.profile, ui.start: Activity/Fragment code (requires instrumented tests)
-- ui.common.chart: MPAndroidChart library dependency
-- data.datastore: Context-dependent (requires instrumented tests)
