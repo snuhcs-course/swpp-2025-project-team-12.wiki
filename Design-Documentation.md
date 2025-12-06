@@ -131,7 +131,7 @@ Layer 8: UI Layer - Activities
 * You can check informations of Viewset and Serializer classes in ~~~:8000/redoc page.
 * We didn't add methods of models.
 
-![Daily Insight Diagrams-BE_class drawio](https://github.com/user-attachments/assets/3117c693-dd3c-4643-a5ed-90b1bfd10a71)
+![Daily Insight Diagrams-BE_class drawio](https://github.com/user-attachments/assets/582ad23c-0ee6-4ea0-b76b-5ef0135a6d96)
 
 **Models**
 * User - authentication and profile management
