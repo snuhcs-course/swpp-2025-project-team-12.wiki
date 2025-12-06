@@ -1,13 +1,45 @@
+# Date: 2025-12-06
+## Chanwoo Kim
+- ✅ Yesterday: Improve Android Testing Coverage
+- 🔧 Today: Improve Android Testing Coverage
+- ⚠️ Blockers: None
+
+# Date: 2025-12-05
+## Chanwoo Kim
+- ✅ Yesterday: Improve Android Testing Coverage
+- 🔧 Today: Improve Android Testing Coverage
+- ⚠️ Blockers: None
+
 # Date: 2025-12-04
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Improve Android Testing Coverage
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: fix filtering bugs when interesting setting button is on 
 - 🔧 Today: fix filtering bugs when interesting setting button is on 
 - ⚠️ Blockers: None
 
 # Date: 2025-12-03
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 ## Hyeongseo Youn
 - ✅ Yesterday: None
 - 🔧 Today: fix filtering bugs when interesting setting button is on 
+- ⚠️ Blockers: None
+
+# Date: 2025-12-02
+## Chanwoo Kim
+- ✅ Yesterday: None
+- 🔧 Today: Update None
+- ⚠️ Blockers: None
+
+# Date: 2025-12-01
+## Chanwoo Kim
+- ✅ Yesterday: Update UAT
+- 🔧 Today: None
 - ⚠️ Blockers: None
 
 # Date: 2025-11-30
