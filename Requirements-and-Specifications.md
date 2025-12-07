@@ -122,7 +122,8 @@ Ver 2 (Concept: Modern Black & White)
 * Text: Black #000000, Red #E0144C, Blue #2563EB <br>
 
 Ver 2.2 (latest)  
-<img width="549" height="817" alt="image" src="https://github.com/user-attachments/assets/473f55d7-03c3-4e83-af81-f08d3d87c111" />
+![Slice 2](https://github.com/user-attachments/assets/fa8bffc5-4430-4e72-b646-f233b9272224)
+
 
 ## 7.1.2 workflow (Screen Transitions)
 The screen flow of Daily Insight proceeds as follows:
