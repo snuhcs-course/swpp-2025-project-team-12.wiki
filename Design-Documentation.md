@@ -723,29 +723,73 @@ Outputs follow a unified schema containing fundamental analysis, technical analy
 
 ## 3.2 Backend Testing Results
 
-### 3.2.1 Overall Coverage
+Overall Coverage: **99%** (Backend Only)
 
-Line Coverage: **99%** (Backend Only)
+### 3.2.1 Backend Coverage by Architecture Layer
 
-<img width="200" height="120" alt="image" src="https://github.com/user-attachments/assets/a3195f50-04f2-446e-91b6-11047e779d8c" />
-<img width="274" height="120" alt="image" src="https://github.com/user-attachments/assets/1a8c8a0e-92c7-4863-855f-66febcc92509" />
-<img width="334" height="120" alt="image" src="https://github.com/user-attachments/assets/1cccda17-cd6e-4397-84a1-80ca5f112db5" />
-<img width="126" height="120" alt="image" src="https://github.com/user-attachments/assets/86f8b2be-3ca2-4a00-aef4-9d21531b208d" />
-<img width="270" height="120" alt="image" src="https://github.com/user-attachments/assets/d49dc282-f278-45e7-a416-92afe07f5203" />
-<img width="202" height="120" alt="image" src="https://github.com/user-attachments/assets/df03c501-8ebc-4dcc-b89a-0ddffd650c00" />
-<img width="429" height="120" alt="image" src="https://github.com/user-attachments/assets/2af8718e-6076-429b-ba95-65b34a1f8eb6" />
+#### Model Layer (100%)
 
-### 3.2.2 Coverage by Architecture Layer
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/api/models.py | 57 | 0 | 100% | PASS |
+| apps/user/models.py | 15 | 0 | 100% | PASS |
+| S3/__init__.py | 31 | 0 | 100% | PASS |
+| S3/base.py | 105 | 0 | 100% | PASS |
+| S3/finance.py | 47 | 0 | 100% | PASS |
 
-| Layer | Coverage | Status |
-|-------|----------|--------|
-| **Model Layer** | 100% | PASS |
-| **View Layer** | 98-100% | PASS |
-| **Controller/Service Layer** | 99-100% | PASS |
-| **User Management Layer** | 98-100% | PASS |
-| **Utility Layer** | 100% | PASS |
+#### View Layer (98%+)
 
-### 3.2.3 Module Summary
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/api/views.py | 370 | 1 | 99% | PASS |
+| apps/articles/views.py | 57 | 0 | 100% | PASS |
+| apps/MarketIndex/views.py | 116 | 1 | 99% | PASS |
+| apps/user/views.py | 124 | 2 | 98% | PASS |
+| decorators/require_auth.py | 48 | 0 | 100% | PASS |
+| decorators/default_error_handler.py | 11 | 0 | 100% | PASS |
+
+#### Controller/Service Layer (99%+)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/articles/services.py | 42 | 0 | 100% | PASS |
+| apps/articles/crawler_main.py | 271 | 3 | 99% | PASS |
+| apps/api/recommendations/general.py | 41 | 0 | 100% | PASS |
+| apps/api/recommendations/personalized.py | 52 | 0 | 100% | PASS |
+| apps/api/articles/top.py | 46 | 0 | 100% | PASS |
+| apps/MarketIndex/stockindex_manager.py | 242 | 0 | 100% | PASS |
+
+#### User Management Layer (99%+)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| apps/user/views.py | 124 | 2 | 98% | PASS |
+| apps/user/tests.py | 150 | 2 | 99% | PASS |
+| apps/user/info/tests.py | 178 | 0 | 100% | PASS |
+| apps/user/style/tests.py | 80 | 0 | 100% | PASS |
+| apps/user/style/page.py | 27 | 0 | 100% | PASS |
+| apps/user/style/root.py | 49 | 0 | 100% | PASS |
+| apps/user/info/name.py | 43 | 0 | 100% | PASS |
+| apps/user/info/password.py | 34 | 0 | 100% | PASS |
+| apps/user/info/profile.py | 47 | 0 | 100% | PASS |
+| apps/user/info/portfolio.py | 35 | 0 | 100% | PASS |
+| apps/user/models.py | 15 | 0 | 100% | PASS |
+
+#### Utility Layer (100%)
+
+| Module | Lines | Miss | Coverage | Status |
+|--------|-------|------|----------|--------|
+| utils/debug_print.py | 4 | 0 | 100% | PASS |
+| utils/for_api.py | 26 | 0 | 100% | PASS |
+| utils/get_llm_overview.py | 10 | 0 | 100% | PASS |
+| utils/instant_data.py | 114 | 0 | 100% | PASS |
+| utils/pagination.py | 12 | 0 | 100% | PASS |
+| utils/store.py | 25 | 0 | 100% | PASS |
+| utils/time.py | 3 | 0 | 100% | PASS |
+| utils/token_handler.py | 20 | 0 | 100% | PASS |
+| utils/validation.py | 31 | 0 | 100% | PASS |
+
+### 3.2.2 Module Summary
 
 | Module | Total Lines | Coverage | Status |
 |--------|-------------|----------|--------|
@@ -757,8 +801,23 @@ Line Coverage: **99%** (Backend Only)
 | **apps/MarketIndex** | 367 | 99% | PASS |
 | **apps/user** | 804 | 99% | PASS |
 | **TOTAL** | 2646 | 99% | PASS |
+<img width="200" height="120" alt="image" src="https://github.com/user-attachments/assets/a3195f50-04f2-446e-91b6-11047e779d8c" />
+<img width="274" height="120" alt="image" src="https://github.com/user-attachments/assets/1a8c8a0e-92c7-4863-855f-66febcc92509" />
+<img width="334" height="120" alt="image" src="https://github.com/user-attachments/assets/1cccda17-cd6e-4397-84a1-80ca5f112db5" />
+<img width="126" height="120" alt="image" src="https://github.com/user-attachments/assets/86f8b2be-3ca2-4a00-aef4-9d21531b208d" />
+<img width="270" height="120" alt="image" src="https://github.com/user-attachments/assets/d49dc282-f278-45e7-a416-92afe07f5203" />
+<img width="202" height="120" alt="image" src="https://github.com/user-attachments/assets/df03c501-8ebc-4dcc-b89a-0ddffd650c00" />
+<img width="429" height="120" alt="image" src="https://github.com/user-attachments/assets/2af8718e-6076-429b-ba95-65b34a1f8eb6" />
 
-### 3.2.4 Test Statistics
+### 3.2.3 Test Statistics
+
+- **Total Tests**: 584 tests
+- **Passing**: 584 tests (100%)
+- **Failing**: 0 tests
+- **Test Execution Time**: ~67 seconds
+- **Test Files**: 25+ files
+
+### 3.2.4 Test Organization
 
 - **Total Tests**: 584 tests (100% passing)
 - **Test Structure**:
@@ -767,22 +826,72 @@ Line Coverage: **99%** (Backend Only)
 - **Execution Time**: ~67 seconds (Unit: ~30s, Integration: ~37s)
 - **Test Files**: 31 test modules
 
-### 3.2.5 Exclusions
+**Unit Tests (452 tests)**
+- S3, Utils, Decorators, User, MarketIndex, Articles, API unit tests
+- Focus: Individual components, methods, and functions
+- Execution: ~30 seconds
+- Status: All passing
 
-| Pattern | Reason |
-|---------|--------|
-| `*/tests/*` | Test files themselves |
-| `*/migrations/*` | Django auto-generated migrations |
-| `if __name__ == "__main__":` | CLI entry points |
-| `pragma: no cover` | Explicitly marked code |
+**Integration Tests (132 tests)**
+- Location: `apps/api/tests/integration/`, `projecttests/integration/`
+- Focus: End-to-end workflows, API endpoints, service integration
+- Execution: ~37 seconds
+- Status: All passing
+
+### 3.2.5 Test Coverage Details
+
+**Critical Modules (100% Coverage)**
+- S3 integration
+- User authentication and management
+- API endpoints and views
+- Article services
+- Decorators and utilities
+
+**Near-Perfect Coverage (98-99%)**
+- Article crawler (99% - boto3 import at module load time)
+- MarketIndex views (99%)
+- User views (98%)
+- API views (99%)
+
+### 3.2.6 Excluded from Coverage
+
+**Configuration (`.coveragerc`):**
+```ini
+[run]
+omit = 
+    */tests/*
+    */migrations/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+```
+
+**Excluded Files/Patterns:**
+- `*/tests/*`: All test files
+- `*/migrations/*`: Django auto-generated migration files
+
+**Excluded Code Patterns:**
+- `if __name__ == "__main__":` blocks (CLI entry points)
+- `pragma: no cover` marked code
+- `__repr__` methods
+- Exception raising for abstract methods
+
+**Result:**
+- Coverage calculation focuses on production code only
+- Test files themselves are excluded from coverage metrics
+- CLI entry points and boilerplate code excluded
+- Total measured: 2646 lines of production code
 
 ## 3.3 Android Testing Results
 
 ### 3.3.1 Unit Test Coverage (Kover)
 
 Line Coverage: **80.4%**
-
-<img width="1919" height="692" alt="image" src="https://github.com/user-attachments/assets/9e1dbca8-aad8-4a84-a873-556044d04702" />
 
 Tools Used
 - Robolectric - Android framework simulation for unit tests (Application context, SQLite, DataStore)
@@ -805,6 +914,6 @@ Exclusions
 
 ### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
-Overall Coverage: **15.4%** (Line)
+Overall Coverage: **18%** (Instruction), **9%** (Branch)
 
-<img width="1136" height="476" alt="image" src="https://github.com/user-attachments/assets/a46676a9-d4b3-4214-b769-812ce0a47171" />
+<img alt="image" src="https://github.com/user-attachments/assets/a46676a9-d4b3-4214-b769-812ce0a47171" />
