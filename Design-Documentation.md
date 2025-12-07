@@ -723,7 +723,7 @@ Outputs follow a unified schema containing fundamental analysis, technical analy
 
 ## 3.2 Backend Testing Results
 
-Overall Coverage: **99%** (Backend Only)
+Overall Coverage: **99%**
 
 ### 3.2.1 Backend Coverage by Architecture Layer
 
