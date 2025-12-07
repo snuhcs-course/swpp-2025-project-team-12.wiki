@@ -277,8 +277,8 @@ The screen flow of Daily Insight proceeds as follows:
 ---
 
 ### 7.2.8 My Profile
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/15c11f98-9ddf-4aaa-8d77-d097ec68eb2e" />
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/bddbaedd-4a7a-40e1-be16-c4784d83046b" />
+<img width="206" alt="Android Compact - 11" src="https://github.com/user-attachments/assets/55ff0f2c-06fb-48c7-b366-3c6c6cf1ccb3" />
+<img width="206" alt="Android Compact - 13" src="https://github.com/user-attachments/assets/b3e9cce2-ebdc-4ad3-909d-878ea28a8adb" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/ad41c435-23cc-4581-b31f-6572aa03d354" />
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/36c22429-b3b4-4be0-88ca-c9437e55d86c" />
 
