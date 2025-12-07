@@ -1,4 +1,8 @@
 # Date: 2025-12-07
+## Hyeongseo Youn
+- ✅ Yesterday: None
+- 🔧 Today: fix charts and add refreshing feature at marekt index screen
+- ⚠️ Blockers: None
 ## Donghun Lee
 - ✅ Yesterday: Backend refactor (S3Client Factory) and fix BE diagram
 - 🔧 Today: market index crawler activation
