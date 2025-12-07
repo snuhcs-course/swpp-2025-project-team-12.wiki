@@ -1,14 +1,28 @@
+# Date: 2025-12-07
+## Donghun Lee
+- ✅ Yesterday: Backend refactor (S3Client Factory) and fix BE diagram
+- 🔧 Today: market index crawler activation
+- ⚠️ Blockers:
+
 # Date: 2025-12-06
 ## Chanwoo Kim
 - ✅ Yesterday: Improve Android Testing Coverage
 - 🔧 Today: Improve Android Testing Coverage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Backend refactor (S3Client Factory) and fix BE diagram
+- ⚠️ Blockers:
 
 # Date: 2025-12-05
 ## Chanwoo Kim
 - ✅ Yesterday: Improve Android Testing Coverage
 - 🔧 Today: Improve Android Testing Coverage
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-12-04
 ## Chanwoo Kim
@@ -19,6 +33,10 @@
 - ✅ Yesterday: fix filtering bugs when interesting setting button is on 
 - 🔧 Today: fix filtering bugs when interesting setting button is on 
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: Prepare UAT (fill UAT table)
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-12-03
 ## Chanwoo Kim
@@ -29,18 +47,30 @@
 - ✅ Yesterday: None
 - 🔧 Today: fix filtering bugs when interesting setting button is on 
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: Prepare UAT (fill UAT table)
+- ⚠️ Blockers:
 
 # Date: 2025-12-02
 ## Chanwoo Kim
 - ✅ Yesterday: None
 - 🔧 Today: Update None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-12-01
 ## Chanwoo Kim
 - ✅ Yesterday: Update UAT
 - 🔧 Today: None
 - ⚠️ Blockers: None
+## Donghun Lee
+- ✅ Yesterday: draw Backend Class diagram
+- 🔧 Today: None
+- ⚠️ Blockers:
 
 # Date: 2025-11-30
 ## Chanwoo Kim
