@@ -916,6 +916,6 @@ Exclusions
 
 ### 3.3.2 Instrumented Test Coverage (JaCoCo)
 
-Overall Coverage: **18%** (Instruction), **9%** (Branch)
+Line Coverage: **15.4%**
 
 <img alt="image" src="https://github.com/user-attachments/assets/a46676a9-d4b3-4214-b769-812ce0a47171" />
