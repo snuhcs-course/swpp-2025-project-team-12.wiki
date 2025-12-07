@@ -3,6 +3,10 @@
 - ✅ Yesterday: Backend refactor (S3Client Factory) and fix BE diagram
 - 🔧 Today: market index crawler activation
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: draw final poster, check design pattern report
+- 🔧 Today: complete drawing final poster
+- ⚠️ Blockers: None
 
 # Date: 2025-12-06
 ## Chanwoo Kim
@@ -13,6 +17,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Backend refactor (S3Client Factory) and fix BE diagram
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: draw final poster (fix design and content)
+- 🔧 Today: draw final poster, check design pattern report
+- ⚠️ Blockers: None
 
 # Date: 2025-12-05
 ## Chanwoo Kim
@@ -23,6 +31,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: draw final poster, unify change_name activity
+- 🔧 Today: draw final poster (fix design and content)
+- ⚠️ Blockers: None
 
 # Date: 2025-12-04
 ## Chanwoo Kim
@@ -37,6 +49,11 @@
 - ✅ Yesterday: Prepare UAT (fill UAT table)
 - 🔧 Today: None
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: draw final poster
+- 🔧 Today: draw final poster, unify change_name activity
+- ⚠️ Blockers: None
+
 
 # Date: 2025-12-03
 ## Chanwoo Kim
@@ -51,6 +68,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: Prepare UAT (fill UAT table)
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: draw final poster (sketch)
+- 🔧 Today: draw final poster
+- ⚠️ Blockers: None
 
 # Date: 2025-12-02
 ## Chanwoo Kim
@@ -61,6 +82,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: None
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: None
+- 🔧 Today: draw final poster (sketch)
+- ⚠️ Blockers: None
 
 # Date: 2025-12-01
 ## Chanwoo Kim
@@ -71,6 +96,10 @@
 - ✅ Yesterday: draw Backend Class diagram
 - 🔧 Today: None
 - ⚠️ Blockers:
+## Seunghyun Lee
+- ✅ Yesterday: write design pattern report (proxy part)
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-11-30
 ## Chanwoo Kim
@@ -92,6 +121,10 @@
 ## Hyeongseo Youn
 - ✅ Yesterday: add industry filtering logic  
 - 🔧 Today: connect industry filtering with BE 
+- ⚠️ Blockers: None
+## Seunghyun Lee
+- ✅ Yesterday: fix change name
+- 🔧 Today: write design pattern report (proxy part)
 - ⚠️ Blockers: None
 
 # Date: 2025-11-29
