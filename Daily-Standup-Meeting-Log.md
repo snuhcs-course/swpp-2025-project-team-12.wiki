@@ -76,6 +76,10 @@
 - ✅ Yesterday: draw final poster (sketch)
 - 🔧 Today: draw final poster
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-12-02
 ## Chanwoo Kim
@@ -90,6 +94,10 @@
 - ✅ Yesterday: None
 - 🔧 Today: draw final poster (sketch)
 - ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: None
+- 🔧 Today: None
+- ⚠️ Blockers: None
 
 # Date: 2025-12-01
 ## Chanwoo Kim
@@ -102,6 +110,10 @@
 - ⚠️ Blockers:
 ## Seunghyun Lee
 - ✅ Yesterday: write design pattern report (proxy part)
+- 🔧 Today: None
+- ⚠️ Blockers: None
+## Jaemin Shim
+- ✅ Yesterday: Manager of latest_date for UAT
 - 🔧 Today: None
 - ⚠️ Blockers: None
 
