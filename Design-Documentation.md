@@ -893,6 +893,8 @@ exclude_lines =
 
 Line Coverage: **80.4%**
 
+<img alt="image" src="https://github.com/user-attachments/assets/9e1dbca8-aad8-4a84-a873-556044d04702" />
+
 Tools Used
 - Robolectric - Android framework simulation for unit tests (Application context, SQLite, DataStore)
 - Mockito / Mockito-Kotlin - Mocking dependencies (ApiService, DAOs)
